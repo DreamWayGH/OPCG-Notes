@@ -1,0 +1,266 @@
+[
+  {
+    "card_id": "EB05-031",
+    "variant_id": "EB05-031",
+    "name": "賓什莫克・麗珠",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "登場時可支付咚!!-1；若領袖有《賓什莫克家》特徵，將牌組頂10張送入廢棄區。主要階段可犧牲此卡；若對手場上有原力量8000以上角色，從咚!!牌組追加最多4張活動咚!!。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-032",
+    "variant_id": "EB05-032",
+    "name": "烏爾蒂",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "百獸海賊團"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-033",
+    "variant_id": "EB05-033",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時若領袖有《草帽一行人》特徵，且我方咚!!比對手少至少6張，抽3張、棄2張，再追加最多4張休息咚!!。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-034",
+    "variant_id": "EB05-034",
+    "name": "砂糖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "登場時支付咚!!-2；若我方場上至少7張咚!!，使對手1張角色本回合-4000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-034",
+    "variant_id": "EB05-034_p1",
+    "name": "砂糖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "登場時支付咚!!-2；若我方場上至少7張咚!!，使對手1張角色本回合-4000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-035",
+    "variant_id": "EB05-035",
+    "name": "史比托",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "SMILE",
+      "百獸海賊團"
+    ],
+    "effect": "登場時支付咚!!-1，查看牌組頂5張並最多拿取2張《SMILE》卡，其餘放回牌組底；再可從手牌登場最多2張力量5000以下《SMILE》角色。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-036",
+    "variant_id": "EB05-036",
+    "name": "阿鶴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "海軍"
+    ],
+    "effect": "若領袖有《海軍》特徵，登場抽1張並從咚!!牌組追加1張休息咚!!。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-037",
+    "variant_id": "EB05-037",
+    "name": "黑瑪麗亞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "百獸海賊團"
+    ],
+    "effect": "登場查看牌組頂3張，最多拿取1張《百獸海賊團》卡，其餘依任意順序放回牌組底。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-037",
+    "variant_id": "EB05-037_p1",
+    "name": "黑瑪麗亞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "百獸海賊團"
+    ],
+    "effect": "登場查看牌組頂3張，最多拿取1張《百獸海賊團》卡，其餘依任意順序放回牌組底。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-038",
+    "variant_id": "EB05-038",
+    "name": "露西安",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "粉紅先生之妻"
+    ],
+    "effect": "登場時可使我方1張「粉紅先生」本回合+3000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-039",
+    "variant_id": "EB05-039",
+    "name": "桃色毒箭",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "主要階段支付咚!!-1；若領袖有《賓什莫克家》特徵，使對手1張角色本回合-4000。反擊時支付咚!!-1，使我方領袖永久+4000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-040",
+    "variant_id": "EB05-040",
+    "name": "你需要我對吧!!?♡",
+    "category": "EVENT",
+    "life": null,
+    "cost": "-",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "主要階段支付咚!!-1；若領袖有《賓什莫克家》特徵，使對手1張角色本回合-4000。反擊時支付咚!!-1，使我方領袖永久+4000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-031",
+    "variant_id": "EB05-031_p1",
+    "name": "賓什莫克・麗珠",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "登場時可支付咚!!-1；若領袖有《賓什莫克家》特徵，將牌組頂10張送入廢棄區。主要階段可犧牲此卡；若對手場上有原力量8000以上角色，從咚!!牌組追加最多4張活動咚!!。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  }
+]

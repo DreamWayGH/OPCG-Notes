@@ -1,0 +1,3025 @@
+[
+  {
+    "card_id": "OP10-001",
+    "variant_id": "OP10-001",
+    "name": "斯摩格",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "海軍"
+    ],
+    "effect": "【對方回合中】自己擁有《海軍》或《龐克哈薩特》特徵的角色卡全數力量值+1000。【啟動主要】【每回合1次】若場上有自己力量值7000以上的角色卡時，將最多2張自己的咚‼卡置為活動狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-001",
+    "variant_id": "OP10-001_p1",
+    "name": "斯摩格",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "海軍"
+    ],
+    "effect": "【對方回合中】自己擁有《海軍》或《龐克哈薩特》特徵的角色卡全數力量值+1000。【啟動主要】【每回合1次】若場上有自己力量值7000以上的角色卡時，將最多2張自己的咚‼卡置為活動狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-002",
+    "variant_id": "OP10-002",
+    "name": "凱薩克勞恩",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "科学者",
+      "龐克哈薩特"
+    ],
+    "effect": "【咚‼×2】【攻擊時】可將1張自己費用2以上擁有《龐克哈薩特》特徵的角色卡放回持有者的手牌：KO最多1張對手力量值4000以下的角色卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-002",
+    "variant_id": "OP10-002_p1",
+    "name": "凱薩克勞恩",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "科学者",
+      "龐克哈薩特"
+    ],
+    "effect": "【咚‼×2】【攻擊時】可將1張自己費用2以上擁有《龐克哈薩特》特徵的角色卡放回持有者的手牌：KO最多1張對手力量值4000以下的角色卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-003",
+    "variant_id": "OP10-003",
+    "name": "砂糖",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【我方回合結束時】若場上有自己力量值6000以上擁有《唐吉訶德海賊團》特徵的角色卡時，將最多1張自己的咚‼卡置為活動狀態。【對方回合中】【每回合1次】自己發動事件卡時，從咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-003",
+    "variant_id": "OP10-003_p1",
+    "name": "砂糖",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【我方回合結束時】若場上有自己力量值6000以上擁有《唐吉訶德海賊團》特徵的角色卡時，將最多1張自己的咚‼卡置為活動狀態。【對方回合中】【每回合1次】自己發動事件卡時，從咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-004",
+    "variant_id": "OP10-004",
+    "name": "威爾可",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "海軍",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張除了「威爾可」以外擁有《龐克哈薩特》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-005",
+    "variant_id": "OP10-005",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "草帽一行人"
+    ],
+    "effect": "【我方回合中】這張角色卡的力量值+3000。【KO時】抽1張卡片。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-005",
+    "variant_id": "OP10-005_p1",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "草帽一行人"
+    ],
+    "effect": "【我方回合中】這張角色卡的力量值+3000。【KO時】抽1張卡片。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-006",
+    "variant_id": "OP10-006",
+    "name": "凱薩克勞恩",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "科学者",
+      "龐克哈薩特"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張「史邁利」，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面，使最多1張自己手牌中的「史邁利」登場。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-007",
+    "variant_id": "OP10-007",
+    "name": "凱薩兵",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "龐克哈薩特"
+    ],
+    "effect": "【登場時】使最多1張自己手牌中費用2以下擁有《龐克哈薩特》特徵的角色卡登場。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-008",
+    "variant_id": "OP10-008",
+    "name": "史考基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "龐克哈薩特"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】若場上沒有自己的「洛克」，使最多1張自己手牌中的「洛克」登場。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-009",
+    "variant_id": "OP10-009",
+    "name": "史邁利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "生物兵器",
+      "龐克哈薩特"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《龐克哈薩特》特徵時，最多1張對手的角色卡，在這個回合，力量值-3000。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-010",
+    "variant_id": "OP10-010",
+    "name": "查多羅斯・希格利格斯(褐鬍子)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "褐鬍子海賊團"
+    ],
+    "effect": "【攻擊時】若自己力量值6000以上的角色卡在1張以下時，這張角色卡，在這個回合，力量值+1000。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-011",
+    "variant_id": "OP10-011",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "草帽一行人"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【對方回合中】這張角色卡的力量值+2000。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-012",
+    "variant_id": "OP10-012",
+    "name": "龍13號",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "生物兵器",
+      "龐克哈薩特"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-013",
+    "variant_id": "OP10-013",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-014",
+    "variant_id": "OP10-014",
+    "name": "佛朗基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "動物",
+      "龐克哈薩特",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-015",
+    "variant_id": "OP10-015",
+    "name": "蒙查",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "龐克哈薩特"
+    ],
+    "effect": "【登場時】最多1張對手的角色卡，在這個回合，力量值-1000。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-016",
+    "variant_id": "OP10-016",
+    "name": "莫內",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【啟動主要】可將這張角色卡置為休息狀態：附加最多2張休息狀態的咚‼卡在1張自己的領航卡或角色卡。之後，最多1張對手的角色卡，在這個回合，力量值-1000。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-016",
+    "variant_id": "OP10-016_p1",
+    "name": "莫內",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【啟動主要】可將這張角色卡置為休息狀態：附加最多2張休息狀態的咚‼卡在1張自己的領航卡或角色卡。之後，最多1張對手的角色卡，在這個回合，力量值-1000。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-017",
+    "variant_id": "OP10-017",
+    "name": "洛克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "龐克哈薩特"
+    ],
+    "effect": "【登場時】若場上沒有自己的「史考基」，使最多1張自己手牌中的「史考基」登場。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-018",
+    "variant_id": "OP10-018",
+    "name": "雪洞十草紙",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【反擊】最多1張自己的領航卡或角色卡，在這場對戰中，力量值+3000。之後，最多1張對手的領航卡或角色卡，在這個回合，力量值-2000。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-019",
+    "variant_id": "OP10-019",
+    "name": "神避",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "四皇",
+      "紅髮海賊團"
+    ],
+    "effect": "【主要】可將5張自己的咚‼卡置為休息狀態：KO最多1張對手力量值8000以下的角色卡。【反擊】最多1張自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-019",
+    "variant_id": "OP10-019_p1",
+    "name": "神避",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "四皇",
+      "紅髮海賊團"
+    ],
+    "effect": "【主要】可將5張自己的咚‼卡置為休息狀態：KO最多1張對手力量值8000以下的角色卡。【反擊】最多1張自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-020",
+    "variant_id": "OP10-020",
+    "name": "橡膠UFO",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "草帽一行人"
+    ],
+    "effect": "【主要】最多1張對手的角色卡，在這個回合，力量值-4000。之後，若自己的生命值卡在2張以下時，最多1張自己的領航卡或角色卡，在這個回合，力量值+1000。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-021",
+    "variant_id": "OP10-021",
+    "name": "龐克哈薩特",
+    "category": "STAGE",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "龐克哈薩特"
+    ],
+    "effect": "【啟動主要】可將這張舞台卡置為休息狀態：若自己的領航卡是「凱薩克勞恩」時，附加最多1張休息狀態的咚‼卡在1張自己的領航卡或角色卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-022",
+    "variant_id": "OP10-022",
+    "name": "托拉法爾加・羅",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "【咚‼×1】【啟動主要】【每回合1次】若自己角色卡的費用合計在5以上時，可將1張自己的角色卡放回持有者的手牌：公開1張自己生命值區上面的卡片，若該張卡片是費用5以下擁有《超新星》特徵角色卡時，也可登場。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-022",
+    "variant_id": "OP10-022_p1",
+    "name": "托拉法爾加・羅",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "【咚‼×1】【啟動主要】【每回合1次】若自己角色卡的費用合計在5以上時，可將1張自己的角色卡放回持有者的手牌：公開1張自己生命值區上面的卡片，若該張卡片是費用5以下擁有《超新星》特徵角色卡時，也可登場。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-023",
+    "variant_id": "OP10-023",
+    "name": "一笑",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "海軍"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《海軍》特徵時，將最多2張對手費用5以下的角色卡置為休息狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-024",
+    "variant_id": "OP10-024",
+    "name": "艾德華・紐蓋特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "四皇",
+      "白鬍子海賊團"
+    ],
+    "effect": "【登場時】若場上有2張以上自己休息狀態的角色卡時，將最多1張對手費用5以下的角色卡置為休息狀態。之後，KO最多1張對手休息狀態費用3以下的角色卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-025",
+    "variant_id": "OP10-025",
+    "name": "艾涅爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "空島"
+    ],
+    "effect": "【登場時】若場上有2張以上自己休息狀態的角色卡時，抽3張卡片，並廢棄2張自己的手牌。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-026",
+    "variant_id": "OP10-026",
+    "name": "錦右衛門",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "和之國",
+      "紅鞘九人眾"
+    ],
+    "effect": "【啟動主要】可將這張角色卡和1張自己廢棄區中力量值0的「錦右衛門」依任意順序放置在卡組下面：使最多1張自己手牌中費用6的「錦右衛門」登場。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-027",
+    "variant_id": "OP10-027",
+    "name": "錦右衛門",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "和之國",
+      "紅鞘九人眾"
+    ],
+    "effect": "【啟動主要】可將這張角色卡和1張自己廢棄區中力量值1000的「錦右衛門」依任意順序放置在卡組下面：使最多1張自己手牌中費用6的「錦右衛門」登場。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-028",
+    "variant_id": "OP10-028",
+    "name": "光月桃之助",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "和之國",
+      "光月家"
+    ],
+    "effect": "【啟動主要】可將2張自己的咚‼卡置為休息狀態、並將這張角色卡放置在廢棄區：從自己的卡組上面查看5張卡片，公開最多2張擁有《紅鞘九人眾》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-029",
+    "variant_id": "OP10-029",
+    "name": "喬拉可爾・密佛格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "王下七武海"
+    ],
+    "effect": "【登場時】若場上有2張以上自己休息狀態的角色卡時，將最多1張自己休息狀態費用5以下擁有《ODYSSEY》特徵的角色卡置為活動狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-030",
+    "variant_id": "OP10-030",
+    "name": "斯摩格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "海軍"
+    ],
+    "effect": "【消失】(若這張卡片造成傷害時，觸發器不會發動且該張卡片即放置到廢棄區)【啟動主要】將最多1張自己的咚‼卡置為活動狀態。之後，自己在這個回合，使用角色卡的效果無法將咚‼卡置為活動狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-030",
+    "variant_id": "OP10-030_p1",
+    "name": "斯摩格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "海軍"
+    ],
+    "effect": "【消失】(若這張卡片造成傷害時，觸發器不會發動且該張卡片即放置到廢棄區)【啟動主要】將最多1張自己的咚‼卡置為活動狀態。之後，自己在這個回合，使用角色卡的效果無法將咚‼卡置為活動狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-031",
+    "variant_id": "OP10-031",
+    "name": "戰國",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "海軍"
+    ],
+    "effect": "-",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-032",
+    "variant_id": "OP10-032",
+    "name": "達絲琪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "海軍"
+    ],
+    "effect": "除了「達絲琪」以外自己綠色的角色卡因對手的效果即將離開場上時，可以替換成將這張角色卡置為休息狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-032",
+    "variant_id": "OP10-032_p1",
+    "name": "達絲琪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "海軍"
+    ],
+    "effect": "除了「達絲琪」以外自己綠色的角色卡因對手的效果即將離開場上時，可以替換成將這張角色卡置為休息狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-033",
+    "variant_id": "OP10-033",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】若場上有2張以上自己休息狀態擁有《ODYSSEY》特徵的角色卡時，最多1張對手休息狀態的咚‼卡，在下一個對手的重整階段無法為活動狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-034",
+    "variant_id": "OP10-034",
+    "name": "佛朗基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "草帽一行人"
+    ],
+    "effect": "【每回合1次】若這張角色卡在對戰中遭到KO時，可以替換成將1張自己生命值區上面的卡片加入手牌。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-035",
+    "variant_id": "OP10-035",
+    "name": "布魯克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "草帽一行人"
+    ],
+    "effect": "【KO時】將最多1張對手的領航卡或費用5以下的角色卡置為休息狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-036",
+    "variant_id": "OP10-036",
+    "name": "培羅娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "西凱阿爾王國",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【我方回合中】【每回合1次】角色卡因自己的效果置為休息狀態時，將最多1張自己的咚‼卡置為活動狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-037",
+    "variant_id": "OP10-037",
+    "name": "莉姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "ODYSSEY"
+    ],
+    "effect": "【每回合1次】這張角色卡因對手的效果即將離開場上時，可以替換成1張自己擁有《ODYSSEY》特徵的角色卡置為休息狀態。【我方回合結束時】將最多1張自己擁有《ODYSSEY》特徵的角色卡置為活動狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-037",
+    "variant_id": "OP10-037_p1",
+    "name": "莉姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "ODYSSEY"
+    ],
+    "effect": "【每回合1次】這張角色卡因對手的效果即將離開場上時，可以替換成1張自己擁有《ODYSSEY》特徵的角色卡置為休息狀態。【我方回合結束時】將最多1張自己擁有《ODYSSEY》特徵的角色卡置為活動狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-038",
+    "variant_id": "OP10-038",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【對方回合中】若場上有2張以上自己休息狀態的角色卡時，這張角色卡的力量值+2000。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-039",
+    "variant_id": "OP10-039",
+    "name": "橡膠龍火炎槍捲星",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【主要】若自己的領航卡擁有《ODYSSEY》特徵時，從自己的卡組上面查看5張卡片，公開最多2張擁有《ODYSSEY》特徵的角色卡，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-040",
+    "variant_id": "OP10-040",
+    "name": "弱者連死法都不能夠選擇",
+    "category": "EVENT",
+    "life": null,
+    "cost": "5",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "王下七武海",
+      "哈特海賊團"
+    ],
+    "effect": "【主要】/【反擊】KO最多1張對手休息狀態費用7以下的角色卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-041",
+    "variant_id": "OP10-041",
+    "name": "高頻手術刀",
+    "category": "EVENT",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "【主要】將最多1張對手費用6以下的角色卡置為休息狀態。之後，KO最多1張對手休息狀態費用5以下的角色卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-042",
+    "variant_id": "OP10-042",
+    "name": "騙人布",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "黑"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "自己費用2以上擁有《多雷斯羅薩》特徵的角色卡全數費用+1。【對方回合中】【每回合1次】自己擁有《多雷斯羅薩》特徵的角色卡遭到KO時、或因對手的效果離開場上時，可以發動。若自己的手牌在5張以下時，抽1張卡片。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-042",
+    "variant_id": "OP10-042_p1",
+    "name": "騙人布",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "黑"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "自己費用2以上擁有《多雷斯羅薩》特徵的角色卡全數費用+1。【對方回合中】【每回合1次】自己擁有《多雷斯羅薩》特徵的角色卡遭到KO時、或因對手的效果離開場上時，可以發動。若自己的手牌在5張以下時，抽1張卡片。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-043",
+    "variant_id": "OP10-043",
+    "name": "哞西",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "動物",
+      "多雷斯羅薩"
+    ],
+    "effect": "【登場時】可將1張自己擁有《多雷斯羅薩》特徵的領航卡或舞台卡置為休息狀態 ：最多1張自己的角色卡「蒙其・D・魯夫」，在這個回合，獲得【消失】。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-044",
+    "variant_id": "OP10-044",
+    "name": "喀布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "頓達塔族",
+      "多雷斯羅薩"
+    ],
+    "effect": "【登場時】可將1張自己擁有《多雷斯羅薩》特徵的領航卡或舞台卡置為休息狀態 ：將最多1張對手費用1以下的角色卡放回持有者的手牌。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-045",
+    "variant_id": "OP10-045",
+    "name": "卡文迪許",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "貌美海賊團"
+    ],
+    "effect": "【攻擊時】【每回合1次】抽2張卡片，並廢棄1張自己的手牌。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-045",
+    "variant_id": "OP10-045_p1",
+    "name": "卡文迪許",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "貌美海賊團"
+    ],
+    "effect": "【攻擊時】【每回合1次】抽2張卡片，並廢棄1張自己的手牌。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-046",
+    "variant_id": "OP10-046",
+    "name": "居魯士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "【登場時】將最多1張費用5以下的角色卡放回持有者的手牌。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-046",
+    "variant_id": "OP10-046_p1",
+    "name": "居魯士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "【登場時】將最多1張費用5以下的角色卡放回持有者的手牌。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-047",
+    "variant_id": "OP10-047",
+    "name": "可亞拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "【攻擊時】可將1張自己費用3以上擁有《革命軍》特徵的角色卡放回持有者的手牌：這張角色卡，在這個回合，力量值+3000。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-048",
+    "variant_id": "OP10-048",
+    "name": "雜菜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "八寶水軍"
+    ],
+    "effect": "【登場時】可將1張自己擁有《多雷斯羅薩》特徵的領航卡或舞台卡置為休息狀態 ：將最多1張對手費用1以下的角色卡放回持有者的手牌。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-049",
+    "variant_id": "OP10-049",
+    "name": "薩波",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "除了「薩波」以外自己原本費用7以下的角色卡因對手的效果即將離開場上時，可以替換成將這張角色卡放回持有者的手牌。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-050",
+    "variant_id": "OP10-050",
+    "name": "哈爾汀",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "巨人族",
+      "多雷斯羅薩",
+      "新巨兵海賊團"
+    ],
+    "effect": "-",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-051",
+    "variant_id": "OP10-051",
+    "name": "哈克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "魚人族",
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "【咚‼×1】【攻擊時】從自己的卡組上面查看3張卡片，公開最多1張擁有《革命軍》特徵的角色卡，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-052",
+    "variant_id": "OP10-052",
+    "name": "巴特洛馬",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "巴特俱樂部"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】將最多1張費用1以下的角色卡放置在持有者的卡組下面。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-053",
+    "variant_id": "OP10-053",
+    "name": "蓽安",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "頓達塔族",
+      "多雷斯羅薩"
+    ],
+    "effect": "若場上有除了「蓽安」以外自己擁有《頓達塔族》特徵的角色卡時，這張角色卡獲得【防禦】。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-054",
+    "variant_id": "OP10-054",
+    "name": "布魯基利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "-",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-055",
+    "variant_id": "OP10-055",
+    "name": "馬可",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【KO時】將最多1張對手費用4以下的角色卡放回持有者的手牌。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-056",
+    "variant_id": "OP10-056",
+    "name": "蔓雪莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "頓達塔族",
+      "多雷斯羅薩"
+    ],
+    "effect": "【登場時】可將1張自己擁有《多雷斯羅薩》特徵的領航卡或舞台卡置為休息狀態、並將1張自己費用4以上擁有《多雷斯羅薩》特徵的角色卡放回持有者的手牌：將最多1張對手費用4以下的角色卡放回持有者的手牌。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-057",
+    "variant_id": "OP10-057",
+    "name": "雷奧",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "頓達塔族",
+      "多雷斯羅薩"
+    ],
+    "effect": "【登場時】可將1張自己的領航卡或舞台卡置為休息狀態：若自己的領航卡是「騙人布」時，從自己的卡組上面查看5張卡片，公開最多2張除了「雷奧」以外擁有《多雷斯羅薩》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面，並廢棄1張自己的手牌。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-058",
+    "variant_id": "OP10-058",
+    "name": "蕾貝卡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "【登場時】若場上有費用8以上的角色卡，抽1張卡片。之後，公開最多2張自己手牌中除了「蕾貝卡」以外擁有《多雷斯羅薩》特徵費用7以下的角色卡。使公開卡片的其中1張登場，若另1張為費用4以下時以休息狀態登場。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-058",
+    "variant_id": "OP10-058_p1",
+    "name": "蕾貝卡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "【登場時】若場上有費用8以上的角色卡，抽1張卡片。之後，公開最多2張自己手牌中除了「蕾貝卡」以外擁有《多雷斯羅薩》特徵費用7以下的角色卡。使公開卡片的其中1張登場，若另1張為費用4以下時以休息狀態登場。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-059",
+    "variant_id": "OP10-059",
+    "name": "讓我…帶…領…你們…!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "【主要】從自己的卡組上面查看5張卡片，公開最多1張擁有《多雷斯羅薩》特徵的角色卡，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-060",
+    "variant_id": "OP10-060",
+    "name": "防護罩槍",
+    "category": "EVENT",
+    "life": null,
+    "cost": "5",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "巴特俱樂部"
+    ],
+    "effect": "【主要】將最多1張對手力量值6000以下的角色卡放置在持有者的卡組下面。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-061",
+    "variant_id": "OP10-061",
+    "name": "必殺!!遠距離「蓑衣蟲星」",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "【主要】抽1張卡片。之後，將最多1張對手費用2以下的角色卡放回持有者的手牌。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-062",
+    "variant_id": "OP10-062",
+    "name": "維爾莉特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【防禦】【KO時】咚‼-1：若自己的領航卡擁有《唐吉訶德海賊團》特徵時，將最多1張自己廢棄區中紫色的事件卡，加入手牌。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-063",
+    "variant_id": "OP10-063",
+    "name": "賓什莫克・香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "杰爾馬王國",
+      "賓什莫克家"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有包含『杰爾馬』特徵時，從自己的卡組上面查看5張卡片，公開最多1張擁有包含『杰爾馬』特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-064",
+    "variant_id": "OP10-064",
+    "name": "複製兵",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "杰爾馬王國"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-065",
+    "variant_id": "OP10-065",
+    "name": "砂糖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【啟動主要】可將1張自己的咚‼卡置為休息狀態，並將這張角色卡置為休息狀態：從自己的卡組上面查看5張卡片，公開最多1張擁有《唐吉訶德海賊團》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-066",
+    "variant_id": "OP10-066",
+    "name": "喬菈",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【對方攻擊時】【每回合1次】可將2張自己的咚‼卡置為休息狀態：將最多1張對手費用4以下的角色卡置為休息狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-067",
+    "variant_id": "OP10-067",
+    "name": "粉紅先生",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【登場時】咚‼-1(可將自己場上的咚‼卡依指定的數量放回咚‼卡組)：將最多1張自己廢棄區中費用5以下紫色的事件卡，加入手牌。之後，將最多1張自己的咚‼卡置為活動狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-067",
+    "variant_id": "OP10-067_p1",
+    "name": "粉紅先生",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【登場時】咚‼-1(可將自己場上的咚‼卡依指定的數量放回咚‼卡組)：將最多1張自己廢棄區中費用5以下紫色的事件卡，加入手牌。之後，將最多1張自己的咚‼卡置為活動狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-068",
+    "variant_id": "OP10-068",
+    "name": "帝雅曼鐵",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "-",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-069",
+    "variant_id": "OP10-069",
+    "name": "鬥魚",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "動物",
+      "多雷斯羅薩"
+    ],
+    "effect": "【咚‼×1】【攻擊時】咚‼-1(可將自己場上的咚‼卡依指定的數量放回咚‼卡組)：KO最多1張對手費用1以下的角色卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-070",
+    "variant_id": "OP10-070",
+    "name": "托雷波爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】在下一個對手回合結束前，自己原本力量值1000以下的角色卡全數，不會因對手的效果而遭到KO。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-071",
+    "variant_id": "OP10-071",
+    "name": "唐吉訶德・多佛朗明哥",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "王下七武海",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【登場時】咚‼-1：使最多1張自己手牌中費用5以下擁有《唐吉訶德海賊團》特徵的角色卡登場。【對方攻擊時】【每回合1次】可將1張自己的咚‼卡置為休息狀態：從咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-071",
+    "variant_id": "OP10-071_p1",
+    "name": "唐吉訶德・多佛朗明哥",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "王下七武海",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【登場時】咚‼-1：使最多1張自己手牌中費用5以下擁有《唐吉訶德海賊團》特徵的角色卡登場。【對方攻擊時】【每回合1次】可將1張自己的咚‼卡置為休息狀態：從咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-072",
+    "variant_id": "OP10-072",
+    "name": "唐吉訶德・羅希南特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【登場時】可以廢棄1張自己手牌中的事件卡：抽2張卡片。【我方回合結束時】若自己的場上有7張以上咚‼卡時，將最多2張自己的咚‼卡置為活動狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-072",
+    "variant_id": "OP10-072_p1",
+    "name": "唐吉訶德・羅希南特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【登場時】可以廢棄1張自己手牌中的事件卡：抽2張卡片。【我方回合結束時】若自己的場上有7張以上咚‼卡時，將最多2張自己的咚‼卡置為活動狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-073",
+    "variant_id": "OP10-073",
+    "name": "水牛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "-",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-074",
+    "variant_id": "OP10-074",
+    "name": "皮卡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【每回合1次】若這張角色卡因對手的效果遭到KO時，可以替換成將2張自己活動狀態的咚‼卡置為休息狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-075",
+    "variant_id": "OP10-075",
+    "name": "弗克西",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "1000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "【啟動主要】可將這張角色卡放置在廢棄區：若自己場上的咚‼卡少於等於對手場上的咚‼卡時，抽1張卡片。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-076",
+    "variant_id": "OP10-076",
+    "name": "BABY5",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "1000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【登場時】可以廢棄1張自己的手牌：若自己的領航卡擁有《唐吉訶德海賊團》特徵時，從咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-077",
+    "variant_id": "OP10-077",
+    "name": "貝拉密",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【防禦時】可將2張自己的咚‼卡置為休息狀態：從咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-078",
+    "variant_id": "OP10-078",
+    "name": "我絕對不會放過嘲笑我家人的傢伙…!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "王下七武海",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【主要】/【反擊】從自己的卡組上面查看3張卡片，公開最多1張除了「我絕對不會放過嘲笑我家人的傢伙…!!!」以外擁有《唐吉訶德海賊團》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-079",
+    "variant_id": "OP10-079",
+    "name": "神誅殺",
+    "category": "EVENT",
+    "life": null,
+    "cost": "5",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "王下七武海",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【主要】KO最多1張對手費用5以下的角色卡。之後，從咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-080",
+    "variant_id": "OP10-080",
+    "name": "小熊玩具",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【反擊】最多1張自己的領航卡或角色卡，在這場對戰中，力量值+4000。之後，若自己的場上有7張以上咚‼卡、而且自己的手牌在5張以下時，抽1張卡片。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-081",
+    "variant_id": "OP10-081",
+    "name": "騙人布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】可將1張自己擁有《多雷斯羅薩》特徵的領航卡或舞台卡置為休息狀態 ：KO最多1張對手費用2以下的角色卡。之後，將2張自己卡組上面的卡片放置在廢棄區。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-082",
+    "variant_id": "OP10-082",
+    "name": "庫山",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "前海軍",
+      "黑鬍子海賊團"
+    ],
+    "effect": "這張角色卡不會因對手的效果而離開場上。【啟動主要】可將這張角色卡放置在廢棄區：抽1張卡片。之後，使最多1張自己廢棄區中除了「庫山」以外費用5以下擁有《黑鬍子海賊團》特徵的角色卡登場。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-082",
+    "variant_id": "OP10-082_p1",
+    "name": "庫山",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "前海軍",
+      "黑鬍子海賊團"
+    ],
+    "effect": "這張角色卡不會因對手的效果而離開場上。【啟動主要】可將這張角色卡放置在廢棄區：抽1張卡片。之後，使最多1張自己廢棄區中除了「庫山」以外費用5以下擁有《黑鬍子海賊團》特徵的角色卡登場。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-083",
+    "variant_id": "OP10-083",
+    "name": "光月桃之助",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "和之國",
+      "光月家"
+    ],
+    "effect": "【啟動主要】可將這張角色卡和1張自己擁有《多雷斯羅薩》特徵的領航卡或舞台卡置為休息狀態 ：最多1張對手的角色卡，在這個回合，費用-2。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-084",
+    "variant_id": "OP10-084",
+    "name": "薩方・烏爾夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "巨人族",
+      "黑鬍子海賊團"
+    ],
+    "effect": "-",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-085",
+    "variant_id": "OP10-085",
+    "name": "吉札士・伯吉斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "黑鬍子海賊團"
+    ],
+    "effect": "【咚‼×1】若自己廢棄區有8張以上卡片時，這張角色卡獲得【速攻】。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-086",
+    "variant_id": "OP10-086",
+    "name": "矢龍",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "黑鬍子海賊團"
+    ],
+    "effect": "【對方回合中】這張角色卡的力量值+2000。【啟動主要】【每回合1次】若自己的領航卡擁有《黑鬍子海賊團》特徵，而且是這張角色卡登場的回合時，KO最多1張對手原本費用3以下的角色卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-087",
+    "variant_id": "OP10-087",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "動物",
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "【啟動主要】可將這張角色卡和1張自己擁有《多雷斯羅薩》特徵的領航卡或舞台卡置為休息狀態 ：若對手的手牌有5張以上時，對手廢棄1張自身的手牌。之後，將2張自己卡組上面的卡片放置在廢棄區。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-088",
+    "variant_id": "OP10-088",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "【啟動主要】可將這張角色卡和1張自己擁有《多雷斯羅薩》特徵的領航卡或舞台卡置為休息狀態 ：抽1張卡片。之後，將2張自己卡組上面的卡片放置在廢棄區。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-089",
+    "variant_id": "OP10-089",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-090",
+    "variant_id": "OP10-090",
+    "name": "佛朗基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "【防禦】【KO時】使最多1張自己廢棄區中費用3以下擁有《多雷斯羅薩》特徵的角色卡，以休息狀態登場。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-090",
+    "variant_id": "OP10-090_p1",
+    "name": "佛朗基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "【防禦】【KO時】使最多1張自己廢棄區中費用3以下擁有《多雷斯羅薩》特徵的角色卡，以休息狀態登場。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-091",
+    "variant_id": "OP10-091",
+    "name": "布魯克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "【啟動主要】可將這張角色卡和1張自己擁有《多雷斯羅薩》特徵的領航卡或舞台卡置為休息狀態 ：KO最多1張對手費用1以下的角色卡。之後，將2張自己卡組上面的卡片放置在廢棄區。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-092",
+    "variant_id": "OP10-092",
+    "name": "培羅娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】可將2張自己廢棄區中擁有《恐怖三桅帆船海賊團》特徵的卡片依任意順序放置在卡組下面：最多1張自己除了「培羅娜」以外的角色卡，在這個回合，力量值+2000。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-093",
+    "variant_id": "OP10-093",
+    "name": "荷敏聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "天龍人"
+    ],
+    "effect": "【啟動主要】可將這張角色卡放置在廢棄區：最多1張自己黑色的角色卡，在下一個對手回合結束前，費用+3。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-094",
+    "variant_id": "OP10-094",
+    "name": "龍馬",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "和之國",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【咚‼×1】這張角色卡獲得【雙重攻擊】。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-095",
+    "variant_id": "OP10-095",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】可將1張自己擁有《多雷斯羅薩》特徵的領航卡或舞台卡置為休息狀態 ：KO最多1張對手費用4以下的角色卡。之後，將2張自己卡組上面的卡片放置在廢棄區。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-096",
+    "variant_id": "OP10-096",
+    "name": "已經不需要王下七武海了…!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【主要】KO最多1張對手費用8以下擁有《王下七武海》特徵的角色卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-097",
+    "variant_id": "OP10-097",
+    "name": "橡膠犀榴彈砲",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【主要】最多1張自己擁有《多雷斯羅薩》特徵的角色卡，在這個回合，力量值+2000。之後，若自己廢棄區有10張以上卡片時，該張卡片，在這個回合，獲得【消失】。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-098",
+    "variant_id": "OP10-098",
+    "name": "解放",
+    "category": "EVENT",
+    "life": null,
+    "cost": "6",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "黑鬍子海賊團"
+    ],
+    "effect": "【主要】若自己的角色卡比對手的角色卡少2張以上時，KO對手最多1張原本費用6以下的角色卡和最多1張原本費用4以下的角色卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-099",
+    "variant_id": "OP10-099",
+    "name": "尤斯塔斯・基德",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "超新星",
+      "基德海賊團"
+    ],
+    "effect": "【我方回合結束時】可將1張自己生命值區上面的卡片翻成正面朝上：將最多1張自己費用3至8擁有《超新星》特徵的角色卡，置為活動狀態、且該張角色卡，在下一個對手回合結束前，獲得【防禦】。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-099",
+    "variant_id": "OP10-099_p1",
+    "name": "尤斯塔斯・基德",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "超新星",
+      "基德海賊團"
+    ],
+    "effect": "【我方回合結束時】可將1張自己生命值區上面的卡片翻成正面朝上：將最多1張自己費用3至8擁有《超新星》特徵的角色卡，置為活動狀態、且該張角色卡，在下一個對手回合結束前，獲得【防禦】。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-100",
+    "variant_id": "OP10-100",
+    "name": "雷電",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "【咚‼×1】【攻擊時】將最多1張對手費用數值在雙方生命值卡合計張數以下的角色卡置為休息狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-101",
+    "variant_id": "OP10-101",
+    "name": "烏魯基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "超新星",
+      "破戒僧海賊團"
+    ],
+    "effect": "-",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-102",
+    "variant_id": "OP10-102",
+    "name": "艾波利歐・伊娃柯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "【啟動主要】【每回合1次】最多3張自己擁有《革命軍》特徵的角色卡，在這個回合，力量值+1000。之後，將1張自己生命值區上面的卡片加入手牌。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-103",
+    "variant_id": "OP10-103",
+    "name": "卡波涅・培基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "超新星",
+      "火戰車海賊團"
+    ],
+    "effect": "【登場時】可將1張自己生命值區上面或下面的卡片加入手牌：將最多1張自己手牌中擁有《超新星》特徵的角色卡，以正面朝上加入生命值區上面。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-104",
+    "variant_id": "OP10-104",
+    "name": "格列佛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "超新星",
+      "格列佛海賊團"
+    ],
+    "effect": "【咚!!×1】若自己的領航卡擁有《超新星》特徵、對手的生命值卡在3張以上時，這張角色卡在對戰中不會遭到KO。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-105",
+    "variant_id": "OP10-105",
+    "name": "卡文迪許",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "貌美海賊團"
+    ],
+    "effect": "-",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-106",
+    "variant_id": "OP10-106",
+    "name": "奇拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "超新星",
+      "基德海賊團"
+    ],
+    "effect": "【KO時】若自己的領航卡擁有《超新星》特徵時，從自己的卡組上面查看3張卡片，公開最多1張擁有《超新星》或《基德海賊團》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-107",
+    "variant_id": "OP10-107",
+    "name": "珠寶・波妮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "超新星",
+      "波妮海賊團"
+    ],
+    "effect": "【防禦】【登場時】可將1張自己生命值區上面或下面的卡片加入手牌：將最多1張自己手牌中費用5擁有《超新星》特徵的角色卡，以正面朝上加入生命值區上面。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-108",
+    "variant_id": "OP10-108",
+    "name": "刮盤人・亞普",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "超新星",
+      "ONAIR海賊團"
+    ],
+    "effect": "若場上有除了「刮盤人・亞普」以外自己黃色擁有《超新星》特徵的角色卡時，這張角色卡獲得【防禦】。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-109",
+    "variant_id": "OP10-109",
+    "name": "巴吉魯・霍金斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "超新星",
+      "霍金斯海賊團"
+    ],
+    "effect": "【KO時】將最多1張對手生命值區上面的卡片放置在廢棄區。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-110",
+    "variant_id": "OP10-110",
+    "name": "希特＆瓦耶",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬/特",
+    "block": "3",
+    "features": [
+      "基德海賊團"
+    ],
+    "effect": "【登場時】將最多1張對手費用數值在對手的生命值卡張數以下的角色卡置為休息狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-111",
+    "variant_id": "OP10-111",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張除了「蒙其・D・魯夫」以外擁有《超新星》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-111",
+    "variant_id": "OP10-111_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張除了「蒙其・D・魯夫」以外擁有《超新星》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-112",
+    "variant_id": "OP10-112",
+    "name": "尤斯塔斯・基德",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "超新星",
+      "基德海賊團"
+    ],
+    "effect": "【登場時】可將這張角色卡置為休息狀態：將最多1張對手生命值區上面的卡片放置在廢棄區。【我方回合結束時】若對手的生命值卡在2張以下時，抽1張卡片，並廢棄1張自己的手牌。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-112",
+    "variant_id": "OP10-112_p1",
+    "name": "尤斯塔斯・基德",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "超新星",
+      "基德海賊團"
+    ],
+    "effect": "【登場時】可將這張角色卡置為休息狀態：將最多1張對手生命值區上面的卡片放置在廢棄區。【我方回合結束時】若對手的生命值卡在2張以下時，抽1張卡片，並廢棄1張自己的手牌。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-113",
+    "variant_id": "OP10-113",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "若自己的生命值卡張數比對手少時，這張角色卡獲得【速攻】。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-114",
+    "variant_id": "OP10-114",
+    "name": "X・多雷古",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "超新星",
+      "海軍",
+      "多雷古海賊團"
+    ],
+    "effect": "【啟動主要】可將這張角色卡置為休息狀態：自己的生命值卡張數少於等於對手的生命值卡張數時，將最多1張對手費用4以下的角色卡置為休息狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-115",
+    "variant_id": "OP10-115",
+    "name": "我們在「新世界」再見吧",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "超新星",
+      "基德海賊團"
+    ],
+    "effect": "【反擊】最多1張自己的領航卡或角色卡，在這場對戰中，力量值+4000。之後，若自己的生命值卡為0張時，抽1張卡片。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-116",
+    "variant_id": "OP10-116",
+    "name": "電磁砲",
+    "category": "EVENT",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "超新星",
+      "基德海賊團"
+    ],
+    "effect": "【主要】查看最多1張自己或對手生命值區上面的卡片，並放置在生命值區的上面或下面。之後，KO最多1張對手費用5以下的角色卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-117",
+    "variant_id": "OP10-117",
+    "name": "ROOM",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "【反擊】若自己的生命值卡在1張以下時，最多1張自己的領航卡或角色卡，在這場對戰中，力量值+3000。之後，將最多1張自己費用5以下的角色卡置為活動狀態。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-118",
+    "variant_id": "OP10-118",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "這張角色卡每回合1次不會因對手的效果而遭到KO。【攻擊時】可將3張自己廢棄區中的卡片依任意順序放置在卡組下面：若對手的手牌有5張以上時，對手廢棄1張自身的手牌。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-118",
+    "variant_id": "OP10-118_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "這張角色卡每回合1次不會因對手的效果而遭到KO。【攻擊時】可將3張自己廢棄區中的卡片依任意順序放置在卡組下面：若對手的手牌有5張以上時，對手廢棄1張自身的手牌。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-119",
+    "variant_id": "OP10-119",
+    "name": "托拉法爾加・羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "【登場時】公開最多1張自己手牌中擁有《超新星》特徵的角色卡，並以背面朝上加入生命值區上面。之後，附加最多1張休息狀態的咚‼卡在1張自己擁有《超新星》特徵的領航卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-119",
+    "variant_id": "OP10-119_p1",
+    "name": "托拉法爾加・羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "【登場時】公開最多1張自己手牌中擁有《超新星》特徵的角色卡，並以背面朝上加入生命值區上面。之後，附加最多1張休息狀態的咚‼卡在1張自己擁有《超新星》特徵的領航卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-119",
+    "variant_id": "OP10-119_p2",
+    "name": "托拉法爾加・羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "【登場時】公開最多1張自己手牌中擁有《超新星》特徵的角色卡，並以背面朝上加入生命值區上面。之後，附加最多1張休息狀態的咚‼卡在1張自己擁有《超新星》特徵的領航卡。",
+    "source": "王族血脈【OP-10】"
+  }
+]

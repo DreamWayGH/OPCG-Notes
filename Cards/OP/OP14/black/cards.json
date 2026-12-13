@@ -1,0 +1,596 @@
+[
+  {
+    "card_id": "OP14-079",
+    "variant_id": "OP14-079",
+    "name": "克洛克達爾",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "對手的角色卡全數，不會因自己的效果而離開場上。【啟動主要】【每回合1次】可以KO1張自己擁有包含『B・W』特徵的角色卡：最多1張對手的角色卡，在這個回合，費用-10。之後，可將2張自己卡組上面的卡片放置在廢棄區。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-079",
+    "variant_id": "OP14-079_p1",
+    "name": "克洛克達爾",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "對手的角色卡全數，不會因自己的效果而離開場上。【啟動主要】【每回合1次】可以KO1張自己擁有包含『B・W』特徵的角色卡：最多1張對手的角色卡，在這個回合，費用-10。之後，可將2張自己卡組上面的卡片放置在廢棄區。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-080",
+    "variant_id": "OP14-080",
+    "name": "月光・摩利亞",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】可以KO1張自己擁有《恐怖三桅帆船海賊團》特徵的角色卡：自己的領航卡和角色卡全數，在這個回合，力量值+1000。【攻擊時】可以廢棄3張自己的手牌：將最多1張自己卡組上面的卡片加入生命值區上面。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-080",
+    "variant_id": "OP14-080_p1",
+    "name": "月光・摩利亞",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】可以KO1張自己擁有《恐怖三桅帆船海賊團》特徵的角色卡：自己的領航卡和角色卡全數，在這個回合，力量值+1000。【攻擊時】可以廢棄3張自己的手牌：將最多1張自己卡組上面的卡片加入生命值區上面。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-081",
+    "variant_id": "OP14-081",
+    "name": "蜘蛛鼠",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【登場時】將3張自己卡組上面的卡片放置在廢棄區。【KO時】KO最多1張對手原本費用1的角色卡。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-082",
+    "variant_id": "OP14-082",
+    "name": "噗查克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【KO時】自己擁有《恐怖三桅帆船海賊團》特徵的角色卡全數，在下一個對手結束階段結束前，費用+4。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-083",
+    "variant_id": "OP14-083",
+    "name": "Miss星期三",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【啟動主要】可將這張角色卡放置在廢棄區：最多1張對手費用0的角色卡，在這個回合，力量值-3000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-084",
+    "variant_id": "OP14-084",
+    "name": "Miss All星期天",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有包含『B・W』特徵時，使自己廢棄區中擁有包含『B・W』特徵、費用4以下和費用1的角色卡最多各1張登場。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-084",
+    "variant_id": "OP14-084_p1",
+    "name": "Miss All星期天",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有包含『B・W』特徵時，使自己廢棄區中擁有包含『B・W』特徵、費用4以下和費用1的角色卡最多各1張登場。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-085",
+    "variant_id": "OP14-085",
+    "name": "Miss黃金週(瑪莉安奴)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【KO時】抽2張卡片，並廢棄2張自己的手牌。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-086",
+    "variant_id": "OP14-086",
+    "name": "Miss雙手指(薩菈)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "B・W"
+    ],
+    "effect": "若自己廢棄區有7張以上卡片時，這張角色卡的力量值+1000、自己擁有包含『B・W』特徵的角色卡全數費用+2。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-087",
+    "variant_id": "OP14-087",
+    "name": "Miss情人節(米琪塔)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有包含『B・W』特徵時，從自己的卡組上面查看4張卡片，公開最多1張除了「Miss情人節(米琪塔)」以外擁有包含『B・W』特徵的卡片，並加入手牌。之後，將其餘卡片放到廢棄區。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-088",
+    "variant_id": "OP14-088",
+    "name": "Miss聖誕節(多蘿菲)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【KO時】若自己的領航卡擁有包含『B・W』特徵時，抽1張卡片，並KO最多1張對手費用1的舞台卡。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-089",
+    "variant_id": "OP14-089",
+    "name": "龍馬",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "和之國",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【KO時】抽2張卡片，並廢棄2張自己的手牌。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-090",
+    "variant_id": "OP14-090",
+    "name": "Mr.1(達茲・波涅士)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "B・W"
+    ],
+    "effect": "若場上有費用0或8以上的角色卡時，這張角色卡在登場的回合即可攻擊角色卡。【登場時】將最多1張對手費用0的角色卡置為休息狀態。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-090",
+    "variant_id": "OP14-090_p1",
+    "name": "Mr.1(達茲・波涅士)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "B・W"
+    ],
+    "effect": "若場上有費用0或8以上的角色卡時，這張角色卡在登場的回合即可攻擊角色卡。【登場時】將最多1張對手費用0的角色卡置為休息狀態。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-091",
+    "variant_id": "OP14-091",
+    "name": "Mr.2・馮・克雷(班薩姆)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【KO時】使最多1張自己手牌或廢棄區中除了「Mr.2・馮・克雷(班薩姆)」以外費用5以下擁有包含『B・W』特徵的角色卡登場。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-091",
+    "variant_id": "OP14-091_p1",
+    "name": "Mr.2・馮・克雷(班薩姆)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【KO時】使最多1張自己手牌或廢棄區中除了「Mr.2・馮・克雷(班薩姆)」以外費用5以下擁有包含『B・W』特徵的角色卡登場。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-092",
+    "variant_id": "OP14-092",
+    "name": "Mr.3(賈爾迪諾)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【對方回合中】【每回合1次】若這張角色卡即將遭到KO時，可以替換成將3張自己廢棄區中的卡片依任意順序放置在卡組下面。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-093",
+    "variant_id": "OP14-093",
+    "name": "Mr.4(貝布)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【防禦】【KO時】將最多1張自己廢棄區中費用8以下擁有包含『B・W』特徵的角色卡，加入手牌。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-094",
+    "variant_id": "OP14-094",
+    "name": "Mr.5(傑姆)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】若場上有費用0或8以上的角色卡時，抽2張卡片，並廢棄1張自己的手牌。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-095",
+    "variant_id": "OP14-095",
+    "name": "Mr.9",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "B・W"
+    ],
+    "effect": "-",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-096",
+    "variant_id": "OP14-096",
+    "name": "侵蝕輪迴",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "【主要】可將2張自己的咚‼卡置為休息狀態：最多1張對手費用5以下的角色卡，在這個回合，效果無效。【反擊】若自己廢棄區有10張以上卡片時，最多1張自己的領航卡或角色卡，在這場對戰中，力量值+4000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-096",
+    "variant_id": "OP14-096_p1",
+    "name": "侵蝕輪迴",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "【主要】可將2張自己的咚‼卡置為休息狀態：最多1張對手費用5以下的角色卡，在這個回合，效果無效。【反擊】若自己廢棄區有10張以上卡片時，最多1張自己的領航卡或角色卡，在這場對戰中，力量值+4000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-097",
+    "variant_id": "OP14-097",
+    "name": "快讓我成為海賊王吧!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【主要】從自己的卡組上面查看3張卡片，公開最多1張除了「快讓我成為海賊王吧!!!」以外擁有《恐怖三桅帆船海賊團》特徵的卡片，並加入手牌。之後，將其餘卡片放到廢棄區。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-098",
+    "variant_id": "OP14-098",
+    "name": "三日月形砂丘",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "推進城",
+      "元B・W"
+    ],
+    "effect": "【主要】若場上有費用0或8以上的角色卡時，自己擁有包含『B・W』特徵的角色卡全數，在下一個對手結束階段結束前，費用+3。【反擊】自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-099",
+    "variant_id": "OP14-099",
+    "name": "不服氣嗎？",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "【主要】從自己的卡組上面查看3張卡片，公開最多1張除了「不服氣嗎？」以外擁有包含『B・W』特徵的卡片，並加入手牌。之後，將其餘卡片放到廢棄區。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-120",
+    "variant_id": "OP14-120",
+    "name": "克洛克達爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "【登場時】最多1張對手費用9以下的角色卡，在下一個對手結束階段結束前，無法進行攻擊。之後，若場上有對手費用0或8以上的角色卡時，抽1張卡片。【KO時】可以廢棄1張自己的手牌：使這張角色卡從廢棄區中登場。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-120",
+    "variant_id": "OP14-120_p1",
+    "name": "克洛克達爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "【登場時】最多1張對手費用9以下的角色卡，在下一個對手結束階段結束前，無法進行攻擊。之後，若場上有對手費用0或8以上的角色卡時，抽1張卡片。【KO時】可以廢棄1張自己的手牌：使這張角色卡從廢棄區中登場。",
+    "source": "蒼海的七傑【OP-14】"
+  }
+]

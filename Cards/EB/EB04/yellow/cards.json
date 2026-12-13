@@ -1,0 +1,365 @@
+[
+  {
+    "card_id": "EB04-001",
+    "variant_id": "EB04-001",
+    "name": "珠寶・波妮",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "波妮海賊團"
+    ],
+    "effect": "對手回合生命1張以下時，此領袖力量+2000。每回合一次可使對手1張角色本回合-1000；之後若我方生命至少2張，可將生命頂卡加入手牌。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-001",
+    "variant_id": "EB04-001_p1",
+    "name": "珠寶・波妮",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "波妮海賊團"
+    ],
+    "effect": "對手回合生命1張以下時，此領袖力量+2000。每回合一次可使對手1張角色本回合-1000；之後若我方生命至少2張，可將生命頂卡加入手牌。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-051",
+    "variant_id": "EB04-051",
+    "name": "艾米思",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "蛋頭"
+    ],
+    "effect": "除非場上有原本力量12000以上角色，否則此卡不能攻擊。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-052",
+    "variant_id": "EB04-052",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "攻擊時此卡本回合原本力量變為對手領袖力量；被KO時若我方生命2張以下，可從手牌登場1張力量6000以下黃色角色。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-052",
+    "variant_id": "EB04-052_p1",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "攻擊時此卡本回合原本力量變為對手領袖力量；被KO時若我方生命2張以下，可從手牌登場1張力量6000以下黃色角色。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-053",
+    "variant_id": "EB04-053",
+    "name": "戰桃丸",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "海軍"
+    ],
+    "effect": "具有防禦能力；防禦時若我方生命2張以下，抽1張。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-054",
+    "variant_id": "EB04-054",
+    "name": "巴索羅繆・大熊",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "革命軍"
+    ],
+    "effect": "登場時若我方生命2張以下，可將牌組頂卡加入生命區頂；被KO時可將對手生命頂卡加入其手牌。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-055",
+    "variant_id": "EB04-055",
+    "name": "巴索羅繆・大熊",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "革命軍"
+    ],
+    "effect": "被KO時可從手牌登場1張費用4以下《革命軍》角色。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-056",
+    "variant_id": "EB04-056",
+    "name": "和平主義者",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "生物兵器",
+      "蛋頭",
+      "海軍"
+    ],
+    "effect": "若我方有珠寶・波妮且生命為0，此卡獲得防禦能力。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-057",
+    "variant_id": "EB04-057",
+    "name": "貝卡帕庫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "歐哈拉",
+      "科学者"
+    ],
+    "effect": "我方生命2張以下時，黃色《科學家》角色不會因對手效果離場；咚!!×1，此卡獲得防禦能力。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-058",
+    "variant_id": "EB04-058",
+    "name": "波爾薩利諾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "海軍"
+    ],
+    "effect": "具有防禦能力；登場時若我方生命2張以下，可將牌組頂卡加入生命區頂。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-058",
+    "variant_id": "EB04-058_p1",
+    "name": "波爾薩利諾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "海軍"
+    ],
+    "effect": "具有防禦能力；登場時若我方生命2張以下，可將牌組頂卡加入生命區頂。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-059",
+    "variant_id": "EB04-059",
+    "name": "黑繩・大龍卷",
+    "category": "EVENT",
+    "life": null,
+    "cost": "6",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "魚人島",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "主要階段可將我方生命頂卡翻為正面；若我方角色比對手少，KO對手最多1張費用6以下角色及最多1張費用5以下角色。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-060",
+    "variant_id": "EB04-060",
+    "name": "橡膠鷹槍亂打",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "主要階段可將我方生命頂卡或底卡加入手牌；將手牌1張《蛋頭》角色正面朝上放到生命頂，並使對手1張角色本回合-1000。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-061",
+    "variant_id": "EB04-061",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "若我方生命1張以下，此卡在手牌中費用-1；登場時可棄1張手牌，使我方領袖至下一個對手回合結束前+2000，並使此卡同期間獲得防禦能力。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-061",
+    "variant_id": "EB04-061_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "若我方生命1張以下，此卡在手牌中費用-1；登場時可棄1張手牌，使我方領袖至下一個對手回合結束前+2000，並使此卡同期間獲得防禦能力。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "OP11-106",
+    "variant_id": "OP11-106_p2",
+    "name": "宙斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "歡樂友人",
+      "BIG MOM海賊團"
+    ],
+    "effect": "登場時可將我方生命頂卡或底卡加入手牌，KO對手1張費用5以下角色。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  }
+]

@@ -1,0 +1,460 @@
+[
+  {
+    "card_id": "OP16-080",
+    "variant_id": "OP16-080",
+    "name": "馬歇爾・D・汀奇",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "黑鬍子海賊團"
+    ],
+    "effect": "【對方回合中】自己的角色卡全數費用+1。【對方攻擊時】【每回合1次】可以廢棄1張自己手牌中持有【觸發器】的卡片：將該攻擊的對象換成這張領航卡或自己擁有《黑鬍子海賊團》特徵的角色卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-080",
+    "variant_id": "OP16-080_p1",
+    "name": "馬歇爾・D・汀奇",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "黑鬍子海賊團"
+    ],
+    "effect": "【對方回合中】自己的角色卡全數費用+1。【對方攻擊時】【每回合1次】可以廢棄1張自己手牌中持有【觸發器】的卡片：將該攻擊的對象換成這張領航卡或自己擁有《黑鬍子海賊團》特徵的角色卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-102",
+    "variant_id": "OP16-102",
+    "name": "亞帕羅・比薩羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "推進城",
+      "黑鬍子海賊團"
+    ],
+    "effect": "【KO時】抽1張卡片，並使最多1張自己手牌或廢棄區中的「蜂巢」登場。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-103",
+    "variant_id": "OP16-103",
+    "name": "范・歐葛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "5",
+    "features": [
+      "黑鬍子海賊團"
+    ],
+    "effect": "【對方回合中】【KO時】若自己的領航卡擁有《黑鬍子海賊團》特徵時，抽1張卡片，最多1張對手的領航卡或角色卡，在這個回合，力量值-3000。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-104",
+    "variant_id": "OP16-104",
+    "name": "卡達莉納・戴彭",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "推進城",
+      "黑鬍子海賊團"
+    ],
+    "effect": "【攻擊時】選擇最多1張對手的角色卡。這張角色卡原本的力量值，在這個回合，變成和選擇的角色卡的力量值相同。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-105",
+    "variant_id": "OP16-105",
+    "name": "月光・摩利亞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "-",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-106",
+    "variant_id": "OP16-106",
+    "name": "薩方・烏爾夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "巨人族",
+      "推進城",
+      "黑鬍子海賊團"
+    ],
+    "effect": "【KO時】若自己的領航卡擁有《黑鬍子海賊團》特徵時，抽1張卡片，最多1張自己的領航卡或角色卡，在這個回合，原本的力量值變更成7000。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-107",
+    "variant_id": "OP16-107",
+    "name": "吉札士・伯吉斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "黑鬍子海賊團"
+    ],
+    "effect": "【KO時】將最多1張對手生命值區上面的卡片，加入持有者的手牌。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-108",
+    "variant_id": "OP16-108",
+    "name": "矢龍",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "推進城",
+      "黑鬍子海賊團"
+    ],
+    "effect": "【登場時】可以廢棄1張自己的手牌：將最多1張自己廢棄區中費用6以下擁有《黑鬍子海賊團》特徵的卡片，以正面朝上加入生命值區上面。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-108",
+    "variant_id": "OP16-108_p1",
+    "name": "矢龍",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "推進城",
+      "黑鬍子海賊團"
+    ],
+    "effect": "【登場時】可以廢棄1張自己的手牌：將最多1張自己廢棄區中費用6以下擁有《黑鬍子海賊團》特徵的卡片，以正面朝上加入生命值區上面。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-109",
+    "variant_id": "OP16-109",
+    "name": "Q醫生",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "黑鬍子海賊團"
+    ],
+    "effect": "【KO時】若自己的領航卡擁有《黑鬍子海賊團》特徵時，抽1張卡片，並KO最多2張對手費用1以下的角色卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-110",
+    "variant_id": "OP16-110",
+    "name": "巴斯可・簫特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "推進城",
+      "黑鬍子海賊團"
+    ],
+    "effect": "【KO時】抽1張卡片，並將最多1張對手費用6以下的角色卡置為休息狀態。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-111",
+    "variant_id": "OP16-111",
+    "name": "波雅・桑塔索妮雅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "九蛇海賊團"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-112",
+    "variant_id": "OP16-112",
+    "name": "波雅・漢考克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "九蛇海賊團"
+    ],
+    "effect": "-",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-113",
+    "variant_id": "OP16-113",
+    "name": "波雅・瑪莉哥德",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "九蛇海賊團"
+    ],
+    "effect": "若自己的生命值卡在2張以下時，這張角色卡獲得【防禦】。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-114",
+    "variant_id": "OP16-114",
+    "name": "拉菲特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "黑鬍子海賊團"
+    ],
+    "effect": "【KO時】KO最多1張對手費用4以下的角色卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-115",
+    "variant_id": "OP16-115",
+    "name": "闇水",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "黑鬍子海賊團"
+    ],
+    "effect": "【主要】若自己的領航卡擁有《黑鬍子海賊團》特徵時，將最多1張自己廢棄區中除了「闇水」以外持有【觸發器】的卡片，加入手牌。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-116",
+    "variant_id": "OP16-116",
+    "name": "賊哈哈哈哈哈哈！",
+    "category": "EVENT",
+    "life": null,
+    "cost": "8",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "黑鬍子海賊團"
+    ],
+    "effect": "【主要】若自己的場上有10張咚‼卡時，使最多1張自己手牌中的「馬歇爾・D・汀奇」登場。之後，將最多1張對手生命值區上面的卡片，加入持有者的手牌。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-116",
+    "variant_id": "OP16-116_p1",
+    "name": "賊哈哈哈哈哈哈！",
+    "category": "EVENT",
+    "life": null,
+    "cost": "8",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "黑鬍子海賊團"
+    ],
+    "effect": "【主要】若自己的場上有10張咚‼卡時，使最多1張自己手牌中的「馬歇爾・D・汀奇」登場。之後，將最多1張對手生命值區上面的卡片，加入持有者的手牌。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-117",
+    "variant_id": "OP16-117",
+    "name": "黑暗地道",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "黑鬍子海賊團"
+    ],
+    "effect": "【主要】可以廢棄1張自己手牌中持有【觸發器】的卡片：最多1張對手費用8以下的角色卡，在這個回合，效果無效。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-119",
+    "variant_id": "OP16-119",
+    "name": "馬歇爾・D・汀奇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "黑鬍子海賊團"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看3張卡片，將最多1張卡片加入生命值區上面。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-119",
+    "variant_id": "OP16-119_p1",
+    "name": "馬歇爾・D・汀奇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "黑鬍子海賊團"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看3張卡片，將最多1張卡片加入生命值區上面。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "決戰時刻【OP-16】"
+  }
+]

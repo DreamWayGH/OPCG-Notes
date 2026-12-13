@@ -1,0 +1,246 @@
+[
+  {
+    "card_id": "EB05-041",
+    "variant_id": "EB05-041",
+    "name": "可亞拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-042",
+    "variant_id": "EB05-042",
+    "name": "忍",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "登場抽2張，然後棄2張手牌。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-043",
+    "variant_id": "EB05-043",
+    "name": "培羅娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "被KO時選擇KO對手1張費用6以下角色，或將其轉為休息。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-043",
+    "variant_id": "EB05-043_p1",
+    "name": "培羅娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "被KO時選擇KO對手1張費用6以下角色，或將其轉為休息。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-044",
+    "variant_id": "EB05-044",
+    "name": "Miss父親節",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "射",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "登場時若領袖有《B・W》特徵且對手場上有費用0角色，對手領袖本回合-1000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-045",
+    "variant_id": "EB05-045",
+    "name": "Miss星期一",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "登場時KO我方1張《B・W》角色；被KO時查看牌組頂3張，最多拿取1張《B・W》卡，其餘送入廢棄區。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-046",
+    "variant_id": "EB05-046",
+    "name": "大和",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "若場上有對手原力量8000以上角色，此卡獲得防禦能力並+3000。對手攻擊時可棄1張手牌；若我方廢棄區至少10張卡，我方領袖本回合原力量視為7000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-046",
+    "variant_id": "EB05-046_p1",
+    "name": "大和",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "若場上有對手原力量8000以上角色，此卡獲得防禦能力並+3000。對手攻擊時可棄1張手牌；若我方廢棄區至少10張卡，我方領袖本回合原力量視為7000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-047",
+    "variant_id": "EB05-047",
+    "name": "雷普莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "巨人族",
+      "艾爾帕布"
+    ],
+    "effect": "此卡費用+12；登場時可棄1張手牌，使我方廢棄區1張費用2以下角色登場。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-048",
+    "variant_id": "EB05-048",
+    "name": "刺蝟炸彈",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "主要階段可將1張咚!!轉為休息並KO我方1張《B・W》角色，使對手所有費用0角色本回合不能發動防禦能力；反擊時我方領袖永久+3000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-049",
+    "variant_id": "EB05-049",
+    "name": "特大鬼魂",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "主要階段可KO我方1張《恐怖三桅帆船海賊團》角色，使對手1張角色本回合費用-3；反擊時可KO我方同特徵角色，使我方領袖或角色永久+4000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "OP17-081",
+    "variant_id": "OP17-081_p1",
+    "name": "桂樂茲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "巨人族",
+      "艾爾帕布",
+      "新巨兵海賊團"
+    ],
+    "effect": "若領袖有《艾爾帕布》特徵，此卡費用+12；登場時可棄1張手牌，將我方廢棄區1張非桂樂茲且費用8以下角色加入手牌。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  }
+]

@@ -1,0 +1,379 @@
+[
+  {
+    "card_id": "EB01-001",
+    "variant_id": "EB01-001_p2",
+    "name": "光月御田",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "和之國",
+      "光月家"
+    ],
+    "effect": "規則上，我方《和之國》角色都獲得反擊+1000；咚!!×1攻擊時，若我方有費用5以上《和之國》角色，此領袖到下個我方回合開始前+1000。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-001",
+    "variant_id": "EB02-001",
+    "name": "飛毛腿",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "動物",
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-002",
+    "variant_id": "EB02-002",
+    "name": "薩波",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "主要階段可休息此卡，使我方1張不同名《革命軍》角色本回合+2000。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-003",
+    "variant_id": "EB02-003",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "動物",
+      "磁鼓王國",
+      "草帽一行人"
+    ],
+    "effect": "咚!!×2時對手回合+2000；若領袖有《草帽一行人》特徵，登場將1張休息咚!!附加到我方領袖或角色。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-003",
+    "variant_id": "EB02-003_p1",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "動物",
+      "磁鼓王國",
+      "草帽一行人"
+    ],
+    "effect": "咚!!×2時對手回合+2000；若領袖有《草帽一行人》特徵，登場將1張休息咚!!附加到我方領袖或角色。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-004",
+    "variant_id": "EB02-004",
+    "name": "頓・阿奇諾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "10000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "阿奇諾家族"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-005",
+    "variant_id": "EB02-005",
+    "name": "冒牌草帽一行人",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "冒牌草帽一行人"
+    ],
+    "effect": "我方回合+2000、對手回合-2000。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-006",
+    "variant_id": "EB02-006",
+    "name": "大和",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "和之國"
+    ],
+    "effect": "每回合一次，若領袖有《和之國》特徵或為波特卡斯・D・艾斯，可將1張休息咚!!附加到領袖，並使此卡本回合獲得速攻。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-006",
+    "variant_id": "EB02-006_p1",
+    "name": "大和",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "和之國"
+    ],
+    "effect": "每回合一次，若領袖有《和之國》特徵或為波特卡斯・D・艾斯，可將1張休息咚!!附加到領袖，並使此卡本回合獲得速攻。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-007",
+    "variant_id": "EB02-007",
+    "name": "刻蹄・櫻花飛舞",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "動物",
+      "W7",
+      "草帽一行人"
+    ],
+    "effect": "主要階段使合計最多3張我方領袖或角色本回合+1000，之後KO對手1張力量3000以下角色。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-008",
+    "variant_id": "EB02-008",
+    "name": "最高到達點",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "音樂"
+    ],
+    "effect": "主要階段查看牌組頂4張，最多拿取1張費用4以上卡，其餘放回牌組底。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-009",
+    "variant_id": "EB02-009",
+    "name": "千陽號",
+    "category": "STAGE",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "主要階段可休息此舞台，將1張附加在我方其他卡上的咚!!轉附到《草帽一行人》角色。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP05-001",
+    "variant_id": "OP05-001_p2",
+    "name": "薩波",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "咚!!×1、對手回合每回合一次，我方力量5000以上角色即將被KO時，可改為使其本回合-1000力量。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP05-002",
+    "variant_id": "OP05-002_p2",
+    "name": "貝洛・蓓媞",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "每回合一次可棄1張《革命軍》手牌，使最多3張我方《革命軍》或有觸發器的角色本回合+3000。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP06-001",
+    "variant_id": "OP06-001_p2",
+    "name": "美音",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "FILM"
+    ],
+    "effect": "攻擊時可棄1張《FILM》手牌，使對手1張角色本回合-2000，之後追加1張休息咚!!。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP07-001",
+    "variant_id": "OP07-001_p2",
+    "name": "蒙其・D・多拉格",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "每回合一次可將最多2張附加在我方其他卡上的咚!!轉附到1張角色。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP08-001",
+    "variant_id": "OP08-001_p2",
+    "name": "多尼多尼・喬巴",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "磁鼓王國",
+      "草帽一行人"
+    ],
+    "effect": "每回合一次可將最多各1張休息咚!!附加到最多3張我方《動物》或《磁鼓王國》角色。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP08-002",
+    "variant_id": "OP08-002_p2",
+    "name": "馬可",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "咚!!×1、每回合一次抽1張並將1張手牌放到牌組頂或底，之後使對手1張角色本回合-2000。",
+    "source": "Anime 25th collection【EB-02】"
+  }
+]

@@ -1,0 +1,511 @@
+[
+  {
+    "card_id": "OP14-040",
+    "variant_id": "OP14-040",
+    "name": "吉貝爾",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "王下七武海",
+      "太陽海賊團"
+    ],
+    "effect": "【啟動主要】可以廢棄1張自己的手牌：附加最多2張休息狀態的咚‼卡在1張自己擁有《魚人族》或《人魚族》特徵的領航卡或角色卡。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-040",
+    "variant_id": "OP14-040_p1",
+    "name": "吉貝爾",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "王下七武海",
+      "太陽海賊團"
+    ],
+    "effect": "【啟動主要】可以廢棄1張自己的手牌：附加最多2張休息狀態的咚‼卡在1張自己擁有《魚人族》或《人魚族》特徵的領航卡或角色卡。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-041",
+    "variant_id": "OP14-041",
+    "name": "波雅・漢考克",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "【對方回合中】自己的角色卡登場時，抽1張卡片。【咚‼×1】【每回合1次】自己原本力量值5000以上、擁有《亞馬遜百合》或《九蛇海賊團》特徵的角色卡遭到KO時，將最多1張對手生命值區上面的卡片加入持有者的手牌。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-041",
+    "variant_id": "OP14-041_p1",
+    "name": "波雅・漢考克",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "【對方回合中】自己的角色卡登場時，抽1張卡片。【咚‼×1】【每回合1次】自己原本力量值5000以上、擁有《亞馬遜百合》或《九蛇海賊團》特徵的角色卡遭到KO時，將最多1張對手生命值區上面的卡片加入持有者的手牌。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-042",
+    "variant_id": "OP14-042",
+    "name": "惡龍",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "3000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "太陽海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《魚人族》特徵時，從卡組上面查看4張卡片，公開最多1張費用2以上的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-042",
+    "variant_id": "OP14-042_p1",
+    "name": "惡龍",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "3000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "太陽海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《魚人族》特徵時，從卡組上面查看4張卡片，公開最多1張費用2以上的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-043",
+    "variant_id": "OP14-043",
+    "name": "阿拉丁",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "人魚族",
+      "太陽海賊團"
+    ],
+    "effect": "【登場時】使最多1張自己手牌中費用3以下擁有《魚人族》或《人魚族》特徵的角色卡登場。【KO時】抽1張卡片。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-044",
+    "variant_id": "OP14-044",
+    "name": "艾德華・紐蓋特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "四皇",
+      "白鬍子海賊團"
+    ],
+    "effect": "【防禦】【登場時】公開1張自己卡組上面的卡片，若該張卡片擁有包含『白鬍子海賊團』特徵時，抽2張卡片，並廢棄1張自己的手牌。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-045",
+    "variant_id": "OP14-045",
+    "name": "克羅歐比",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "太陽海賊團"
+    ],
+    "effect": "因效果而廢棄自己手牌時，這張角色卡，在這個回合，獲得【速攻】。(這張卡片在登場的回合即可攻擊)【KO時】抽1張卡片。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-046",
+    "variant_id": "OP14-046",
+    "name": "可亞拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "福爾夏特島"
+    ],
+    "effect": "【起動メイン】可將這張角色卡放置在廢棄區：最多1張自己擁有《魚人族》或《人魚族》特徵的領航卡或角色卡，在這個回合，力量值+2000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-047",
+    "variant_id": "OP14-047",
+    "name": "白星",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "【防禦】【登場時】抽1張卡片，並使最多1張自己手牌中費用3以下擁有《魚人族》或《人魚族》特徵的角色卡登場。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-048",
+    "variant_id": "OP14-048",
+    "name": "矢龍",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "推進城"
+    ],
+    "effect": "【登場時】將最多1張對手的角色卡，放回持有者的手牌。之後，廢棄自己全數手牌。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-049",
+    "variant_id": "OP14-049",
+    "name": "吉貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "王下七武海",
+      "太陽海賊團"
+    ],
+    "effect": "因效果而廢棄自己手牌時，這張角色卡，在這個回合，獲得【速攻】。【登場時】可將2張自己的咚‼卡置為休息狀態：抽2張卡片，並將最多1張費用7以下的角色卡放回持有者的手牌。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-049",
+    "variant_id": "OP14-049_p1",
+    "name": "吉貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "王下七武海",
+      "太陽海賊團"
+    ],
+    "effect": "因效果而廢棄自己手牌時，這張角色卡，在這個回合，獲得【速攻】。【登場時】可將2張自己的咚‼卡置為休息狀態：抽2張卡片，並將最多1張費用7以下的角色卡放回持有者的手牌。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-050",
+    "variant_id": "OP14-050",
+    "name": "啾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "3000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "太陽海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《魚人族》特徵時，抽1張卡片。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-051",
+    "variant_id": "OP14-051",
+    "name": "小八",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "3000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "太陽海賊團"
+    ],
+    "effect": "【咚‼×2】【KO時】抽1張卡片。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-052",
+    "variant_id": "OP14-052",
+    "name": "般若拔",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "推進城"
+    ],
+    "effect": "【防禦】【登場時】可以廢棄3張自己的手牌：使最多1張自己手牌中費用6以下擁有《推進城》特徵的角色卡登場。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-053",
+    "variant_id": "OP14-053",
+    "name": "比斯塔",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【防禦】【對方回合中】若自己的手牌在7張以下時，這張角色卡的原本力量值，變成和自己的領航卡的原本力量值相同。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-054",
+    "variant_id": "OP14-054",
+    "name": "費雪・泰格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "太陽海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《魚人族》特徵時，抽3張卡片。【我方回合結束時】廢棄自己的手牌使手牌只有5張。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-055",
+    "variant_id": "OP14-055",
+    "name": "馬可羅一夥",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "太陽海賊團"
+    ],
+    "effect": "-",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-056",
+    "variant_id": "OP14-056",
+    "name": "海神",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "太陽海賊團"
+    ],
+    "effect": "這張角色卡無法進行攻擊。因效果而廢棄自己手牌時，這張角色卡，在這個回合，效果無效。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-057",
+    "variant_id": "OP14-057",
+    "name": "放心吧!!有我在這裡!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "王下七武海",
+      "太陽海賊團"
+    ],
+    "effect": "【主要】自己擁有《魚人族》或《人魚族》特徵的領航卡和角色卡全數，在這個回合，力量值+1000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-058",
+    "variant_id": "OP14-058",
+    "name": "海流過肩摔",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "王下七武海",
+      "太陽海賊團"
+    ],
+    "effect": "【主要】可將3張自己的咚‼卡置為休息狀態：使最多1張自己手牌中費用3以下擁有《魚人族》特徵的角色卡登場。之後，將最多1張原本力量值6000的角色卡放回持有者的手牌。【反擊】抽1張卡片，自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-059",
+    "variant_id": "OP14-059",
+    "name": "帶我去吧!!!我一定會幫上忙的!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "王下七武海",
+      "太陽海賊團"
+    ],
+    "effect": "【主要】若自己的領航卡是「吉貝爾」、手牌在2張以下時，抽2張卡片。",
+    "source": "蒼海的七傑【OP-14】"
+  }
+]

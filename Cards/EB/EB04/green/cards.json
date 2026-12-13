@@ -1,0 +1,293 @@
+[
+  {
+    "card_id": "EB04-011",
+    "variant_id": "EB04-011",
+    "name": "鱗片",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "海王類"
+    ],
+    "effect": "具有角色速攻；登場時每有1張我方《海王類》角色便抽1張，之後棄等量手牌。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-012",
+    "variant_id": "EB04-012",
+    "name": "菊之丞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "和之國",
+      "紅鞘九人眾"
+    ],
+    "effect": "登場回合每回合一次，可將我方《和之國》領袖轉為活動。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-012",
+    "variant_id": "EB04-012_p1",
+    "name": "菊之丞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "和之國",
+      "紅鞘九人眾"
+    ],
+    "effect": "登場回合每回合一次，可將我方《和之國》領袖轉為活動。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-013",
+    "variant_id": "EB04-013",
+    "name": "凱洛特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "若我方領袖有《純毛族》特徵，登場時可將最多2張我方《純毛族》角色與領袖轉為活動。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-013",
+    "variant_id": "EB04-013_p1",
+    "name": "凱洛特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "若我方領袖有《純毛族》特徵，登場時可將最多2張我方《純毛族》角色與領袖轉為活動。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-014",
+    "variant_id": "EB04-014",
+    "name": "光月鋤燒",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "和之國",
+      "光月家"
+    ],
+    "effect": "具有防禦能力；每回合一次可將1張休息咚!!附加到我方《和之國》領袖。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-015",
+    "variant_id": "EB04-015",
+    "name": "吉貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "魚人島",
+      "太陽海賊團"
+    ],
+    "effect": "具有防禦能力；被KO時可休息我方1張卡，若領袖有《魚人族》或《人魚族》特徵，可從手牌登場1張費用6以下綠色角色。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-016",
+    "variant_id": "EB04-016",
+    "name": "鳥類",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "海王類"
+    ],
+    "effect": "主要階段可將最多1張咚!!轉為活動；本回合角色效果不能再使咚!!轉為活動。攻擊時若我方有至少3張《海王類》角色，可使對手1張費用8以下角色休息。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-017",
+    "variant_id": "EB04-017",
+    "name": "神秘姆斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "純毛族",
+      "BIG MOM海賊團"
+    ],
+    "effect": "我方回合若有至少3張《純毛族》角色，對手所有角色費用-1；若我方領袖有《純毛族》特徵，登場時可從手牌登場1張費用5以下《純毛族》角色。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-018",
+    "variant_id": "EB04-018",
+    "name": "梅卡洛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "動物",
+      "魚人島"
+    ],
+    "effect": "登場時可將此卡轉為休息，KO對手1張休息且力量8000以下的角色。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-018",
+    "variant_id": "EB04-018_p1",
+    "name": "梅卡洛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "動物",
+      "魚人島"
+    ],
+    "effect": "登場時可將此卡轉為休息，KO對手1張休息且力量8000以下的角色。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-019",
+    "variant_id": "EB04-019",
+    "name": "電爪",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "主要階段可休息我方1張卡；若領袖有《純毛族》特徵，使對手1張角色本回合費用-3。反擊時我方《純毛族》領袖或角色永久+3000。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-020",
+    "variant_id": "EB04-020",
+    "name": "鮫瓦正拳",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "魚人島",
+      "太陽海賊團"
+    ],
+    "effect": "反擊時我方《魚人族》領袖或角色永久+3000，之後可將我方1張《魚人族》角色轉為活動。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "PRB02-006",
+    "variant_id": "PRB02-006_p2",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "對手回合中，此卡因對手角色效果即將轉為休息時，可改為將我方另一張角色轉為休息；具有防禦能力。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  }
+]

@@ -1,0 +1,606 @@
+[
+  {
+    "card_id": "OP17-079",
+    "variant_id": "OP17-079",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "艾爾帕布",
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "自己費用12以上的角色卡全數，獲得【防禦】。(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-079",
+    "variant_id": "OP17-079_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "艾爾帕布",
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "自己費用12以上的角色卡全數，獲得【防禦】。(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-079",
+    "variant_id": "OP17-079_p2",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "艾爾帕布",
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "自己費用12以上的角色卡全數，獲得【防禦】。(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-080",
+    "variant_id": "OP17-080",
+    "name": "騙人布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "射",
+    "block": "5",
+    "features": [
+      "艾爾帕布",
+      "草帽一行人"
+    ],
+    "effect": "若場上有費用12以上的角色卡時，這張角色卡的力量值+3000。【登場時】從自己的卡組上面查看3張卡片，公開最多1張擁有《艾爾帕布》特徵的卡片，並加入手牌。之後，將其餘卡片放到廢棄區。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-080",
+    "variant_id": "OP17-080_p1",
+    "name": "騙人布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "射",
+    "block": "5",
+    "features": [
+      "艾爾帕布",
+      "草帽一行人"
+    ],
+    "effect": "若場上有費用12以上的角色卡時，這張角色卡的力量值+3000。【登場時】從自己的卡組上面查看3張卡片，公開最多1張擁有《艾爾帕布》特徵的卡片，並加入手牌。之後，將其餘卡片放到廢棄區。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-081",
+    "variant_id": "OP17-081",
+    "name": "桂樂茲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "巨人族",
+      "艾爾帕布",
+      "新巨兵海賊團"
+    ],
+    "effect": "若自己的領航卡擁有《艾爾帕布》特徵時，這張角色卡的費用+12。【登場時】可以廢棄1張自己的手牌：將最多1張自己廢棄區中除了「桂樂茲」以外費用8以下的角色卡，加入手牌。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-082",
+    "variant_id": "OP17-082",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "艾爾帕布",
+      "草帽一行人"
+    ],
+    "effect": "若場上有費用12以上的角色卡時，這張角色卡的力量值+3000。【登場時】抽2張卡片，並廢棄2張自己的手牌。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-083",
+    "variant_id": "OP17-083",
+    "name": "吉貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "魚人族",
+      "艾爾帕布",
+      "草帽一行人"
+    ],
+    "effect": "若場上有費用12以上的角色卡時，這張角色卡獲得【防禦】、力量值+3000。(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-084",
+    "variant_id": "OP17-084",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "動物",
+      "艾爾帕布",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】若場上有費用12以上的角色卡時，最多1張自己的角色卡，在這個回合，獲得【防禦不可】。(這張卡片不會遭到防禦)",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-085",
+    "variant_id": "OP17-085",
+    "name": "多利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "巨人族",
+      "艾爾帕布",
+      "巨兵海賊團"
+    ],
+    "effect": "這張角色卡的費用+12。【登場時】若自己的領航卡擁有《艾爾帕布》特徵時，使最多1張自己手牌或廢棄區中費用5以下的「布洛基」登場。之後，在這個回合，自己無法使角色卡登場。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-086",
+    "variant_id": "OP17-086",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "艾爾帕布",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】可以廢棄1張自己手牌中擁有《艾爾帕布》特徵的卡片：抽2張卡片。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-087",
+    "variant_id": "OP17-087",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "艾爾帕布",
+      "草帽一行人"
+    ],
+    "effect": "若場上有費用12以上的角色卡時，這張角色卡的力量值+3000。【登場時】若場上有費用12以上的角色卡時，最多1張對手的角色卡，在這個回合，力量值-3000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-087",
+    "variant_id": "OP17-087_p1",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "艾爾帕布",
+      "草帽一行人"
+    ],
+    "effect": "若場上有費用12以上的角色卡時，這張角色卡的力量值+3000。【登場時】若場上有費用12以上的角色卡時，最多1張對手的角色卡，在這個回合，力量值-3000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-088",
+    "variant_id": "OP17-088",
+    "name": "哈爾汀",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "巨人族",
+      "艾爾帕布",
+      "新巨兵海賊團"
+    ],
+    "effect": "-",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-088",
+    "variant_id": "OP17-088_p1",
+    "name": "哈爾汀",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "巨人族",
+      "艾爾帕布",
+      "新巨兵海賊團"
+    ],
+    "effect": "-",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-089",
+    "variant_id": "OP17-089",
+    "name": "哈古瓦爾・D・薩烏羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "巨人族",
+      "艾爾帕布",
+      "前海軍"
+    ],
+    "effect": "這張角色卡的費用+12。【登場時】從自己的卡組上面查看3張卡片，公開最多1張擁有《艾爾帕布》特徵的卡片，並加入手牌。之後，將其餘卡片放到廢棄區。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-090",
+    "variant_id": "OP17-090",
+    "name": "佛朗基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "艾爾帕布",
+      "草帽一行人"
+    ],
+    "effect": "若場上有費用12以上的角色卡時，這張角色卡的力量值+3000。【登場時】若場上有費用12以上的角色卡時，KO最多1張對手費用2以下的角色卡。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-091",
+    "variant_id": "OP17-091",
+    "name": "布魯克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "艾爾帕布",
+      "草帽一行人"
+    ],
+    "effect": "若場上有費用12以上的角色卡時，這張角色卡的力量值+3000。【登場時】若場上有費用12以上的角色卡時，對手廢棄1張自身的手牌。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-092",
+    "variant_id": "OP17-092",
+    "name": "布洛基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "巨人族",
+      "艾爾帕布",
+      "巨兵海賊團"
+    ],
+    "effect": "這張角色卡的費用+12。【登場時】若自己的領航卡擁有《艾爾帕布》特徵時，使最多1張自己手牌或廢棄區中費用5以下的「多利」登場。之後，在這個回合，自己無法使角色卡登場。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-093",
+    "variant_id": "OP17-093",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "艾爾帕布",
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "若場上有費用12以上的角色卡時，這張角色卡獲得【速攻】。【登場時】抽1張卡片，並使最多1張自己廢棄區中費用2以下的角色卡登場。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-093",
+    "variant_id": "OP17-093_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "艾爾帕布",
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "若場上有費用12以上的角色卡時，這張角色卡獲得【速攻】。【登場時】抽1張卡片，並使最多1張自己廢棄區中費用2以下的角色卡登場。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-094",
+    "variant_id": "OP17-094",
+    "name": "領主",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "巨人族",
+      "艾爾帕布",
+      "新巨兵海賊團"
+    ],
+    "effect": "若自己的領航卡擁有《艾爾帕布》特徵時，這張角色卡的費用+12。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-095",
+    "variant_id": "OP17-095",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "艾爾帕布",
+      "草帽一行人"
+    ],
+    "effect": "若場上有費用12以上的角色卡時，這張角色卡的力量值+3000。若自己的角色卡因對手的效果即將離開場上時，可以替換成將3張自己廢棄區中的卡片依任意順序放置在卡組下面。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-096",
+    "variant_id": "OP17-096",
+    "name": "我是魯夫!!是要成為海賊王的男人!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "艾爾帕布",
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "【反擊】若場上有費用12以上的角色卡時，最多1張自己的領航卡或角色卡，在這場對戰中，力量值+4000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-097",
+    "variant_id": "OP17-097",
+    "name": "我會吞下這股憤怒!!!毀滅「世界」!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "巨人族",
+      "艾爾帕布"
+    ],
+    "effect": "【主要】對手的角色卡全數，在這個回合，費用-1。【反擊】自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-098",
+    "variant_id": "OP17-098",
+    "name": "橡膠猿王槍",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "艾爾帕布",
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "【主要】可將6張自己的咚‼卡置為休息狀態：若場上有費用12以上的角色卡時，KO最多2張對手費用6以下的角色卡。【反擊】自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-119",
+    "variant_id": "OP17-119",
+    "name": "洛基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "巨人族",
+      "艾爾帕布"
+    ],
+    "effect": "這張角色卡的費用+12、若是對方回合中時，這張角色卡的力量值+3000。【登場時】KO對手費用合計在4以下的角色卡。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-119",
+    "variant_id": "OP17-119_p1",
+    "name": "洛基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "巨人族",
+      "艾爾帕布"
+    ],
+    "effect": "這張角色卡的費用+12、若是對方回合中時，這張角色卡的力量值+3000。【登場時】KO對手費用合計在4以下的角色卡。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  }
+]

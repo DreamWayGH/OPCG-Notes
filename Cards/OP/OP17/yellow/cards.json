@@ -1,0 +1,493 @@
+[
+  {
+    "card_id": "OP17-099",
+    "variant_id": "OP17-099",
+    "name": "夏洛特・莉莉",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "四皇",
+      "BIG MOM海賊團"
+    ],
+    "effect": "【攻擊時】可以廢棄1張自己的手牌：對手選擇下列其中一項。・廢棄1張自己的手牌。之後，將最多1張自己卡組上面的卡片加入生命值區上面。・廢棄1張對手的手牌。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-099",
+    "variant_id": "OP17-099_p1",
+    "name": "夏洛特・莉莉",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "四皇",
+      "BIG MOM海賊團"
+    ],
+    "effect": "【攻擊時】可以廢棄1張自己的手牌：對手選擇下列其中一項。・廢棄1張自己的手牌。之後，將最多1張自己卡組上面的卡片加入生命值區上面。・廢棄1張對手的手牌。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-100",
+    "variant_id": "OP17-100",
+    "name": "卡波涅・培基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "5",
+    "features": [
+      "超新星",
+      "火戰車海賊團"
+    ],
+    "effect": "-",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-101",
+    "variant_id": "OP17-101",
+    "name": "格列佛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "超新星",
+      "格列佛海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】可將1張自己生命值區上面的卡片加入手牌：最多1張對手的角色卡，在這個回合，力量值-3000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-102",
+    "variant_id": "OP17-102",
+    "name": "夏洛特・歐本",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【KO時】使最多1張自己廢棄區中除了「夏洛特・歐本」以外力量值4000以下的角色卡登場。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-103",
+    "variant_id": "OP17-103",
+    "name": "夏洛特・卡塔克利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【我方回合中】【登場時】若自己的領航卡擁有《BIG MOM海賊團》特徵時，將最多1張自己卡組上面的卡片加入生命值區上面。之後，最多1張對手的角色卡，在這個回合，力量值-3000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-104",
+    "variant_id": "OP17-104",
+    "name": "夏洛特・慨烈卡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【我方回合中】【登場時】可將2張自己的咚‼卡置為休息狀態：若自己的領航卡擁有《BIG MOM海賊團》特徵時，將最多1張自己卡組上面的卡片加入生命值區上面。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-105",
+    "variant_id": "OP17-105",
+    "name": "夏洛特・雪紡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "火戰車海賊團",
+      "前BIG MOM海賊團"
+    ],
+    "effect": "【登場時】可以廢棄1張自己手牌中持有【觸發器】的卡片：將最多1張對手持有【觸發器】的角色卡放回持有者的手牌。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-106",
+    "variant_id": "OP17-106",
+    "name": "夏洛特・斯姆吉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【我方回合中】【登場時】可將2張自己的咚‼卡置為休息狀態：將最多1張自己卡組上面的卡片加入生命值區上面。之後，對手廢棄1張自身的手牌。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-107",
+    "variant_id": "OP17-107",
+    "name": "夏洛特・代佛克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "-",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-107",
+    "variant_id": "OP17-107_p1",
+    "name": "夏洛特・代佛克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "-",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-108",
+    "variant_id": "OP17-108",
+    "name": "夏洛特・布璃叡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-109",
+    "variant_id": "OP17-109",
+    "name": "夏洛特・普琳",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【登場時】可以廢棄1張自己手牌中持有【觸發器】的卡片：抽3張卡片。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-110",
+    "variant_id": "OP17-110",
+    "name": "夏洛特・裴洛斯培勒",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【我方回合中】【登場時】使最多1張自己手牌中費用6以下擁有《BIG MOM海賊團》特徵的角色卡登場。之後，這張角色卡，在這個回合，獲得【速攻】。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-111",
+    "variant_id": "OP17-111",
+    "name": "夏洛特・蒙德爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【登場時】可以公開2張自己手牌中持有【觸發器】的卡片：KO最多2張對手費用1以下的角色卡。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-112",
+    "variant_id": "OP17-112",
+    "name": "夏洛特・莉莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "X",
+    "features": [
+      "四皇",
+      "BIG MOM海賊團"
+    ],
+    "effect": "【我方回合中】自己原本力量值4000持有【觸發器】的角色卡全數，原本的力量值變更成8000。【登場時】抽1張卡片，並選擇下列其中一項。・將最多1張自己卡組上面的卡片加入生命值區上面。・將最多1張對手生命值區上面的卡片，加入持有者的手牌。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-112",
+    "variant_id": "OP17-112_p1",
+    "name": "夏洛特・莉莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "X",
+    "features": [
+      "四皇",
+      "BIG MOM海賊團"
+    ],
+    "effect": "【我方回合中】自己原本力量值4000持有【觸發器】的角色卡全數，原本的力量值變更成8000。【登場時】抽1張卡片，並選擇下列其中一項。・將最多1張自己卡組上面的卡片加入生命值區上面。・將最多1張對手生命值區上面的卡片，加入持有者的手牌。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-112",
+    "variant_id": "OP17-112_p2",
+    "name": "夏洛特・莉莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "X",
+    "features": [
+      "四皇",
+      "BIG MOM海賊團"
+    ],
+    "effect": "【我方回合中】自己原本力量值4000持有【觸發器】的角色卡全數，原本的力量值變更成8000。【登場時】抽1張卡片，並選擇下列其中一項。・將最多1張自己卡組上面的卡片加入生命值區上面。・將最多1張對手生命值區上面的卡片，加入持有者的手牌。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-113",
+    "variant_id": "OP17-113",
+    "name": "蘇特羅慎",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看3張卡片，公開最多1張擁有《BIG MOM海賊團》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-114",
+    "variant_id": "OP17-114",
+    "name": "甜點三將星",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬/打",
+    "block": "5",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【我方回合中】【登場時】可將2張自己的咚‼卡置為休息狀態：抽1張卡片，並將最多1張自己卡組上面的卡片加入生命值區上面。之後，最多2張對手的角色卡，在這個回合，力量值-3000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-114",
+    "variant_id": "OP17-114_p1",
+    "name": "甜點三將星",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬/打",
+    "block": "5",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【我方回合中】【登場時】可將2張自己的咚‼卡置為休息狀態：抽1張卡片，並將最多1張自己卡組上面的卡片加入生命值區上面。之後，最多2張對手的角色卡，在這個回合，力量值-3000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-115",
+    "variant_id": "OP17-115",
+    "name": "還是有人情義理的吧白痴!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "四皇",
+      "BIG MOM海賊團"
+    ],
+    "effect": "【主要】自己的領航卡「夏洛特・莉莉」，在這個回合，獲得【防禦不可】。【反擊】最多1張自己的「夏洛特・莉莉」，在這場對戰中，力量值+4000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-116",
+    "variant_id": "OP17-116",
+    "name": "震御雷",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "四皇",
+      "BIG MOM海賊團"
+    ],
+    "effect": "【主要】可將2張自己的咚‼卡置為休息狀態：KO最多1張對手的舞台卡。【反擊】若場上有2張以上自己持有【觸發器】的角色卡時，最多1張自己的領航卡或角色卡，在這場對戰中，力量值+4000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-117",
+    "variant_id": "OP17-117",
+    "name": "鳴光劍",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "四皇",
+      "BIG MOM海賊團"
+    ],
+    "effect": "【反擊】最多1張自己的「夏洛特・莉莉」，在這場對戰中，力量值+3000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  }
+]

@@ -1,0 +1,3039 @@
+[
+  {
+    "card_id": "OP11-001",
+    "variant_id": "OP11-001",
+    "name": "克比",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "自己擁有《SWORD》特徵的角色卡，在登場的回合即可攻擊角色卡。【每回合1次】自己原本力量值7000以下擁有《海軍》特徵的角色卡因對手的效果即將離開場上時，可以替換成將3張自己廢棄區中的卡片依任意順序放置在卡組下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-001",
+    "variant_id": "OP11-001_p1",
+    "name": "克比",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "自己擁有《SWORD》特徵的角色卡，在登場的回合即可攻擊角色卡。【每回合1次】自己原本力量值7000以下擁有《海軍》特徵的角色卡因對手的效果即將離開場上時，可以替換成將3張自己廢棄區中的卡片依任意順序放置在卡組下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-002",
+    "variant_id": "OP11-002",
+    "name": "艾茵",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "FILM",
+      "新海軍"
+    ],
+    "effect": "【登場時】最多1張對手的角色卡，在這個回合，力量值-1000。之後，KO最多1張對手力量值0以下的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-003",
+    "variant_id": "OP11-003",
+    "name": "騙人布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-004",
+    "variant_id": "OP11-004",
+    "name": "孔雀",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張除了「孔雀」以外擁有《海軍》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。【啟動主要】可將這張角色卡放置在廢棄區：最多1張自己的角色卡，在這個回合，力量值+1000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-004",
+    "variant_id": "OP11-004_p1",
+    "name": "孔雀",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張除了「孔雀」以外擁有《海軍》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。【啟動主要】可將這張角色卡放置在廢棄區：最多1張自己的角色卡，在這個回合，力量值+1000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-005",
+    "variant_id": "OP11-005",
+    "name": "斯摩格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【咚‼×1】這張角色卡不會因未擁有(特)屬性的角色卡效果而遭到KO。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-006",
+    "variant_id": "OP11-006",
+    "name": "Z",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "FILM",
+      "新海軍"
+    ],
+    "effect": "【咚‼×1】【攻擊時】最多1張對手擁有(特)屬性的角色卡，在這個回合，力量值-5000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-007",
+    "variant_id": "OP11-007",
+    "name": "達絲琪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【啟動主要】可將這張角色卡置為休息狀態：若自己的領航卡擁有《海軍》特徵時，最多1張自己擁有《海軍》特徵的角色卡，在這個回合，力量值+2000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-008",
+    "variant_id": "OP11-008",
+    "name": "朵爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【防禦】【登場時】可以廢棄1張自己的手牌：若自己的領航卡擁有《海軍》特徵時，最多1張對手的角色卡，在這個回合，力量值-6000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-008",
+    "variant_id": "OP11-008_p1",
+    "name": "朵爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【防禦】【登場時】可以廢棄1張自己的手牌：若自己的領航卡擁有《海軍》特徵時，最多1張對手的角色卡，在這個回合，力量值-6000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-009",
+    "variant_id": "OP11-009",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【咚‼×2】【攻擊時】最多1張對手的角色卡，在下一個對手回合結束前，力量值-2000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-010",
+    "variant_id": "OP11-010",
+    "name": "雲雀",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "【登場時】最多1張對手的角色卡，在這個回合，力量值-2000。【攻擊時】這張角色卡，在這個回合，力量值+1000。之後，最多1張自己擁有《海軍》特徵的領航卡，在這個回合，可以攻擊活動狀態的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-010",
+    "variant_id": "OP11-010_p1",
+    "name": "雲雀",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "【登場時】最多1張對手的角色卡，在這個回合，力量值-2000。【攻擊時】這張角色卡，在這個回合，力量值+1000。之後，最多1張自己擁有《海軍》特徵的領航卡，在這個回合，可以攻擊活動狀態的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-011",
+    "variant_id": "OP11-011",
+    "name": "賓茲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "FILM",
+      "新海軍"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-012",
+    "variant_id": "OP11-012",
+    "name": "佛朗基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【我方回合中】【每回合1次】對手發動事件卡時，自己的角色卡全數，在這個回合，力量值+2000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-013",
+    "variant_id": "OP11-013",
+    "name": "普林司・古勒斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "【攻擊時】對手力量值2000以下的角色卡全數，在這個回合，無法發動【防禦】。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-014",
+    "variant_id": "OP11-014",
+    "name": "波爾薩利諾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "FILM",
+      "海軍"
+    ],
+    "effect": "【防禦】【啟動主要】可將這張角色卡置為休息狀態：最多1張自己擁有《海軍》特徵的領航卡或角色卡，在這個回合，可以攻擊活動狀態的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-015",
+    "variant_id": "OP11-015",
+    "name": "蒙查",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "龐克哈薩特"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-016",
+    "variant_id": "OP11-016",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【啟動主要】【每回合1次】附加最多1張休息狀態的咚‼卡在1張自己的領航卡或角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-017",
+    "variant_id": "OP11-017",
+    "name": "X・多雷古",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD",
+      "多雷古海賊團"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-018",
+    "variant_id": "OP11-018",
+    "name": "誠實拳骨",
+    "category": "EVENT",
+    "life": null,
+    "cost": "6",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "【主要】最多1張對手的角色卡，在這個回合，力量值-4000。之後，KO最多1張對手力量值6000以下的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-018",
+    "variant_id": "OP11-018_p1",
+    "name": "誠實拳骨",
+    "category": "EVENT",
+    "life": null,
+    "cost": "6",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "【主要】最多1張對手的角色卡，在這個回合，力量值-4000。之後，KO最多1張對手力量值6000以下的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-019",
+    "variant_id": "OP11-019",
+    "name": "黏土巢",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "【反擊】最多1張自己的領航卡或角色卡，在這場對戰中，力量值+2000。之後，若場上有對手力量值6000以上的角色卡時，最多1張自己的領航卡或角色卡，在這個回合，力量值+1000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-020",
+    "variant_id": "OP11-020",
+    "name": "X狩場",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD",
+      "多雷古海賊團"
+    ],
+    "effect": "【主要】最多2張對手的角色卡，在這個回合，力量值-2000。之後，最多1張自己擁有《海軍》特徵的角色卡，在這個回合，力量值+1000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-021",
+    "variant_id": "OP11-021",
+    "name": "吉貝爾",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "魚人族",
+      "草帽一行人"
+    ],
+    "effect": "【我方回合結束時】若自己的手牌在6張以下時，將最多1張自己擁有《魚人族》或《人魚族》特徵的角色卡和最多1張自己的咚‼卡，置為活動狀態。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-021",
+    "variant_id": "OP11-021_p1",
+    "name": "吉貝爾",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "魚人族",
+      "草帽一行人"
+    ],
+    "effect": "【我方回合結束時】若自己的手牌在6張以下時，將最多1張自己擁有《魚人族》或《人魚族》特徵的角色卡和最多1張自己的咚‼卡，置為活動狀態。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-022",
+    "variant_id": "OP11-022",
+    "name": "白星",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "這張領航卡無法攻擊。【啟動主要】【每回合1次】可將1張自己的咚‼卡置為休息狀態，並將1張自己生命值區上面的卡片翻成正面朝上：使最多1張自己手牌中費用數值在自己場上的咚‼卡張數以下、擁有《海王類》特徵的角色卡或「梅卡洛」登場。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-022",
+    "variant_id": "OP11-022_p1",
+    "name": "白星",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "這張領航卡無法攻擊。【啟動主要】【每回合1次】可將1張自己的咚‼卡置為休息狀態，並將1張自己生命值區上面的卡片翻成正面朝上：使最多1張自己手牌中費用數值在自己場上的咚‼卡張數以下、擁有《海王類》特徵的角色卡或「梅卡洛」登場。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-023",
+    "variant_id": "OP11-023",
+    "name": "惡龍",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "魚人族",
+      "魚人島",
+      "太陽海賊團"
+    ],
+    "effect": "若自己的領航卡擁有《魚人族》特徵、自己的生命值卡在3張以下、而且對手休息狀態的卡片有5張以上時，手牌中這張卡片的費用-3。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-023",
+    "variant_id": "OP11-023_p1",
+    "name": "惡龍",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "魚人族",
+      "魚人島",
+      "太陽海賊團"
+    ],
+    "effect": "若自己的領航卡擁有《魚人族》特徵、自己的生命值卡在3張以下、而且對手休息狀態的卡片有5張以上時，手牌中這張卡片的費用-3。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-024",
+    "variant_id": "OP11-024",
+    "name": "阿拉丁",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "人魚族",
+      "魚人島",
+      "太陽海賊團"
+    ],
+    "effect": "這張角色卡因對手的效果遭到KO時，可以廢棄1張自己的手牌、將1張自己的咚‼卡置為休息狀態。若有執行此動作時，使最多1張自己手牌中費用6以下擁有《魚人族》或《人魚族》特徵的角色卡登場。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-025",
+    "variant_id": "OP11-025",
+    "name": "伊希莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "【對方攻擊時】【每回合1次】可將1張自己的咚‼卡和這張角色卡置為休息狀態：最多1張自己的領航卡或角色卡，在這場對戰中，力量值+1000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-026",
+    "variant_id": "OP11-026",
+    "name": "鱗片",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海王類"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-027",
+    "variant_id": "OP11-027",
+    "name": "凸眼",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海王類"
+    ],
+    "effect": "若自己的領航卡是「白星」時，這張角色卡在登場的回合即可攻擊角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-028",
+    "variant_id": "OP11-028",
+    "name": "近海霸主",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海王類",
+      "東方藍"
+    ],
+    "effect": "【登場時】最多1張對手休息狀態的角色卡，在下一個對手的重整階段無法為活動狀態。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-029",
+    "variant_id": "OP11-029",
+    "name": "夏洛特・普萊麗芮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "人魚族",
+      "魚人島",
+      "太陽海賊團"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】將最多1張對手費用1以下的角色卡置為休息狀態。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-030",
+    "variant_id": "OP11-030",
+    "name": "白星",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "【啟動主要】可將1張自己的咚‼卡和這張角色卡置為休息狀態：從自己的卡組上面查看5張卡片，公開最多1張擁有《海王類》或《魚人島》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-031",
+    "variant_id": "OP11-031",
+    "name": "吉貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "魚人族",
+      "魚人島",
+      "太陽海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《魚人族》或《人魚族》特徵時，將最多1張對手費用5以下的角色卡置為休息狀態。【啟動主要】【每回合1次】最多1張自己擁有《魚人族》或《人魚族》特徵的角色卡，在登場的回合即可攻擊角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-031",
+    "variant_id": "OP11-031_p1",
+    "name": "吉貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "魚人族",
+      "魚人島",
+      "太陽海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《魚人族》或《人魚族》特徵時，將最多1張對手費用5以下的角色卡置為休息狀態。【啟動主要】【每回合1次】最多1張自己擁有《魚人族》或《人魚族》特徵的角色卡，在登場的回合即可攻擊角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-032",
+    "variant_id": "OP11-032",
+    "name": "魷魚",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "動物",
+      "魚人島"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-033",
+    "variant_id": "OP11-033",
+    "name": "鳥類",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海王類"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-034",
+    "variant_id": "OP11-034",
+    "name": "小八",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "魚人族",
+      "魚人島",
+      "前惡龍海賊團"
+    ],
+    "effect": "【啟動主要】可將這張角色卡置為休息狀態：若自己的領航卡擁有《魚人族》或《人魚族》特徵時，最多1張對手費用3以下的角色卡，在下一個對手回合結束前，無法置為休息狀態。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-035",
+    "variant_id": "OP11-035",
+    "name": "費雪・泰格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "魚人族",
+      "魚人島",
+      "太陽海賊團"
+    ],
+    "effect": "這張角色卡因對手的效果遭到KO時，可將1張自己的咚‼卡置為休息狀態。若有執行此動作時，使最多1張自己手牌中費用4以下擁有《魚人族》或《人魚族》特徵的角色卡登場。【登場時】將最多1張對手的角色卡置為休息狀態。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-036",
+    "variant_id": "OP11-036",
+    "name": "斑點",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海王類"
+    ],
+    "effect": "【登場時】若自己的領航卡是「白星」時，從自己的卡組上面查看5張卡片，公開最多1張擁有《海王類》特徵的卡片或「白星」，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-037",
+    "variant_id": "OP11-037",
+    "name": "“古代兵器”「海神」",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "魚人島"
+    ],
+    "effect": "【主要】從自己的卡組上面查看4張卡片，公開最多1張擁有《海王類》或《魚人島》特徵的角色卡，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-038",
+    "variant_id": "OP11-038",
+    "name": "橡膠象槍亂打",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "魚人島",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【主要】可將1張自己的咚‼卡置為休息狀態：將最多1張對手費用5以下的角色卡置為休息狀態。【反擊】最多1張自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-039",
+    "variant_id": "OP11-039",
+    "name": "武賴貫",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "魚人族",
+      "魚人島",
+      "太陽海賊團"
+    ],
+    "effect": "【反擊】最多1張自己擁有《魚人族》或《人魚族》特徵的領航卡或角色卡，在這場對戰中，力量值+3000。之後，將最多1張對手費用3以下的角色卡置為休息狀態。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-040",
+    "variant_id": "OP11-040",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "3",
+    "cost": null,
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "我方回合開始時，可以發動。若自己場上的咚‼卡有8張以上時，從自己的卡組上面查看5張卡片，公開最多1張擁有《草帽一行人》特徵的卡片，並加入手牌。之後，將其餘卡片任意變換排列順序放到卡組上面或下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-040",
+    "variant_id": "OP11-040_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "3",
+    "cost": null,
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "我方回合開始時，可以發動。若自己場上的咚‼卡有8張以上時，從自己的卡組上面查看5張卡片，公開最多1張擁有《草帽一行人》特徵的卡片，並加入手牌。之後，將其餘卡片任意變換排列順序放到卡組上面或下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-041",
+    "variant_id": "OP11-041",
+    "name": "娜美",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【我方回合中】【每回合1次】生命值卡離開時，可以發動。若自己的手牌在7張以下時，抽1張卡片。【咚‼×1】【對方攻擊時】【每回合1次】可以廢棄1張自己的手牌：這張領航卡，在這個回合，力量值+2000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-041",
+    "variant_id": "OP11-041_p1",
+    "name": "娜美",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【我方回合中】【每回合1次】生命值卡離開時，可以發動。若自己的手牌在7張以下時，抽1張卡片。【咚‼×1】【對方攻擊時】【每回合1次】可以廢棄1張自己的手牌：這張領航卡，在這個回合，力量值+2000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-042",
+    "variant_id": "OP11-042",
+    "name": "比特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "火戰車海賊團"
+    ],
+    "effect": "【登場時】可以廢棄1張自己手牌中擁有《火戰車海賊團》特徵的角色卡：這張角色卡，在這個回合，獲得【速攻】。(這張卡片在登場的回合即可攻擊)",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-043",
+    "variant_id": "OP11-043",
+    "name": "賓什莫克・伊吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "【防禦】【對方攻擊時】【每回合1次】若自己的角色卡只有擁有包含『杰爾馬』特徵的角色卡時，可以發動。最多1張自己的領航卡或角色卡，在這場對戰中，力量值+1000。之後，將2張自己卡組上面的卡片放置在廢棄區。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-044",
+    "variant_id": "OP11-044",
+    "name": "賓什莫克・賈吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "【啟動主要】【每回合1次】可以廢棄1張自己的手牌：自己擁有《杰爾馬66》特徵的角色卡全數，在這個回合，力量值+1000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-045",
+    "variant_id": "OP11-045",
+    "name": "賓什莫克・尼吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-046",
+    "variant_id": "OP11-046",
+    "name": "賓什莫克・約吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)若自己的角色卡只有擁有包含『杰爾馬』特徵的角色卡時，這張角色卡不會因對手的效果而遭到KO、置為休息狀態。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-047",
+    "variant_id": "OP11-047",
+    "name": "賓什莫克・麗珠",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《賓什莫克家》特徵時，從自己的卡組上面查看5張卡片，公開最多1張擁有包含『杰爾馬』特徵的卡片，並加入手牌。之後，將其餘卡片放到廢棄區。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-047",
+    "variant_id": "OP11-047_p1",
+    "name": "賓什莫克・麗珠",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《賓什莫克家》特徵時，從自己的卡組上面查看5張卡片，公開最多1張擁有包含『杰爾馬』特徵的卡片，並加入手牌。之後，將其餘卡片放到廢棄區。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-048",
+    "variant_id": "OP11-048",
+    "name": "卡波涅・培基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "超新星",
+      "火戰車海賊團"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看4張卡片，公開最多1張費用2以上擁有《火戰車海賊團》或《草帽一行人》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-049",
+    "variant_id": "OP11-049",
+    "name": "凱洛特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看3張卡片，並任意變換排列順序放到卡組上面或下面。【對方攻擊時】可將這張角色卡放置在廢棄區：最多1張自己的領航卡，在這場對戰中，力量值+1000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-050",
+    "variant_id": "OP11-050",
+    "name": "高弟",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "火戰車海賊團"
+    ],
+    "effect": "【攻擊時】可以廢棄1張自己手牌中擁有《火戰車海賊團》特徵的卡片：將最多1張費用1以下的角色卡放回持有者的手牌或卡組下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-051",
+    "variant_id": "OP11-051",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "賓什莫克家",
+      "草帽一行人"
+    ],
+    "effect": "這張角色卡因對手的效果遭到KO時，從自己的卡組上面查看5張卡片，使最多1張費用5以下擁有《草帽一行人》特徵的角色卡登場。之後，將其餘卡片依任意順序放到卡組下面。【登場時】將最多1張原本力量值5000以下的角色卡放回持有者的手牌。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-051",
+    "variant_id": "OP11-051_p1",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "賓什莫克家",
+      "草帽一行人"
+    ],
+    "effect": "這張角色卡因對手的效果遭到KO時，從自己的卡組上面查看5張卡片，使最多1張費用5以下擁有《草帽一行人》特徵的角色卡登場。之後，將其餘卡片依任意順序放到卡組下面。【登場時】將最多1張原本力量值5000以下的角色卡放回持有者的手牌。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-052",
+    "variant_id": "OP11-052",
+    "name": "夏洛特・羅拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "火戰車海賊團",
+      "前翻滾海賊團"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-053",
+    "variant_id": "OP11-053",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "動物",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-054",
+    "variant_id": "OP11-054",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】若自己的領航卡有多種顏色時，抽3張卡片，並將2張自己的手牌任意變換排列順序放到卡組上面或下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-054",
+    "variant_id": "OP11-054_p1",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】若自己的領航卡有多種顏色時，抽3張卡片，並將2張自己的手牌任意變換排列順序放到卡組上面或下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-055",
+    "variant_id": "OP11-055",
+    "name": "巴特洛馬",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-056",
+    "variant_id": "OP11-056",
+    "name": "布魯克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】將最多1張原本費用1的角色卡放置在持有者的卡組下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-057",
+    "variant_id": "OP11-057",
+    "name": "佩特羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "若自己的手牌在4張以下時，這張角色卡獲得【防禦】。(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-058",
+    "variant_id": "OP11-058",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "若自己的手牌有5張以上時，這張角色卡無法進行攻擊。【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-059",
+    "variant_id": "OP11-059",
+    "name": "橡膠眼鏡王蛇",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【反擊】最多1張自己的領航卡或角色卡，在這場對戰中，力量值+2000。之後，若自己的手牌在4張以下時，該張卡片，在這場對戰中，力量值+2000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-060",
+    "variant_id": "OP11-060",
+    "name": "來破壞典禮吧!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【主要】若自己的領航卡有多種顏色時，從自己的卡組上面查看5張卡片，公開最多1張除了「來破壞典禮吧!!!」以外擁有《草帽一行人》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-061",
+    "variant_id": "OP11-061",
+    "name": "橡膠JET大蛇砲",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【主要】將最多1張對手原本費用4以下的角色卡放置在持有者的卡組下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-062",
+    "variant_id": "OP11-062",
+    "name": "夏洛特・卡塔克利",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【攻擊時】/【對方攻擊時】【每回合1次】咚‼-1：從對手的卡組上面查看1張卡片。之後，這張領航卡，在這場對戰中，力量值+1000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-062",
+    "variant_id": "OP11-062_p1",
+    "name": "夏洛特・卡塔克利",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【攻擊時】/【對方攻擊時】【每回合1次】咚‼-1：從對手的卡組上面查看1張卡片。之後，這張領航卡，在這場對戰中，力量值+1000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-063",
+    "variant_id": "OP11-063",
+    "name": "小莎蒂",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "推進城"
+    ],
+    "effect": "【登場時】咚‼-1(可將自己場上的咚‼卡依指定的數量放回咚‼卡組)：若自己的領航卡擁有《推進城》特徵時，將最多1張對手費用3以下的角色卡置為休息狀態。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-064",
+    "variant_id": "OP11-064",
+    "name": "薩魯戴斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "推進城"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-065",
+    "variant_id": "OP11-065",
+    "name": "夏洛特・亞娜娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "若場上有除了「夏洛特・亞娜娜」以外自己紫色擁有《BIG MOM海賊團》特徵的角色卡時，這張角色卡獲得【防禦】。(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-066",
+    "variant_id": "OP11-066",
+    "name": "夏洛特・歐本",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【啟動主要】可將這張角色卡置為休息狀態：聲明任意的費用，並公開1張對手卡組上面的卡片。若公開的卡片費用和聲明的費用一樣時，KO最多1張對手原本費用3以下的角色卡。之後，從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-067",
+    "variant_id": "OP11-067",
+    "name": "夏洛特・卡塔克利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【防禦】【我方回合結束時】將最多2張自己費用3以上擁有《BIG MOM海賊團》特徵的角色卡置為活動狀態。之後，從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-067",
+    "variant_id": "OP11-067_p1",
+    "name": "夏洛特・卡塔克利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【防禦】【我方回合結束時】將最多2張自己費用3以上擁有《BIG MOM海賊團》特徵的角色卡置為活動狀態。之後，從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-068",
+    "variant_id": "OP11-068",
+    "name": "夏洛特・代佛克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-069",
+    "variant_id": "OP11-069",
+    "name": "夏洛特・布璃叡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【登場時】可將1張自己生命值區上面的卡片加入手牌：若自己的領航卡擁有《BIG MOM海賊團》特徵時，從咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-070",
+    "variant_id": "OP11-070",
+    "name": "夏洛特・普琳",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張費用2以上擁有《BIG MOM海賊團》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。【啟動主要】咚‼-1,可將這張角色卡置為休息狀態：從對手的卡組上面查看1張卡片。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-070",
+    "variant_id": "OP11-070_p1",
+    "name": "夏洛特・普琳",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張費用2以上擁有《BIG MOM海賊團》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。【啟動主要】咚‼-1,可將這張角色卡置為休息狀態：從對手的卡組上面查看1張卡片。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-071",
+    "variant_id": "OP11-071",
+    "name": "夏洛特・裴洛斯培勒",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】可以廢棄1張自己的手牌：聲明任意的費用，並公開1張對手卡組上面的卡片。若公開的卡片費用和聲明的費用一樣時，抽1張卡片，並從咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-072",
+    "variant_id": "OP11-072",
+    "name": "夏洛特・蒙德爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】咚‼-1,可將這張角色卡置為休息狀態：對手將2張自身廢棄區中的卡片依任意順序放到卡組下面。之後，將1張自己生命值區上面的卡片加入手牌。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-073",
+    "variant_id": "OP11-073",
+    "name": "夏洛特・莉莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "四皇",
+      "BIG MOM海賊團"
+    ],
+    "effect": "若自己的領航卡擁有《BIG MOM海賊團》特徵時，這張角色卡獲得【速攻】。【對方攻擊時】【每回合1次】咚‼-5：聲明任意的費用，並公開1張對手卡組上面的卡片。若公開的卡片費用和聲明的費用一樣時，最多1張自己的領航卡，在這個回合，力量值+2000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-073",
+    "variant_id": "OP11-073_p1",
+    "name": "夏洛特・莉莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "四皇",
+      "BIG MOM海賊團"
+    ],
+    "effect": "若自己的領航卡擁有《BIG MOM海賊團》特徵時，這張角色卡獲得【速攻】。【對方攻擊時】【每回合1次】咚‼-5：聲明任意的費用，並公開1張對手卡組上面的卡片。若公開的卡片費用和聲明的費用一樣時，最多1張自己的領航卡，在這個回合，力量值+2000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-074",
+    "variant_id": "OP11-074",
+    "name": "蘇特羅慎",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】咚‼-1,可將這張角色卡置為休息狀態：聲明任意的費用，並公開1張對手卡組上面的卡片。若公開的卡片費用和聲明的費用一樣時，將最多1張對手費用4以下的角色卡置為休息狀態。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-075",
+    "variant_id": "OP11-075",
+    "name": "哈古瓦爾・D・薩烏羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "巨人族",
+      "歐哈拉",
+      "前海軍"
+    ],
+    "effect": "【登場時】若自己的領航卡是「妮可・羅賓」、自己場上的咚‼卡有7張以上時，抽2張卡片。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-076",
+    "variant_id": "OP11-076",
+    "name": "般若拔",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "推進城"
+    ],
+    "effect": "【防禦】【登場時】若自己的領航卡擁有《推進城》特徵時，使最多1張自己手牌中費用3以下擁有《推進城》特徵的角色卡登場。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-077",
+    "variant_id": "OP11-077",
+    "name": "藍道夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "歡樂友人",
+      "BIG MOM海賊團"
+    ],
+    "effect": "【我方回合中】【每回合1次】自己場上的咚‼卡被放回咚‼卡組時，最多1張自己擁有《BIG MOM海賊團》特徵的角色卡，在下一個對手回合結束前，費用+2。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-078",
+    "variant_id": "OP11-078",
+    "name": "10個孩子們",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-079",
+    "variant_id": "OP11-079",
+    "name": "男人的較量…不需要那種膚淺的掩護!!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【反擊】聲明任意的費用，並公開1張對手卡組上面的卡片。若公開的卡片費用和聲明的費用一樣時，最多1張自己的領航卡或角色卡，在這場對戰中，力量值+5000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-080",
+    "variant_id": "OP11-080",
+    "name": "二檔",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【主要】可將2張自己的咚‼卡置為休息狀態：若自己的領航卡包含藍色時，從咚‼卡組追加最多1張休息狀態的咚‼卡。【反擊】最多1張自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-080",
+    "variant_id": "OP11-080_p1",
+    "name": "二檔",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【主要】可將2張自己的咚‼卡置為休息狀態：若自己的領航卡包含藍色時，從咚‼卡組追加最多1張休息狀態的咚‼卡。【反擊】最多1張自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-081",
+    "variant_id": "OP11-081",
+    "name": "皇帝劍破破刃",
+    "category": "EVENT",
+    "life": null,
+    "cost": "6",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "四皇",
+      "BIG MOM海賊團"
+    ],
+    "effect": "【主要】聲明任意的費用，並公開1張對手卡組上面的卡片。若公開的卡片費用和聲明的費用一樣時，KO最多1張對手原本費用8以下的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-082",
+    "variant_id": "OP11-082",
+    "name": "荒卷",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【啟動主要】可將這張角色卡放置在廢棄區：若自己的領航卡擁有《海軍》特徵時，最多1張自己擁有《海軍》特徵的角色卡，在這個回合，可以攻擊活動狀態的角色卡。之後，將2張自己卡組上面的卡片放置在廢棄區。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-083",
+    "variant_id": "OP11-083",
+    "name": "格列佛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "格列佛海賊團"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】廢棄2張自己的手牌。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-084",
+    "variant_id": "OP11-084",
+    "name": "庫山",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【登場時】將3張自己卡組上面的卡片放置在廢棄區。【攻擊時】最多1張自己擁有《海軍》特徵的領航卡或角色卡，在這個回合，可以攻擊活動狀態的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-084",
+    "variant_id": "OP11-084_p1",
+    "name": "庫山",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【登場時】將3張自己卡組上面的卡片放置在廢棄區。【攻擊時】最多1張自己擁有《海軍》特徵的領航卡或角色卡，在這個回合，可以攻擊活動狀態的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-085",
+    "variant_id": "OP11-085",
+    "name": "黑炭大蛇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "和之國",
+      "黑炭家"
+    ],
+    "effect": "【登場時】將最多1張自己廢棄區中費用5以下擁有《SMILE》特徵的卡片，加入手牌。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-086",
+    "variant_id": "OP11-086",
+    "name": "柯列佛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "格列佛海賊團"
+    ],
+    "effect": "【登場時】廢棄1張自己的手牌。【啟動主要】可將這張角色卡放置在廢棄區：使最多1張自己廢棄區中費用4以下的「格列佛」登場。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-087",
+    "variant_id": "OP11-087",
+    "name": "蛇頭妖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "百獸海賊團",
+      "SMILE"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-088",
+    "variant_id": "OP11-088",
+    "name": "修恩",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【每回合1次】對手的角色卡攻擊時，可以發動。若該張角色卡擁有(斬)屬性時，這張角色卡，在這場對戰中，力量值+5000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-089",
+    "variant_id": "OP11-089",
+    "name": "黑瑪麗亞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "百獸海賊團"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-090",
+    "variant_id": "OP11-090",
+    "name": "布利斯哥拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "百獸海賊團",
+      "SMILE"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-091",
+    "variant_id": "OP11-091",
+    "name": "貝里古德",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【登場時】對手將3張自身廢棄區中的事件卡依任意順序放到卡組下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-092",
+    "variant_id": "OP11-092",
+    "name": "貝魯梅柏",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "【登場時】可以廢棄1張自己的手牌：抽1張卡片，並使最多1張自己廢棄區中除了「貝魯梅柏」以外費用8以下擁有《SWORD》特徵的角色卡登場。之後，這回合結束時，將1張以此效果登場的角色卡放置在持有者的卡組下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-092",
+    "variant_id": "OP11-092_p1",
+    "name": "貝魯梅柏",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "【登場時】可以廢棄1張自己的手牌：抽1張卡片，並使最多1張自己廢棄區中除了「貝魯梅柏」以外費用8以下擁有《SWORD》特徵的角色卡登場。之後，這回合結束時，將1張以此效果登場的角色卡放置在持有者的卡組下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-093",
+    "variant_id": "OP11-093",
+    "name": "波卡托",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-094",
+    "variant_id": "OP11-094",
+    "name": "蒙卡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-095",
+    "variant_id": "OP11-095",
+    "name": "蒙其・D・卡普",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【登場時】可將3張自己廢棄區中擁有《海軍》特徵的卡片依任意順序放置在卡組下面：附加最多1張休息狀態的咚‼卡在1張自己的領航卡。之後，若場上有費用9以上的角色卡時，KO最多1張對手費用7以下的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-095",
+    "variant_id": "OP11-095_p1",
+    "name": "蒙其・D・卡普",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【登場時】可將3張自己廢棄區中擁有《海軍》特徵的卡片依任意順序放置在卡組下面：附加最多1張休息狀態的咚‼卡在1張自己的領航卡。之後，若場上有費用9以上的角色卡時，KO最多1張對手費用7以下的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-096",
+    "variant_id": "OP11-096",
+    "name": "梨帕",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "東方藍",
+      "海軍"
+    ],
+    "effect": "若場上有除了「梨帕」以外自己黑色擁有《海軍》特徵的角色卡時，這張角色卡獲得【防禦】。(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-097",
+    "variant_id": "OP11-097",
+    "name": "已經年老力衰了……!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【反擊】最多1張自己的領航卡或角色卡，在這場對戰中，力量值+1000。之後，若自己廢棄區有10張以上卡片時，將最多1張自己廢棄區中費用3以下黑色的角色卡，加入手牌。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-098",
+    "variant_id": "OP11-098",
+    "name": "海底落下",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【主要】可將3張自己卡組上面的卡片放置在廢棄區：KO最多1張對手費用2以下的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-099",
+    "variant_id": "OP11-099",
+    "name": "我可是…要成為海軍將軍的男人!!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "東方藍",
+      "海軍"
+    ],
+    "effect": "【主要】從自己的卡組上面查看3張卡片，公開最多1張除了「ぼくは!!!海軍将校になる男です!!!!」以外擁有《海軍》特徵的卡片，並加入手牌。之後，將其餘卡片放到廢棄區。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-100",
+    "variant_id": "OP11-100",
+    "name": "乙姬",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "【登場時】若自己的領航卡是「白星」時，可將1張自己生命值區上面的卡片翻成背面朝上：抽1張卡片。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-101",
+    "variant_id": "OP11-101",
+    "name": "卡波涅・培基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "超新星",
+      "火戰車海賊團"
+    ],
+    "effect": "【防禦】【每回合1次】除了「卡波涅・培基」以外自己擁有《超新星》特徵的角色卡因對手的效果即將離開場上時，可以替換成以背面朝上加入自己的生命值區上面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-101",
+    "variant_id": "OP11-101_p1",
+    "name": "卡波涅・培基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "超新星",
+      "火戰車海賊團"
+    ],
+    "effect": "【防禦】【每回合1次】除了「卡波涅・培基」以外自己擁有《超新星》特徵的角色卡因對手的效果即將離開場上時，可以替換成以背面朝上加入自己的生命值區上面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-102",
+    "variant_id": "OP11-102",
+    "name": "海咪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "【我方回合中】【每回合1次】對手發動事件卡或【觸發器】時，可以發動。若對手的生命值卡在2張以上時，雙方各自將1張生命值區上面的卡片放置在廢棄區。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-103",
+    "variant_id": "OP11-103",
+    "name": "戽斗",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海王類"
+    ],
+    "effect": "【啟動主要】若自己的領航卡是「白星」時，可將這張角色卡置為休息狀態，並將1張自己生命值區上面的卡片翻成背面朝上：KO最多1張對手費用3以下的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-104",
+    "variant_id": "OP11-104",
+    "name": "雪莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "【防禦】【登場時】可將1張自己生命值區上面的卡片翻成背面朝上：從自己的卡組上面查看3張卡片，公開最多1張擁有《魚人島》特徵的卡片，並加入手牌。之後，將其餘卡片任意變換排列順序放到卡組上面或下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-105",
+    "variant_id": "OP11-105",
+    "name": "夏洛特・雪紡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "火戰車海賊團",
+      "前BIG MOM海賊團"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-106",
+    "variant_id": "OP11-106",
+    "name": "宙斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "歡樂友人",
+      "BIG MOM海賊團"
+    ],
+    "effect": "【登場時】可將1張自己生命值區上面或下面的卡片加入手牌：KO最多1張對手費用5以下的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-106",
+    "variant_id": "OP11-106_p1",
+    "name": "宙斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "歡樂友人",
+      "BIG MOM海賊團"
+    ],
+    "effect": "【登場時】可將1張自己生命值區上面或下面的卡片加入手牌：KO最多1張對手費用5以下的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-107",
+    "variant_id": "OP11-107",
+    "name": "丁髷",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海王類"
+    ],
+    "effect": "【防禦】【啟動主要】【每回合1次】若自己的領航卡是「白星」時，可將1張自己生命值區上面的卡片翻成背面朝上：這回合結束時，將這張角色卡置為活動狀態。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-108",
+    "variant_id": "OP11-108",
+    "name": "尼普頓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "【登場時】若自己的領航卡是「白星」時，可將1張自己生命值區上面的卡片翻成背面朝上：抽2張卡片，並廢棄1張自己的手牌。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-109",
+    "variant_id": "OP11-109",
+    "name": "帕帕克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "動物",
+      "魚人島"
+    ],
+    "effect": "【登場時】若場上有自己的「海咪」時，抽2張卡片，並廢棄2張自己的手牌。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-110",
+    "variant_id": "OP11-110",
+    "name": "鯊星",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "若這張角色卡即將遭到KO時，可以替換成將1張自己的「魚人島」或自己的領航卡「白星」置為休息狀態。【登場時】可將1張自己生命值區上面或下面的卡片加入手牌：KO最多1張對手費用1以下的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-111",
+    "variant_id": "OP11-111",
+    "name": "翻車星",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-112",
+    "variant_id": "OP11-112",
+    "name": "梅卡洛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "動物",
+      "魚人島"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【對方回合中】若自己的領航卡是「白星」時，這張角色卡的力量值+4000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-113",
+    "variant_id": "OP11-113",
+    "name": "皇星",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-114",
+    "variant_id": "OP11-114",
+    "name": "橡膠火拳槍",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【主要】可將3張自己的咚‼卡置為休息狀態：若雙方的生命值卡合計張數在5張以上時，KO最多1張對手原本費用5以下的角色卡。【反擊】最多1張自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-114",
+    "variant_id": "OP11-114_p1",
+    "name": "橡膠火拳槍",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【主要】可將3張自己的咚‼卡置為休息狀態：若雙方的生命值卡合計張數在5張以上時，KO最多1張對手原本費用5以下的角色卡。【反擊】最多1張自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-115",
+    "variant_id": "OP11-115",
+    "name": "你不是我喜歡的類型啦…………!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "【反擊】若自己的領航卡是「白星」時，最多1張自己的領航卡或角色卡，在這場對戰中，力量值+4000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-116",
+    "variant_id": "OP11-116",
+    "name": "人魚柔術　超級海流",
+    "category": "EVENT",
+    "life": null,
+    "cost": "6",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "【主要】將最多1張費用6以下的角色卡，以正面朝上加入持有者的生命值區上面或下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-117",
+    "variant_id": "OP11-117",
+    "name": "魚人島",
+    "category": "STAGE",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "魚人島"
+    ],
+    "effect": "【啟動主要】【每回合1次】若自己的領航卡是「白星」時，可將1張自己生命值區上面的卡片翻成正面朝上：最多1張自己擁有《海王類》或《魚人族》或《人魚族》特徵的角色卡，在這個回合，力量值+1000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-118",
+    "variant_id": "OP11-118",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【速攻】【攻擊時】可以廢棄1張自己的手牌：將最多1張費用4以下的角色卡放回持有者的手牌。之後，附加最多1張休息狀態的咚‼卡在1張自己的領航卡或角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-118",
+    "variant_id": "OP11-118_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【速攻】【攻擊時】可以廢棄1張自己的手牌：將最多1張費用4以下的角色卡放回持有者的手牌。之後，附加最多1張休息狀態的咚‼卡在1張自己的領航卡或角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-118",
+    "variant_id": "OP11-118_p2",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【速攻】【攻擊時】可以廢棄1張自己的手牌：將最多1張費用4以下的角色卡放回持有者的手牌。之後，附加最多1張休息狀態的咚‼卡在1張自己的領航卡或角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-119",
+    "variant_id": "OP11-119",
+    "name": "克比",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "【登場時】最多1張自己的角色卡，在這個回合，可以攻擊活動狀態的角色卡。【攻擊時】可將2張自己廢棄區中的卡片依任意順序放置在卡組下面：最多1張自己的領航卡或角色卡，在下一個對手回合結束前，力量值+1000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-119",
+    "variant_id": "OP11-119_p1",
+    "name": "克比",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "【登場時】最多1張自己的角色卡，在這個回合，可以攻擊活動狀態的角色卡。【攻擊時】可將2張自己廢棄區中的卡片依任意順序放置在卡組下面：最多1張自己的領航卡或角色卡，在下一個對手回合結束前，力量值+1000。",
+    "source": "補充包 神速之拳【OP-11】"
+  }
+]

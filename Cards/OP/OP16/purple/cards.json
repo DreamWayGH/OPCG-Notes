@@ -1,0 +1,533 @@
+[
+  {
+    "card_id": "OP16-060",
+    "variant_id": "OP16-060",
+    "name": "戰國",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【啟動主要】可將8張自己活動狀態的咚‼卡放回咚‼卡組：使最多3張自己手牌中卡片名稱不同擁有《上將》特徵的角色卡登場。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-060",
+    "variant_id": "OP16-060_p1",
+    "name": "戰國",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【啟動主要】可將8張自己活動狀態的咚‼卡放回咚‼卡組：使最多3張自己手牌中卡片名稱不同擁有《上將》特徵的角色卡登場。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-061",
+    "variant_id": "OP16-061",
+    "name": "海兵兄",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "射",
+    "block": "5",
+    "features": [
+      "海軍"
+    ],
+    "effect": "-",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-062",
+    "variant_id": "OP16-062",
+    "name": "海兵弟",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "射",
+    "block": "5",
+    "features": [
+      "海軍"
+    ],
+    "effect": "-",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-063",
+    "variant_id": "OP16-063",
+    "name": "庫山",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "X",
+    "features": [
+      "上將",
+      "海軍"
+    ],
+    "effect": "【登場時】從咚‼卡組追加最多2張休息狀態的咚‼卡。【啟動主要】【每回合1次】咚‼-1：最多1張對手的角色卡，在這個回合，無法發動【防禦】。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-063",
+    "variant_id": "OP16-063_p1",
+    "name": "庫山",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "X",
+    "features": [
+      "上將",
+      "海軍"
+    ],
+    "effect": "【登場時】從咚‼卡組追加最多2張休息狀態的咚‼卡。【啟動主要】【每回合1次】咚‼-1：最多1張對手的角色卡，在這個回合，無法發動【防禦】。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-063",
+    "variant_id": "OP16-063_p2",
+    "name": "庫山",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "X",
+    "features": [
+      "上將",
+      "海軍"
+    ],
+    "effect": "【登場時】從咚‼卡組追加最多2張休息狀態的咚‼卡。【啟動主要】【每回合1次】咚‼-1：最多1張對手的角色卡，在這個回合，無法發動【防禦】。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-064",
+    "variant_id": "OP16-064",
+    "name": "克比",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張除了「克比」以外擁有《海軍》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-065",
+    "variant_id": "OP16-065",
+    "name": "盃",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "X",
+    "features": [
+      "上將",
+      "海軍"
+    ],
+    "effect": "【登場時】咚‼-1：最多1張對手的角色卡，在下一個對手結束階段結束前，力量值-6000。【啟動主要】【每回合1次】可將1張自己的咚‼卡置為休息狀態：若自己的領航卡擁有《海軍》特徵時，從咚‼卡組追加最多2張活動狀態的咚‼卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-065",
+    "variant_id": "OP16-065_p1",
+    "name": "盃",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "X",
+    "features": [
+      "上將",
+      "海軍"
+    ],
+    "effect": "【登場時】咚‼-1：最多1張對手的角色卡，在下一個對手結束階段結束前，力量值-6000。【啟動主要】【每回合1次】可將1張自己的咚‼卡置為休息狀態：若自己的領航卡擁有《海軍》特徵時，從咚‼卡組追加最多2張活動狀態的咚‼卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-065",
+    "variant_id": "OP16-065_p2",
+    "name": "盃",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "X",
+    "features": [
+      "上將",
+      "海軍"
+    ],
+    "effect": "【登場時】咚‼-1：最多1張對手的角色卡，在下一個對手結束階段結束前，力量值-6000。【啟動主要】【每回合1次】可將1張自己的咚‼卡置為休息狀態：若自己的領航卡擁有《海軍》特徵時，從咚‼卡組追加最多2張活動狀態的咚‼卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-066",
+    "variant_id": "OP16-066",
+    "name": "戰國",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《海軍》特徵時，從咚‼卡組追加最多2張休息狀態的咚‼卡。之後，抽2張卡片，並廢棄2張自己的手牌。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-067",
+    "variant_id": "OP16-067",
+    "name": "阿鶴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張擁有《海軍》特徵的卡片，並加入手牌，將其餘卡片依任意順序放到卡組下面。之後，廢棄1張自己的手牌。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-068",
+    "variant_id": "OP16-068",
+    "name": "托拉法爾加・羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【登場時】從咚‼卡組追加最多1張活動狀態的咚‼卡。【攻擊時】若自己的領航卡擁有《唐吉訶德海賊團》特徵時，這張角色卡，在這個回合，力量值+3000。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-069",
+    "variant_id": "OP16-069",
+    "name": "唐吉訶德・多佛朗明哥",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【登場時】/【攻擊時】從咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-070",
+    "variant_id": "OP16-070",
+    "name": "唐吉訶德・羅希南特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "海軍",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【防禦】【登場時】可將2張自己的咚‼卡置為休息狀態：若自己的領航卡擁有《海軍》特徵時，從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-071",
+    "variant_id": "OP16-071",
+    "name": "波頭的仁王",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【登場時】可以廢棄1張自己的手牌：從咚‼卡組追加最多1張休息狀態的咚‼卡。【KO時】從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-072",
+    "variant_id": "OP16-072",
+    "name": "般若拔",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "推進城"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張擁有《推進城》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-073",
+    "variant_id": "OP16-073",
+    "name": "波爾薩利諾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "X",
+    "features": [
+      "上將",
+      "海軍"
+    ],
+    "effect": "【登場時】從咚‼卡組追加最多1張活動狀態的咚‼卡，並再追加最多1張休息狀態的咚‼卡。【我方回合結束時】咚‼-2：將這張角色卡置為活動狀態。之後，這張角色卡，在下一個對手結束階段結束前，獲得【防禦】。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-073",
+    "variant_id": "OP16-073_p1",
+    "name": "波爾薩利諾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "X",
+    "features": [
+      "上將",
+      "海軍"
+    ],
+    "effect": "【登場時】從咚‼卡組追加最多1張活動狀態的咚‼卡，並再追加最多1張休息狀態的咚‼卡。【我方回合結束時】咚‼-2：將這張角色卡置為活動狀態。之後，這張角色卡，在下一個對手結束階段結束前，獲得【防禦】。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-073",
+    "variant_id": "OP16-073_p2",
+    "name": "波爾薩利諾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "X",
+    "features": [
+      "上將",
+      "海軍"
+    ],
+    "effect": "【登場時】從咚‼卡組追加最多1張活動狀態的咚‼卡，並再追加最多1張休息狀態的咚‼卡。【我方回合結束時】咚‼-2：將這張角色卡置為活動狀態。之後，這張角色卡，在下一個對手結束階段結束前，獲得【防禦】。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-074",
+    "variant_id": "OP16-074",
+    "name": "麥哲倫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "推進城"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《推進城》特徵時，對手將1張自身場上的咚‼卡放回咚‼卡組。【KO時】對手將4張自身場上的咚‼卡放回咚‼卡組。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-075",
+    "variant_id": "OP16-075",
+    "name": "蒙其・D・卡普",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《海軍》特徵時，從咚‼卡組追加最多1張活動狀態的咚‼卡，並再追加最多1張休息狀態的咚‼卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-076",
+    "variant_id": "OP16-076",
+    "name": "「三上將」!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "上將",
+      "海軍"
+    ],
+    "effect": "【主要】可將3張自己的咚‼卡置為休息狀態：最多3張自己擁有《上將》特徵或的角色卡，在這個回合，力量值+2000。【反擊】若場上有自己擁有《上將》特徵的角色卡時，最多1張自己的領航卡或角色卡，在這場對戰中，力量值+4000。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-077",
+    "variant_id": "OP16-077",
+    "name": "智將“佛之戰國”",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【主要】從自己的卡組上面查看5張卡片，公開最多2張擁有《海軍》特徵的卡片，並加入手牌，將其餘卡片依任意順序放到卡組下面。之後，廢棄1張自己的手牌。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-078",
+    "variant_id": "OP16-078",
+    "name": "馬林福特",
+    "category": "STAGE",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張擁有《海軍》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。【啟動主要】咚‼-1,可將這張舞台卡置為休息狀態：抽1張卡片，並廢棄1張自己的手牌。",
+    "source": "決戰時刻【OP-16】"
+  }
+]

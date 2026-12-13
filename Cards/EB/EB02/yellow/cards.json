@@ -1,0 +1,394 @@
+[
+  {
+    "card_id": "EB01-040",
+    "variant_id": "EB01-040_p2",
+    "name": "居魯士",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑",
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "每回合一次可將生命頂卡翻為正面，KO對手1張費用0角色。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-052",
+    "variant_id": "EB02-052",
+    "name": "艾涅爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "11000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "空島"
+    ],
+    "effect": "若領袖有《空島》特徵，此卡獲得速攻；攻擊時可棄1張手牌，若我方生命不多於1張，將牌組頂卡加入生命頂並使此卡本回合+1000。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-052",
+    "variant_id": "EB02-052_p1",
+    "name": "艾涅爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "11000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "空島"
+    ],
+    "effect": "若領袖有《空島》特徵，此卡獲得速攻；攻擊時可棄1張手牌，若我方生命不多於1張，將牌組頂卡加入生命頂並使此卡本回合+1000。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-053",
+    "variant_id": "EB02-053",
+    "name": "歐爾嘉・米斯基納",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "阿爾凱米"
+    ],
+    "effect": "登場時或被KO時查看我方或對手生命頂卡，並將其放到該生命區頂或底。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-054",
+    "variant_id": "EB02-054",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "東方藍",
+      "草帽一行人"
+    ],
+    "effect": "具有防禦能力；登場時若我方生命不多於2張，抽2張再棄1張手牌。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-054",
+    "variant_id": "EB02-054_p1",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "東方藍",
+      "草帽一行人"
+    ],
+    "effect": "具有防禦能力；登場時若我方生命不多於2張，抽2張再棄1張手牌。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-055",
+    "variant_id": "EB02-055",
+    "name": "吉貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "魚人族",
+      "草帽一行人"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-056",
+    "variant_id": "EB02-056",
+    "name": "貝卡帕庫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "具有防禦能力；登場查看牌組頂5張，最多登場1張不同名、費用5以下《科學家》角色，其餘放回牌組底；若對手角色不多於2張，棄1張手牌。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-056",
+    "variant_id": "EB02-056_p1",
+    "name": "貝卡帕庫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "具有防禦能力；登場查看牌組頂5張，最多登場1張不同名、費用5以下《科學家》角色，其餘放回牌組底；若對手角色不多於2張，棄1張手牌。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-057",
+    "variant_id": "EB02-057",
+    "name": "馬德・托雷傑",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "托雷傑海賊團"
+    ],
+    "effect": "攻擊時可將我方生命頂卡或底卡加入手牌，將對手1張費用3以下角色正面朝上放到其生命頂或底。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-058",
+    "variant_id": "EB02-058",
+    "name": "Assu!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "音樂"
+    ],
+    "effect": "主要階段查看牌組頂4張，最多拿取1張費用4以上卡，其餘放回牌組底。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-059",
+    "variant_id": "EB02-059",
+    "name": "要是沒有你的話…我就沒辦法成為海賊王!!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "反擊時我方領袖或角色永久+1000；若我方生命不多於1張，可從手牌登場1張費用5以下黃色《草帽一行人》角色或香吉士。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-060",
+    "variant_id": "EB02-060",
+    "name": "前進梅利號",
+    "category": "STAGE",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "主要階段可休息此舞台並將我方生命頂卡翻為正面，使我方1張《草帽一行人》角色至下個對手回合結束前+1000。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP05-002",
+    "variant_id": "OP05-002_p2",
+    "name": "貝洛・蓓媞",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "每回合一次可棄1張《革命軍》手牌，使最多3張我方《革命軍》或有觸發器的角色本回合+3000。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP05-098",
+    "variant_id": "OP05-098_p3",
+    "name": "艾涅爾",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "空島"
+    ],
+    "effect": "對手回合每回合一次，我方生命變為0張時，將牌組頂卡加入生命頂，然後棄1張手牌。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP06-022",
+    "variant_id": "OP06-022_p2",
+    "name": "大和",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "和之國"
+    ],
+    "effect": "具有雙重攻擊；每回合一次，若對手生命不多於3張，可將最多2張休息咚!!附加到我方1張角色。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP07-097",
+    "variant_id": "OP07-097_p2",
+    "name": "貝卡帕庫",
+    "category": "LEADER",
+    "life": "2",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "此領袖不能攻擊；每回合一次支付1咚，將手牌1張費用5以下《蛋頭》卡正面朝上放入生命頂，或使其登場。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP08-058",
+    "variant_id": "OP08-058_p2",
+    "name": "夏洛特・普琳",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫",
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "攻擊時可將我方生命頂2張翻為正面，追加1張休息咚!!。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP08-098",
+    "variant_id": "OP08-098_p2",
+    "name": "卡爾葛拉",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "加亞島",
+      "空島",
+      "香朵拉的戰士"
+    ],
+    "effect": "咚!!×1攻擊時可從手牌登場1張費用不高於我方咚!!數量的《香朵拉的戰士》角色；若有登場，將生命頂卡加入手牌。",
+    "source": "Anime 25th collection【EB-02】"
+  }
+]

@@ -1,0 +1,391 @@
+[
+  {
+    "card_id": "EB01-040",
+    "variant_id": "EB01-040_p2",
+    "name": "居魯士",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑",
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "每回合一次可將生命頂卡翻為正面，KO對手1張費用0角色。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-042",
+    "variant_id": "EB02-042",
+    "name": "歐爾杭特・格朗特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-043",
+    "variant_id": "EB02-043",
+    "name": "強納森",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-044",
+    "variant_id": "EB02-044",
+    "name": "戰國",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "具有防禦能力；登場可從廢棄區以休息狀態登場1張費用4以下黑色《海軍》角色。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-044",
+    "variant_id": "EB02-044_p1",
+    "name": "戰國",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "具有防禦能力；登場可從廢棄區以休息狀態登場1張費用4以下黑色《海軍》角色。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-045",
+    "variant_id": "EB02-045",
+    "name": "托拉法爾加・羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "具有防禦能力；登場可將廢棄區2張卡放回牌組底，選擇抽1張，或若對手手牌至少5張則令其棄1張。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-045",
+    "variant_id": "EB02-045_p1",
+    "name": "托拉法爾加・羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "具有防禦能力；登場可將廢棄區2張卡放回牌組底，選擇抽1張，或若對手手牌至少5張則令其棄1張。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-046",
+    "variant_id": "EB02-046",
+    "name": "希爾頓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "登場時將牌組頂2張送入廢棄區，使對手1張角色本回合費用-1。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-047",
+    "variant_id": "EB02-047",
+    "name": "布魯諾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "CP9"
+    ],
+    "effect": "主要階段可棄1張手牌並犧牲此卡，從廢棄區登場1張不同名、費用5以下含《CP》特徵角色。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-048",
+    "variant_id": "EB02-048",
+    "name": "布魯克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時將廢棄區1張拉布加入手牌；被KO時可從手牌登場1張費用4以下拉布。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-048",
+    "variant_id": "EB02-048_p1",
+    "name": "布魯克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時將廢棄區1張拉布加入手牌；被KO時可從手牌登場1張費用4以下拉布。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-049",
+    "variant_id": "EB02-049",
+    "name": "蒙其・D・卡普",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "登場可將最多2張休息咚!!附加到我方領袖；主要階段可休息此卡，若領袖是蒙其・D・卡普，KO對手1張費用1以下角色。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-050",
+    "variant_id": "EB02-050",
+    "name": "心之航海圖",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "音樂"
+    ],
+    "effect": "主要階段查看牌組頂4張，最多拿取1張費用4以上卡，其餘放回牌組底。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-051",
+    "variant_id": "EB02-051",
+    "name": "鼻唄三丁矢筈斬",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "前倫巴海賊團"
+    ],
+    "effect": "主要階段選擇KO對手1張費用2以下角色，或使對手1張角色本回合費用-4。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP05-001",
+    "variant_id": "OP05-001_p2",
+    "name": "薩波",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "咚!!×1、對手回合每回合一次，我方力量5000以上角色即將被KO時，可改為使其本回合-1000力量。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP06-021",
+    "variant_id": "OP06-021_p2",
+    "name": "培羅娜",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "每回合一次選擇使對手1張費用4以下角色休息，或使1張對手角色本回合費用-1。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP06-080",
+    "variant_id": "OP06-080_p2",
+    "name": "月光・摩利亞",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "咚!!×1攻擊時可支付2咚並棄1張手牌，將牌組頂2張送入廢棄區，再從廢棄區登場1張費用4以下《恐怖三桅帆船海賊團》角色。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP07-079",
+    "variant_id": "OP07-079_p2",
+    "name": "羅布・路基",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "攻擊時可將牌組頂2張送入廢棄區，使對手1張角色本回合費用-1。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP08-057",
+    "variant_id": "OP08-057_p2",
+    "name": "KING",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫",
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "百獸海賊團"
+    ],
+    "effect": "每回合一次支付咚!!-2，若手牌不多於5張可抽1張，或使對手1張角色本回合費用-2。",
+    "source": "Anime 25th collection【EB-02】"
+  }
+]

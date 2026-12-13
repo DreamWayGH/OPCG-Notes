@@ -1,0 +1,595 @@
+[
+  {
+    "card_id": "OP18-021",
+    "variant_id": "OP18-021",
+    "name": "佛朗基",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "W7",
+      "佛朗基家族",
+      "草帽一行人"
+    ],
+    "effect": "自己手牌中的舞台卡全數持有反擊+3000。【啟動主要】【每回合1次】咚‼-1：使最多1張自己手牌中費用5以下的舞台卡登場。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-021",
+    "variant_id": "OP18-021_p1",
+    "name": "佛朗基",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "W7",
+      "佛朗基家族",
+      "草帽一行人"
+    ],
+    "effect": "自己手牌中的舞台卡全數持有反擊+3000。【啟動主要】【每回合1次】咚‼-1：使最多1張自己手牌中費用5以下的舞台卡登場。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-022",
+    "variant_id": "OP18-022",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "W7",
+      "草帽一行人"
+    ],
+    "effect": "【咚‼×3】【攻擊時】【每回合1次】可將這張領航卡置為活動狀態。若有執行此動作時，這張領航卡，在下一個自己的重整階段無法為活動狀態。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-022",
+    "variant_id": "OP18-022_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "W7",
+      "草帽一行人"
+    ],
+    "effect": "【咚‼×3】【攻擊時】【每回合1次】可將這張領航卡置為活動狀態。若有執行此動作時，這張領航卡，在下一個自己的重整階段無法為活動狀態。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-023",
+    "variant_id": "OP18-023",
+    "name": "卡蒙",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "東方藍"
+    ],
+    "effect": "【登場時】最多1張自己擁有《東方藍》特徵的領航卡或角色卡，在這個回合，獲得【消失】。(若這張卡片造成傷害時，觸發器不會發動且該張卡片即放置到廢棄區)",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-024",
+    "variant_id": "OP18-024",
+    "name": "可可羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "人魚族",
+      "W7"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【我方回合結束時】可將這張角色卡放置在廢棄區：將自己的領航卡置為活動狀態。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-025",
+    "variant_id": "OP18-025",
+    "name": "公貝",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "動物",
+      "W7"
+    ],
+    "effect": "【我方回合結束時】若這張角色卡在休息狀態時，將自己的領航卡置為活動狀態。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-026",
+    "variant_id": "OP18-026",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "W7",
+      "草帽一行人"
+    ],
+    "effect": "若自己擁有《草帽一行人》特徵的角色卡因對手的效果即將離開場上時，可以替換成將這張角色卡放置在廢棄區。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-027",
+    "variant_id": "OP18-027",
+    "name": "索隆＆狙擊王",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬/射",
+    "block": "5",
+    "features": [
+      "狙擊島",
+      "W7",
+      "草帽一行人"
+    ],
+    "effect": "【對方回合中】自己已附加3張以上咚‼卡活動狀態的領航卡「蒙其・D・魯夫」，原本的力量值變更成7000。【登場時】將最多2張自己的咚‼卡置為活動狀態。之後，最多1張對手費用6以下的角色卡，在下一個對手結束階段結束前，無法置為休息狀態。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-028",
+    "variant_id": "OP18-028",
+    "name": "蒂姆妮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "W7"
+    ],
+    "effect": "【啟動主要】可將1張自己的「公貝」和這張角色卡置為休息狀態：將自己的領航卡「蒙其・D・魯夫」置為活動狀態。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-029",
+    "variant_id": "OP18-029",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "動物",
+      "W7",
+      "草帽一行人"
+    ],
+    "effect": "【速攻】【攻擊時】【每回合1次】附加最多3張休息狀態的咚‼卡在自己的領航卡，將這張角色卡置為活動狀態。之後，這張角色卡，在下一個自己的重整階段無法為活動狀態。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-029",
+    "variant_id": "OP18-029_p1",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "動物",
+      "W7",
+      "草帽一行人"
+    ],
+    "effect": "【速攻】【攻擊時】【每回合1次】附加最多3張休息狀態的咚‼卡在自己的領航卡，將這張角色卡置為活動狀態。之後，這張角色卡，在下一個自己的重整階段無法為活動狀態。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-030",
+    "variant_id": "OP18-030",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "W7",
+      "草帽一行人"
+    ],
+    "effect": "【對方回合中】若這張角色卡在休息狀態時，這張角色卡的力量值-2000。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-031",
+    "variant_id": "OP18-031",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "X",
+    "features": [
+      "W7",
+      "草帽一行人"
+    ],
+    "effect": "【對方回合中】若自己的角色卡因對手的效果即將離開場上時，可以替換成將這張角色卡置為休息狀態。【我方回合結束時】將最多1張自己擁有《W7》特徵的卡片和最多1張咚‼卡置為活動狀態。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-031",
+    "variant_id": "OP18-031_p1",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "X",
+    "features": [
+      "W7",
+      "草帽一行人"
+    ],
+    "effect": "【對方回合中】若自己的角色卡因對手的效果即將離開場上時，可以替換成將這張角色卡置為休息狀態。【我方回合結束時】將最多1張自己擁有《W7》特徵的卡片和最多1張咚‼卡置為活動狀態。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-031",
+    "variant_id": "OP18-031_p2",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "X",
+    "features": [
+      "W7",
+      "草帽一行人"
+    ],
+    "effect": "【對方回合中】若自己的角色卡因對手的效果即將離開場上時，可以替換成將這張角色卡置為休息狀態。【我方回合結束時】將最多1張自己擁有《W7》特徵的卡片和最多1張咚‼卡置為活動狀態。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-032",
+    "variant_id": "OP18-032",
+    "name": "巴其",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "東方藍",
+      "巴其海賊團"
+    ],
+    "effect": "【登場時】/【KO時】最多1張對手休息狀態力量值8000以下的角色卡，在下一個對手的重整階段無法為活動狀態。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-033",
+    "variant_id": "OP18-033",
+    "name": "烹烹爺爺",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "W7"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【我方回合結束時】可將這張角色卡放置在廢棄區：將最多1張自己的角色卡置為活動狀態。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-034",
+    "variant_id": "OP18-034",
+    "name": "佛朗基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "W7",
+      "佛朗基家族",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】使最多1張自己手牌中費用5以下、擁有《佛朗基家族》或《草帽一行人》特徵的卡片登場。之後，若有自己費用5以上的舞台卡時，將最多1張對手費用6以下的角色卡置為休息狀態。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-034",
+    "variant_id": "OP18-034_p1",
+    "name": "佛朗基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "W7",
+      "佛朗基家族",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】使最多1張自己手牌中費用5以下、擁有《佛朗基家族》或《草帽一行人》特徵的卡片登場。之後，若有自己費用5以上的舞台卡時，將最多1張對手費用6以下的角色卡置為休息狀態。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-035",
+    "variant_id": "OP18-035",
+    "name": "麥凱爾&懷凱爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "W7"
+    ],
+    "effect": "-",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-036",
+    "variant_id": "OP18-036",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "W7",
+      "草帽一行人"
+    ],
+    "effect": "【我方回合結束時】可將這張角色卡放置在廢棄區：抽1張卡片，並將自己的領航卡置為活動狀態。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-037",
+    "variant_id": "OP18-037",
+    "name": "橫綱",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "動物",
+      "W7"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【KO時】將最多1張對手的卡片置為休息狀態。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-038",
+    "variant_id": "OP18-038",
+    "name": "攻擊那面旗子",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "W7",
+      "草帽一行人"
+    ],
+    "effect": "【主要】從自己的卡組上面查看5張卡片，公開最多1張「狙擊王」或擁有《草帽一行人》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-039",
+    "variant_id": "OP18-039",
+    "name": "橡膠巨人戰斧",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "W7",
+      "草帽一行人"
+    ],
+    "effect": "【反擊】最多1張自己的「蒙其・D・魯夫」，在這場對戰中，力量值+2000。之後，若自己的領航卡為活動狀態時，抽1張卡片。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-040",
+    "variant_id": "OP18-040",
+    "name": "惡魔風腳 畫龍點睛SHOT",
+    "category": "EVENT",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "W7",
+      "草帽一行人"
+    ],
+    "effect": "【主要】KO最多1張對手休息狀態費用7以下的角色卡。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-118",
+    "variant_id": "OP18-118",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "W7",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】將最多3張自己的咚‼卡置為活動狀態。之後，最多1張對手的角色卡，在下一個對手結束階段結束前，無法置為休息狀態。【我方回合結束時】將最多1張自己擁有《W7》特徵的卡片置為活動狀態。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-118",
+    "variant_id": "OP18-118_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "W7",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】將最多3張自己的咚‼卡置為活動狀態。之後，最多1張對手的角色卡，在下一個對手結束階段結束前，無法置為休息狀態。【我方回合結束時】將最多1張自己擁有《W7》特徵的卡片置為活動狀態。",
+    "source": "補充包 神的支配【OP-18】"
+  }
+]

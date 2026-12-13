@@ -1,0 +1,295 @@
+[
+  {
+    "card_id": "EB04-001",
+    "variant_id": "EB04-001",
+    "name": "珠寶・波妮",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "波妮海賊團"
+    ],
+    "effect": "對手回合生命1張以下時，此領袖力量+2000。每回合一次可使對手1張角色本回合-1000；之後若我方生命至少2張，可將生命頂卡加入手牌。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-001",
+    "variant_id": "EB04-001_p1",
+    "name": "珠寶・波妮",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "波妮海賊團"
+    ],
+    "effect": "對手回合生命1張以下時，此領袖力量+2000。每回合一次可使對手1張角色本回合-1000；之後若我方生命至少2張，可將生命頂卡加入手牌。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-002",
+    "variant_id": "EB04-002",
+    "name": "珠寶・波妮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "波妮海賊團"
+    ],
+    "effect": "登場查看牌組頂4張，最多拿取1張除珠寶・波妮以外的《蛋頭》或《草帽一行人》卡，其餘依任意順序放回牌組底。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-002",
+    "variant_id": "EB04-002_p1",
+    "name": "珠寶・波妮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "波妮海賊團"
+    ],
+    "effect": "登場查看牌組頂4張，最多拿取1張除珠寶・波妮以外的《蛋頭》或《草帽一行人》卡，其餘依任意順序放回牌組底。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-003",
+    "variant_id": "EB04-003",
+    "name": "斯摩格＆達絲琪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬/特",
+    "block": "4",
+    "features": [
+      "龐克哈薩特",
+      "海軍"
+    ],
+    "effect": "具有速攻；對手回合中，若我方領袖有《海軍》特徵，其原本力量變為7000。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-004",
+    "variant_id": "EB04-004",
+    "name": "哲普",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "東方藍"
+    ],
+    "effect": "攻擊時使我方領袖原本力量變為7000，持續至下一個對手回合結束。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-005",
+    "variant_id": "EB04-005",
+    "name": "托拉法爾加・羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "除非場上有至少2張對手原本力量5000以上的角色，否則此角色不能攻擊。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-006",
+    "variant_id": "EB04-006",
+    "name": "莫妲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "魯魯西亞王國"
+    ],
+    "effect": "登場查看牌組頂7張，最多拿取1張「魯魯西亞王國」，其餘依任意順序放回牌組底。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-007",
+    "variant_id": "EB04-007",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "登場使我方領袖至下一個對手回合結束前+2000；每回合一次，若對手有力量8000以上角色，可使此卡本回合獲得角色速攻。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-007",
+    "variant_id": "EB04-007_p1",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "登場使我方領袖至下一個對手回合結束前+2000；每回合一次，若對手有力量8000以上角色，可使此卡本回合獲得角色速攻。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-008",
+    "variant_id": "EB04-008",
+    "name": "扭曲未來",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "波妮海賊團"
+    ],
+    "effect": "主要階段若我方生命2張以下，使對手1張角色本回合-3000；反擊時我方領袖永久+3000。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-009",
+    "variant_id": "EB04-009",
+    "name": "我的徒弟要出航了，就給點面子吧…",
+    "category": "EVENT",
+    "life": null,
+    "cost": "-",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "前羅傑海賊團"
+    ],
+    "effect": "主要階段可將1張活動咚!!附加到我方席爾巴斯・雷利，使對手1張角色本回合-2000；反擊時我方角色或雷利永久+2000。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-010",
+    "variant_id": "EB04-010",
+    "name": "魯魯西亞王國",
+    "category": "STAGE",
+    "life": null,
+    "cost": "7",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "魯魯西亞王國"
+    ],
+    "effect": "對手回合中我方所有原費用1角色+5000；登場時使對手1張角色本回合力量變為0。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-003",
+    "variant_id": "EB04-003_p1",
+    "name": "斯摩格＆達絲琪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬/特",
+    "block": "4",
+    "features": [
+      "龐克哈薩特",
+      "海軍"
+    ],
+    "effect": "具有速攻；對手回合中，若我方領袖有《海軍》特徵，其原本力量變為7000。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  }
+]

@@ -1,0 +1,247 @@
+[
+  {
+    "card_id": "EB04-021",
+    "variant_id": "EB04-021",
+    "name": "尹卡蘭姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "若領袖是納菲魯塔利・薇薇，登場抽2張並棄1張；每回合一次可棄1張手牌，將1張休息咚!!附加到我方領袖或角色。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-022",
+    "variant_id": "EB04-022",
+    "name": "一笑",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "海軍"
+    ],
+    "effect": "登場時可棄2張手牌；若對手至少6張手牌，令對手選2張手牌按任意順序放到牌組底。咚!!×1、攻擊時可棄1張手牌使對手1張角色本回合-2000。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-022",
+    "variant_id": "EB04-022_p1",
+    "name": "一笑",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "海軍"
+    ],
+    "effect": "登場時可棄2張手牌；若對手至少6張手牌，令對手選2張手牌按任意順序放到牌組底。咚!!×1、攻擊時可棄1張手牌使對手1張角色本回合-2000。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-023",
+    "variant_id": "EB04-023",
+    "name": "加卡＆貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "具有雙重攻擊；登場時可使我方活動領袖本回合原本力量-5000，藉此抽2張。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-024",
+    "variant_id": "EB04-024",
+    "name": "蒂菈歌妲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "主要階段可休息此卡並棄1張手牌，使我方1張《阿拉巴斯坦王國》角色本回合不能被防禦。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-025",
+    "variant_id": "EB04-025",
+    "name": "納菲魯塔利・薇薇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "登場時可從手牌登場1張不同名、費用8以下的《阿拉巴斯坦王國》角色；之後對手將1張手牌放到牌組底。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-025",
+    "variant_id": "EB04-025_p1",
+    "name": "納菲魯塔利・薇薇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "登場時可從手牌登場1張不同名、費用8以下的《阿拉巴斯坦王國》角色；之後對手將1張手牌放到牌組底。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-026",
+    "variant_id": "EB04-026",
+    "name": "布魯格拉絲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "海軍"
+    ],
+    "effect": "登場時可將對手1張費用1以下角色放到持有者牌組底；攻擊時抽1張再棄1張手牌。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-027",
+    "variant_id": "EB04-027",
+    "name": "波雅・漢考克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "登場抽2張並棄1張手牌。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-028",
+    "variant_id": "EB04-028",
+    "name": "冰凍時刻",
+    "category": "EVENT",
+    "life": null,
+    "cost": "5",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "海軍"
+    ],
+    "effect": "主要階段可棄1張手牌；若領袖有《海軍》特徵，使對手最多2張力量10000以下角色直到下一個對手回合結束前不能攻擊。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB04-029",
+    "variant_id": "EB04-029",
+    "name": "我聽見…女性淚水落下的聲音",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "龐克哈薩特",
+      "草帽一行人"
+    ],
+    "effect": "主要階段若領袖是香吉士，查看牌組頂3張，最多拿取1張香吉士或事件，其餘送入廢棄區；反擊時可棄1張手牌使我方香吉士永久+4000。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  },
+  {
+    "card_id": "EB01-023",
+    "variant_id": "EB01-023_p2",
+    "name": "艾德華・衛伯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "王下七武海"
+    ],
+    "effect": "登場時抽1張。",
+    "source": "EGGHEAD CRISIS【EB-04】"
+  }
+]

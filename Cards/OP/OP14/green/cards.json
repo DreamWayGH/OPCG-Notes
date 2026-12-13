@@ -1,0 +1,562 @@
+[
+  {
+    "card_id": "OP14-020",
+    "variant_id": "OP14-020",
+    "name": "喬拉可爾・密佛格",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "王下七武海"
+    ],
+    "effect": "若對手的領航卡擁有(斬)屬性時，這張領航卡的力量值+1000。【啟動主要】【每回合1次】可將1張自己的卡片置為休息狀態：若場上有費用5以上的角色卡時，將最多3張自己的咚‼卡置為活動狀態。之後，在這個回合，自己無法使角色卡登場。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-020",
+    "variant_id": "OP14-020_p1",
+    "name": "喬拉可爾・密佛格",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "王下七武海"
+    ],
+    "effect": "若對手的領航卡擁有(斬)屬性時，這張領航卡的力量值+1000。【啟動主要】【每回合1次】可將1張自己的卡片置為休息狀態：若場上有費用5以上的角色卡時，將最多3張自己的咚‼卡置為活動狀態。之後，在這個回合，自己無法使角色卡登場。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-021",
+    "variant_id": "OP14-021",
+    "name": "一笑",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "海軍"
+    ],
+    "effect": "【我方回合中】這張角色卡置為休息狀態時，可將1張自己生命值區上面的卡片加入手牌。若有執行此動作時，最多1張對手休息狀態的角色卡或舞台卡，在下一個對手的重整階段無法為活動狀態。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-022",
+    "variant_id": "OP14-022",
+    "name": "騙人布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "FILM",
+      "草帽一行人"
+    ],
+    "effect": "【我方回合結束時】若自己的領航卡擁有《FILM》或《草帽一行人》特徵時，將最多2張自己的咚‼卡置為活動狀態。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-023",
+    "variant_id": "OP14-023",
+    "name": "菊之丞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "和之國",
+      "紅鞘九人眾"
+    ],
+    "effect": "【我方回合結束時】將這張角色卡置為活動狀態。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-024",
+    "variant_id": "OP14-024",
+    "name": "錦右衛門",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "和之國",
+      "紅鞘九人眾"
+    ],
+    "effect": "【登場時】將最多3張自己的咚‼卡置為活動狀態。之後，在這個回合，自己無法使角色卡登場。【KO時】將最多1張對手的卡片置為休息狀態。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-025",
+    "variant_id": "OP14-025",
+    "name": "克洛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "東方藍",
+      "黑貓海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡是「克洛」時，使最多1張自己手牌中費用6以下擁有《東方藍》特徵的角色卡登場。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-026",
+    "variant_id": "OP14-026",
+    "name": "光月御田",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "和之國",
+      "光月家"
+    ],
+    "effect": "【對方回合中】若這張角色卡在休息狀態時，這張角色卡的力量值+2000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-027",
+    "variant_id": "OP14-027",
+    "name": "傑克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "東方藍",
+      "四皇",
+      "紅髮海賊團"
+    ],
+    "effect": "【我方回合中】這張角色卡置為休息狀態時，將最多1張對手原本力量值7000以下的角色卡置為休息狀態。【對方回合中】若這張角色卡在休息狀態時，對手的角色卡全數力量值-1000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-027",
+    "variant_id": "OP14-027_p1",
+    "name": "傑克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "東方藍",
+      "四皇",
+      "紅髮海賊團"
+    ],
+    "effect": "【我方回合中】這張角色卡置為休息狀態時，將最多1張對手原本力量值7000以下的角色卡置為休息狀態。【對方回合中】若這張角色卡在休息狀態時，對手的角色卡全數力量值-1000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-028",
+    "variant_id": "OP14-028",
+    "name": "強尼",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "東方藍"
+    ],
+    "effect": "【我方回合中】這張角色卡置為休息狀態時，KO最多1張對手休息狀態費用2以下的角色卡。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-029",
+    "variant_id": "OP14-029",
+    "name": "達絲琪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【對方回合中】若這張角色卡因對手的效果即將離開場上時，可以替換成將1張自己的卡片置為休息狀態。【啟動主要】【每回合1次】可將2張自己的卡片置為休息狀態：這張角色卡，在下一個對手回合結束前，力量值+2000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-030",
+    "variant_id": "OP14-030",
+    "name": "加卡＆貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "-",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-031",
+    "variant_id": "OP14-031",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "FILM",
+      "草帽一行人"
+    ],
+    "effect": "【防禦】【登場時】將最多2張對手費用8以下的角色卡置為休息狀態。之後，這回合結束時，將最多5張自己的咚‼卡置為活動狀態。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-031",
+    "variant_id": "OP14-031_p1",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "FILM",
+      "草帽一行人"
+    ],
+    "effect": "【防禦】【登場時】將最多2張對手費用8以下的角色卡置為休息狀態。之後，這回合結束時，將最多5張自己的咚‼卡置為活動狀態。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-032",
+    "variant_id": "OP14-032",
+    "name": "人鬼狒",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "動物",
+      "西凱阿爾王國"
+    ],
+    "effect": "【我方回合中】這張角色卡置為休息狀態時，將最多1張對手費用4以下的角色卡置為休息狀態。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-033",
+    "variant_id": "OP14-033",
+    "name": "培羅娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "西凱阿爾王國",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【登場時】最多2張對手費用5以下的角色卡，在下一個對手結束階段結束前，無法置為休息狀態。【KO時】可將1張自己的卡片置為休息狀態：使最多1張自己手牌中費用5以下綠色的角色卡登場。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-033",
+    "variant_id": "OP14-033_p1",
+    "name": "培羅娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "西凱阿爾王國",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【登場時】最多2張對手費用5以下的角色卡，在下一個對手結束階段結束前，無法置為休息狀態。【KO時】可將1張自己的卡片置為休息狀態：使最多1張自己手牌中費用5以下綠色的角色卡登場。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-034",
+    "variant_id": "OP14-034",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "FILM",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【我方回合中】自己原本費用4以上綠色擁有《草帽一行人》特徵的角色卡全數力量值+1000。【每回合1次】若自己擁有《草帽一行人》特徵的角色卡因對手的效果即將遭到KO時，可以替換成將1張自己的角色卡置為休息狀態。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-035",
+    "variant_id": "OP14-035",
+    "name": "約瑟夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "東方藍"
+    ],
+    "effect": "【我方回合中】這張角色卡置為休息狀態時，最多1張對手休息狀態費用4以下的角色卡，在下一個對手的重整階段無法為活動狀態。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-036",
+    "variant_id": "OP14-036",
+    "name": "試著超越我吧羅羅亞!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "東方藍",
+      "王下七武海"
+    ],
+    "effect": "【反擊】可將1張自己的卡片置為休息狀態：最多1張自己的領航卡或角色卡，在這場對戰中，力量值+4000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-037",
+    "variant_id": "OP14-037",
+    "name": "打發時間",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "東方藍",
+      "王下七武海"
+    ],
+    "effect": "【主要】可將3張自己的卡片置為休息狀態：KO最多1張對手休息狀態原本力量值7000以下的角色卡。【反擊】自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-038",
+    "variant_id": "OP14-038",
+    "name": "我不可能記得每隻螻蟻的長相!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "王下七武海"
+    ],
+    "effect": "【主要】可將2張自己的卡片置為休息狀態：抽1張卡片，並將最多1張對手原本力量值7000以下的角色卡置為休息狀態。【反擊】自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-039",
+    "variant_id": "OP14-039",
+    "name": "棺船",
+    "category": "STAGE",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "東方藍",
+      "王下七武海"
+    ],
+    "effect": "【登場時】若自己的領航卡是「喬拉可爾・密佛格」時，抽1張卡片。【我方回合結束時】若自己的領航卡是「喬拉可爾・密佛格」時，將最多1張自己的咚‼卡置為活動狀態。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-119",
+    "variant_id": "OP14-119",
+    "name": "喬拉可爾・密佛格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "王下七武海"
+    ],
+    "effect": "【我方回合中】這張角色卡置為休息狀態時，最多1張對手費用9以下的角色卡，在下一個對手回合結束前，無法置為休息狀態。【對方攻擊時】【每回合1次】可以廢棄1張自己的手牌：最多1張自己的領航卡或角色卡，在這場對戰中，力量值+2000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-119",
+    "variant_id": "OP14-119_p1",
+    "name": "喬拉可爾・密佛格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "王下七武海"
+    ],
+    "effect": "【我方回合中】這張角色卡置為休息狀態時，最多1張對手費用9以下的角色卡，在下一個對手回合結束前，無法置為休息狀態。【對方攻擊時】【每回合1次】可以廢棄1張自己的手牌：最多1張自己的領航卡或角色卡，在這場對戰中，力量值+2000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-119",
+    "variant_id": "OP14-119_p2",
+    "name": "喬拉可爾・密佛格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "王下七武海"
+    ],
+    "effect": "【我方回合中】這張角色卡置為休息狀態時，最多1張對手費用9以下的角色卡，在下一個對手回合結束前，無法置為休息狀態。【對方攻擊時】【每回合1次】可以廢棄1張自己的手牌：最多1張自己的領航卡或角色卡，在這場對戰中，力量值+2000。",
+    "source": "蒼海的七傑【OP-14】"
+  }
+]

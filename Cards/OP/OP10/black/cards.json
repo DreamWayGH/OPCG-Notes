@@ -1,0 +1,509 @@
+[
+  {
+    "card_id": "OP10-042",
+    "variant_id": "OP10-042",
+    "name": "騙人布",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "黑"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "自己費用2以上擁有《多雷斯羅薩》特徵的角色卡全數費用+1。【對方回合中】【每回合1次】自己擁有《多雷斯羅薩》特徵的角色卡遭到KO時、或因對手的效果離開場上時，可以發動。若自己的手牌在5張以下時，抽1張卡片。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-042",
+    "variant_id": "OP10-042_p1",
+    "name": "騙人布",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "黑"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "自己費用2以上擁有《多雷斯羅薩》特徵的角色卡全數費用+1。【對方回合中】【每回合1次】自己擁有《多雷斯羅薩》特徵的角色卡遭到KO時、或因對手的效果離開場上時，可以發動。若自己的手牌在5張以下時，抽1張卡片。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-081",
+    "variant_id": "OP10-081",
+    "name": "騙人布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】可將1張自己擁有《多雷斯羅薩》特徵的領航卡或舞台卡置為休息狀態 ：KO最多1張對手費用2以下的角色卡。之後，將2張自己卡組上面的卡片放置在廢棄區。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-082",
+    "variant_id": "OP10-082",
+    "name": "庫山",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "前海軍",
+      "黑鬍子海賊團"
+    ],
+    "effect": "這張角色卡不會因對手的效果而離開場上。【啟動主要】可將這張角色卡放置在廢棄區：抽1張卡片。之後，使最多1張自己廢棄區中除了「庫山」以外費用5以下擁有《黑鬍子海賊團》特徵的角色卡登場。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-082",
+    "variant_id": "OP10-082_p1",
+    "name": "庫山",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "前海軍",
+      "黑鬍子海賊團"
+    ],
+    "effect": "這張角色卡不會因對手的效果而離開場上。【啟動主要】可將這張角色卡放置在廢棄區：抽1張卡片。之後，使最多1張自己廢棄區中除了「庫山」以外費用5以下擁有《黑鬍子海賊團》特徵的角色卡登場。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-083",
+    "variant_id": "OP10-083",
+    "name": "光月桃之助",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "和之國",
+      "光月家"
+    ],
+    "effect": "【啟動主要】可將這張角色卡和1張自己擁有《多雷斯羅薩》特徵的領航卡或舞台卡置為休息狀態 ：最多1張對手的角色卡，在這個回合，費用-2。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-084",
+    "variant_id": "OP10-084",
+    "name": "薩方・烏爾夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "巨人族",
+      "黑鬍子海賊團"
+    ],
+    "effect": "-",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-085",
+    "variant_id": "OP10-085",
+    "name": "吉札士・伯吉斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "黑鬍子海賊團"
+    ],
+    "effect": "【咚‼×1】若自己廢棄區有8張以上卡片時，這張角色卡獲得【速攻】。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-086",
+    "variant_id": "OP10-086",
+    "name": "矢龍",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "黑鬍子海賊團"
+    ],
+    "effect": "【對方回合中】這張角色卡的力量值+2000。【啟動主要】【每回合1次】若自己的領航卡擁有《黑鬍子海賊團》特徵，而且是這張角色卡登場的回合時，KO最多1張對手原本費用3以下的角色卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-087",
+    "variant_id": "OP10-087",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "動物",
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "【啟動主要】可將這張角色卡和1張自己擁有《多雷斯羅薩》特徵的領航卡或舞台卡置為休息狀態 ：若對手的手牌有5張以上時，對手廢棄1張自身的手牌。之後，將2張自己卡組上面的卡片放置在廢棄區。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-088",
+    "variant_id": "OP10-088",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "【啟動主要】可將這張角色卡和1張自己擁有《多雷斯羅薩》特徵的領航卡或舞台卡置為休息狀態 ：抽1張卡片。之後，將2張自己卡組上面的卡片放置在廢棄區。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-089",
+    "variant_id": "OP10-089",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-090",
+    "variant_id": "OP10-090",
+    "name": "佛朗基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "【防禦】【KO時】使最多1張自己廢棄區中費用3以下擁有《多雷斯羅薩》特徵的角色卡，以休息狀態登場。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-090",
+    "variant_id": "OP10-090_p1",
+    "name": "佛朗基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "【防禦】【KO時】使最多1張自己廢棄區中費用3以下擁有《多雷斯羅薩》特徵的角色卡，以休息狀態登場。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-091",
+    "variant_id": "OP10-091",
+    "name": "布魯克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "【啟動主要】可將這張角色卡和1張自己擁有《多雷斯羅薩》特徵的領航卡或舞台卡置為休息狀態 ：KO最多1張對手費用1以下的角色卡。之後，將2張自己卡組上面的卡片放置在廢棄區。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-092",
+    "variant_id": "OP10-092",
+    "name": "培羅娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】可將2張自己廢棄區中擁有《恐怖三桅帆船海賊團》特徵的卡片依任意順序放置在卡組下面：最多1張自己除了「培羅娜」以外的角色卡，在這個回合，力量值+2000。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-093",
+    "variant_id": "OP10-093",
+    "name": "荷敏聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "天龍人"
+    ],
+    "effect": "【啟動主要】可將這張角色卡放置在廢棄區：最多1張自己黑色的角色卡，在下一個對手回合結束前，費用+3。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-094",
+    "variant_id": "OP10-094",
+    "name": "龍馬",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "和之國",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【咚‼×1】這張角色卡獲得【雙重攻擊】。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-095",
+    "variant_id": "OP10-095",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】可將1張自己擁有《多雷斯羅薩》特徵的領航卡或舞台卡置為休息狀態 ：KO最多1張對手費用4以下的角色卡。之後，將2張自己卡組上面的卡片放置在廢棄區。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-096",
+    "variant_id": "OP10-096",
+    "name": "已經不需要王下七武海了…!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【主要】KO最多1張對手費用8以下擁有《王下七武海》特徵的角色卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-097",
+    "variant_id": "OP10-097",
+    "name": "橡膠犀榴彈砲",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【主要】最多1張自己擁有《多雷斯羅薩》特徵的角色卡，在這個回合，力量值+2000。之後，若自己廢棄區有10張以上卡片時，該張卡片，在這個回合，獲得【消失】。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-098",
+    "variant_id": "OP10-098",
+    "name": "解放",
+    "category": "EVENT",
+    "life": null,
+    "cost": "6",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "黑鬍子海賊團"
+    ],
+    "effect": "【主要】若自己的角色卡比對手的角色卡少2張以上時，KO對手最多1張原本費用6以下的角色卡和最多1張原本費用4以下的角色卡。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-118",
+    "variant_id": "OP10-118",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "這張角色卡每回合1次不會因對手的效果而遭到KO。【攻擊時】可將3張自己廢棄區中的卡片依任意順序放置在卡組下面：若對手的手牌有5張以上時，對手廢棄1張自身的手牌。",
+    "source": "王族血脈【OP-10】"
+  },
+  {
+    "card_id": "OP10-118",
+    "variant_id": "OP10-118_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "這張角色卡每回合1次不會因對手的效果而遭到KO。【攻擊時】可將3張自己廢棄區中的卡片依任意順序放置在卡組下面：若對手的手牌有5張以上時，對手廢棄1張自身的手牌。",
+    "source": "王族血脈【OP-10】"
+  }
+]

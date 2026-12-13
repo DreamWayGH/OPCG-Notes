@@ -1,0 +1,515 @@
+[
+  {
+    "card_id": "OP11-001",
+    "variant_id": "OP11-001",
+    "name": "克比",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "自己擁有《SWORD》特徵的角色卡，在登場的回合即可攻擊角色卡。【每回合1次】自己原本力量值7000以下擁有《海軍》特徵的角色卡因對手的效果即將離開場上時，可以替換成將3張自己廢棄區中的卡片依任意順序放置在卡組下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-001",
+    "variant_id": "OP11-001_p1",
+    "name": "克比",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "自己擁有《SWORD》特徵的角色卡，在登場的回合即可攻擊角色卡。【每回合1次】自己原本力量值7000以下擁有《海軍》特徵的角色卡因對手的效果即將離開場上時，可以替換成將3張自己廢棄區中的卡片依任意順序放置在卡組下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-082",
+    "variant_id": "OP11-082",
+    "name": "荒卷",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【啟動主要】可將這張角色卡放置在廢棄區：若自己的領航卡擁有《海軍》特徵時，最多1張自己擁有《海軍》特徵的角色卡，在這個回合，可以攻擊活動狀態的角色卡。之後，將2張自己卡組上面的卡片放置在廢棄區。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-083",
+    "variant_id": "OP11-083",
+    "name": "格列佛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "格列佛海賊團"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】廢棄2張自己的手牌。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-084",
+    "variant_id": "OP11-084",
+    "name": "庫山",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【登場時】將3張自己卡組上面的卡片放置在廢棄區。【攻擊時】最多1張自己擁有《海軍》特徵的領航卡或角色卡，在這個回合，可以攻擊活動狀態的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-084",
+    "variant_id": "OP11-084_p1",
+    "name": "庫山",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【登場時】將3張自己卡組上面的卡片放置在廢棄區。【攻擊時】最多1張自己擁有《海軍》特徵的領航卡或角色卡，在這個回合，可以攻擊活動狀態的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-085",
+    "variant_id": "OP11-085",
+    "name": "黑炭大蛇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "和之國",
+      "黑炭家"
+    ],
+    "effect": "【登場時】將最多1張自己廢棄區中費用5以下擁有《SMILE》特徵的卡片，加入手牌。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-086",
+    "variant_id": "OP11-086",
+    "name": "柯列佛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "格列佛海賊團"
+    ],
+    "effect": "【登場時】廢棄1張自己的手牌。【啟動主要】可將這張角色卡放置在廢棄區：使最多1張自己廢棄區中費用4以下的「格列佛」登場。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-087",
+    "variant_id": "OP11-087",
+    "name": "蛇頭妖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "百獸海賊團",
+      "SMILE"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-088",
+    "variant_id": "OP11-088",
+    "name": "修恩",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【每回合1次】對手的角色卡攻擊時，可以發動。若該張角色卡擁有(斬)屬性時，這張角色卡，在這場對戰中，力量值+5000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-089",
+    "variant_id": "OP11-089",
+    "name": "黑瑪麗亞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "百獸海賊團"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-090",
+    "variant_id": "OP11-090",
+    "name": "布利斯哥拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "百獸海賊團",
+      "SMILE"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-091",
+    "variant_id": "OP11-091",
+    "name": "貝里古德",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【登場時】對手將3張自身廢棄區中的事件卡依任意順序放到卡組下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-092",
+    "variant_id": "OP11-092",
+    "name": "貝魯梅柏",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "【登場時】可以廢棄1張自己的手牌：抽1張卡片，並使最多1張自己廢棄區中除了「貝魯梅柏」以外費用8以下擁有《SWORD》特徵的角色卡登場。之後，這回合結束時，將1張以此效果登場的角色卡放置在持有者的卡組下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-092",
+    "variant_id": "OP11-092_p1",
+    "name": "貝魯梅柏",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "【登場時】可以廢棄1張自己的手牌：抽1張卡片，並使最多1張自己廢棄區中除了「貝魯梅柏」以外費用8以下擁有《SWORD》特徵的角色卡登場。之後，這回合結束時，將1張以此效果登場的角色卡放置在持有者的卡組下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-093",
+    "variant_id": "OP11-093",
+    "name": "波卡托",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-094",
+    "variant_id": "OP11-094",
+    "name": "蒙卡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-095",
+    "variant_id": "OP11-095",
+    "name": "蒙其・D・卡普",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【登場時】可將3張自己廢棄區中擁有《海軍》特徵的卡片依任意順序放置在卡組下面：附加最多1張休息狀態的咚‼卡在1張自己的領航卡。之後，若場上有費用9以上的角色卡時，KO最多1張對手費用7以下的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-095",
+    "variant_id": "OP11-095_p1",
+    "name": "蒙其・D・卡普",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【登場時】可將3張自己廢棄區中擁有《海軍》特徵的卡片依任意順序放置在卡組下面：附加最多1張休息狀態的咚‼卡在1張自己的領航卡。之後，若場上有費用9以上的角色卡時，KO最多1張對手費用7以下的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-096",
+    "variant_id": "OP11-096",
+    "name": "梨帕",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "東方藍",
+      "海軍"
+    ],
+    "effect": "若場上有除了「梨帕」以外自己黑色擁有《海軍》特徵的角色卡時，這張角色卡獲得【防禦】。(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-097",
+    "variant_id": "OP11-097",
+    "name": "已經年老力衰了……!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【反擊】最多1張自己的領航卡或角色卡，在這場對戰中，力量值+1000。之後，若自己廢棄區有10張以上卡片時，將最多1張自己廢棄區中費用3以下黑色的角色卡，加入手牌。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-098",
+    "variant_id": "OP11-098",
+    "name": "海底落下",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【主要】可將3張自己卡組上面的卡片放置在廢棄區：KO最多1張對手費用2以下的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-099",
+    "variant_id": "OP11-099",
+    "name": "我可是…要成為海軍將軍的男人!!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "東方藍",
+      "海軍"
+    ],
+    "effect": "【主要】從自己的卡組上面查看3張卡片，公開最多1張除了「ぼくは!!!海軍将校になる男です!!!!」以外擁有《海軍》特徵的卡片，並加入手牌。之後，將其餘卡片放到廢棄區。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-119",
+    "variant_id": "OP11-119",
+    "name": "克比",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "【登場時】最多1張自己的角色卡，在這個回合，可以攻擊活動狀態的角色卡。【攻擊時】可將2張自己廢棄區中的卡片依任意順序放置在卡組下面：最多1張自己的領航卡或角色卡，在下一個對手回合結束前，力量值+1000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-119",
+    "variant_id": "OP11-119_p1",
+    "name": "克比",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "【登場時】最多1張自己的角色卡，在這個回合，可以攻擊活動狀態的角色卡。【攻擊時】可將2張自己廢棄區中的卡片依任意順序放置在卡組下面：最多1張自己的領航卡或角色卡，在下一個對手回合結束前，力量值+1000。",
+    "source": "補充包 神速之拳【OP-11】"
+  }
+]

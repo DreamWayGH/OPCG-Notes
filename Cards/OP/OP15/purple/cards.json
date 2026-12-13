@@ -1,0 +1,592 @@
+[
+  {
+    "card_id": "OP15-058",
+    "variant_id": "OP15-058",
+    "name": "艾涅爾",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "在規則上，自己的咚‼卡組為6張卡片。【啟動主要】【每回合1次】若是自己第2回合之後的回合時，從咚‼卡組追加最多1張活動狀態的咚‼卡，並再追加最多4張休息狀態的咚‼卡。之後，附加最多4張休息狀態的咚‼卡在1張自己的角色卡。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-058",
+    "variant_id": "OP15-058_p1",
+    "name": "艾涅爾",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "在規則上，自己的咚‼卡組為6張卡片。【啟動主要】【每回合1次】若是自己第2回合之後的回合時，從咚‼卡組追加最多1張活動狀態的咚‼卡，並再追加最多4張休息狀態的咚‼卡。之後，附加最多4張休息狀態的咚‼卡在1張自己的角色卡。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-059",
+    "variant_id": "OP15-059",
+    "name": "亞馬遜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "【對方攻擊時】可將這張角色卡置為休息狀態：對手可以將1張自身活動狀態的咚‼卡放回咚‼卡組。若沒有執行此動作時，最多1張對手的領航卡或角色卡，在這個回合，力量值-2000。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-060",
+    "variant_id": "OP15-060",
+    "name": "艾涅爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "若自己場上的咚‼卡在6張以下時，這張角色卡不會因對手的效果而離開場上、力量值+2000。【啟動主要】咚‼-1：這張角色卡，在下一個對手結束階段結束前，獲得【防禦】。之後，廢棄1張自己的手牌。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-060",
+    "variant_id": "OP15-060_p1",
+    "name": "艾涅爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "若自己場上的咚‼卡在6張以下時，這張角色卡不會因對手的效果而離開場上、力量值+2000。【啟動主要】咚‼-1：這張角色卡，在下一個對手結束階段結束前，獲得【防禦】。之後，廢棄1張自己的手牌。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-061",
+    "variant_id": "OP15-061",
+    "name": "歐姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "空島",
+      "神官"
+    ],
+    "effect": "【登場時】咚‼-1：抽1張卡片。【攻擊時】若自己場上的咚‼卡在6張以下時，最多1張對手的角色卡，在這個回合，力量值-1000。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-061",
+    "variant_id": "OP15-061_p1",
+    "name": "歐姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "空島",
+      "神官"
+    ],
+    "effect": "【登場時】咚‼-1：抽1張卡片。【攻擊時】若自己場上的咚‼卡在6張以下時，最多1張對手的角色卡，在這個回合，力量值-1000。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-062",
+    "variant_id": "OP15-062",
+    "name": "西馬斯船長",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "月",
+      "宇宙海賊"
+    ],
+    "effect": "-",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-063",
+    "variant_id": "OP15-063",
+    "name": "涅槃",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "空島",
+      "神官"
+    ],
+    "effect": "【登場時】咚‼-1：抽1張卡片。【KO時】若自己場上的咚‼卡在6張以下時，KO最多1張對手力量值2000以下的角色卡。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-064",
+    "variant_id": "OP15-064",
+    "name": "小悟",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "【啟動主要】咚‼-2，可將這張角色卡置為休息狀態：若場上有自己的「大悟」和「中悟」時，將最多1張對手力量值5000以下的角色卡置為休息狀態。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-065",
+    "variant_id": "OP15-065",
+    "name": "吾郎",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "阿拉巴斯坦王國",
+      "溫泉島"
+    ],
+    "effect": "【登場時】公開1張自己卡組上面的卡片。若公開的卡片是費用2以下時，從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-066",
+    "variant_id": "OP15-066",
+    "name": "大悟",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "空島",
+      "神官"
+    ],
+    "effect": "【登場時】咚‼-1：抽1張卡片。【攻擊時】若自己場上的咚‼卡在6張以下時，從自己的卡組上面查看2張卡片，並任意變換排列順序放到卡組上面或下面。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-067",
+    "variant_id": "OP15-067",
+    "name": "修羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "空島",
+      "神官"
+    ],
+    "effect": "若自己場上的咚‼卡在6張以下時，這張角色卡獲得【速攻】。(這張卡片在登場的回合即可攻擊)【登場時】咚‼-1：抽1張卡片。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-068",
+    "variant_id": "OP15-068",
+    "name": "神兵",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "若自己場上的咚‼卡在6張以下時，這張角色卡獲得【防禦】。(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-069",
+    "variant_id": "OP15-069",
+    "name": "諾蘭",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "動物",
+      "空島"
+    ],
+    "effect": "自己原本力量值7000以下的角色卡因對手的效果即將離開場上時，可以替換成將1張自己場上的咚‼卡放回咚‼卡組。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-070",
+    "variant_id": "OP15-070",
+    "name": "盤腿",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "動物",
+      "空島"
+    ],
+    "effect": "自己全數的「修羅」和這張角色卡獲得【防禦不可】。(這張卡片不會遭到防禦)【對方回合中】自己全數的「修羅」和這張角色卡，原本的力量值變更成6000。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-071",
+    "variant_id": "OP15-071",
+    "name": "聖潔",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "動物",
+      "空島"
+    ],
+    "effect": "自己全數的「歐姆」和這張角色卡獲得【雙重攻擊】。(這張卡片造成的傷害為2)【對方回合中】自己全數的「歐姆」和這張角色卡，原本的力量值變更成6000。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-072",
+    "variant_id": "OP15-072",
+    "name": "中悟",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "【啟動主要】咚‼-2，可將這張角色卡置為休息狀態：若場上有自己的「小悟」和「大悟」時，最多1張對手的角色卡，在這個回合，力量值-3000。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-073",
+    "variant_id": "OP15-073",
+    "name": "長大山",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】使最多1張自己手牌中費用1的「神兵」或費用1擁有《神官》特徵的角色卡登場。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-074",
+    "variant_id": "OP15-074",
+    "name": "放電",
+    "category": "EVENT",
+    "life": null,
+    "cost": "-",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "【主要】咚‼-1：若自己的領航卡是「艾涅爾」時，抽1張卡片。之後，最多1張自己的角色卡，在下一個對手結束階段結束前，費用+2。【反擊】最多1張自己的「艾涅爾」，在這場對戰中，力量值+2000。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-075",
+    "variant_id": "OP15-075",
+    "name": "神的制裁",
+    "category": "EVENT",
+    "life": null,
+    "cost": "-",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "【主要】咚‼-1：若自己的領航卡是「艾涅爾」時，最多1張自己的領航卡或角色卡，在這個回合，力量值+1000。之後，KO最多1張對手力量值3000以下的角色卡。【反擊】最多1張自己的「艾涅爾」，在這場對戰中，力量值+2000。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-076",
+    "variant_id": "OP15-076",
+    "name": "雷獸",
+    "category": "EVENT",
+    "life": null,
+    "cost": "-",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "【主要】咚‼-1：若自己的領航卡是「艾涅爾」時，抽1張卡片。之後，最多1張對手的角色卡，在這個回合，力量值-1000。【反擊】最多1張自己的「艾涅爾」，在這場對戰中，力量值+2000。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-077",
+    "variant_id": "OP15-077",
+    "name": "雷龍",
+    "category": "EVENT",
+    "life": null,
+    "cost": "-",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "【主要】咚‼-1：抽1張卡片。之後，最多1張對手休息狀態力量值6000以下的角色卡，在下一個對手的重整階段無法為活動狀態。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-077",
+    "variant_id": "OP15-077_p1",
+    "name": "雷龍",
+    "category": "EVENT",
+    "life": null,
+    "cost": "-",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "【主要】咚‼-1：抽1張卡片。之後，最多1張對手休息狀態力量值6000以下的角色卡，在下一個對手的重整階段無法為活動狀態。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-078",
+    "variant_id": "OP15-078",
+    "name": "萬雷",
+    "category": "EVENT",
+    "life": null,
+    "cost": "-",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "【主要】咚‼-2：抽1張卡片。之後，將最多1張對手力量值5000以下的角色卡置為休息狀態。【反擊】最多1張自己的領航卡或角色卡，在這場對戰中，力量值+1000。之後，若自己場上的咚‼卡在6張以下時，抽1張卡片。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-078",
+    "variant_id": "OP15-078_p1",
+    "name": "萬雷",
+    "category": "EVENT",
+    "life": null,
+    "cost": "-",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "【主要】咚‼-2：抽1張卡片。之後，將最多1張對手力量值5000以下的角色卡置為休息狀態。【反擊】最多1張自己的領航卡或角色卡，在這場對戰中，力量值+1000。之後，若自己場上的咚‼卡在6張以下時，抽1張卡片。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-118",
+    "variant_id": "OP15-118",
+    "name": "艾涅爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "若自己場上的咚‼卡在6張以下時，這張角色卡不會因對手的效果而離開場上、力量值+2000。【登場時】咚‼-1：從自己的卡組上面查看5張卡片，將最多1張卡片加入手牌。之後，將其餘卡片依任意順序放到卡組下面，並廢棄1張自己的手牌。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-118",
+    "variant_id": "OP15-118_p1",
+    "name": "艾涅爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "若自己場上的咚‼卡在6張以下時，這張角色卡不會因對手的效果而離開場上、力量值+2000。【登場時】咚‼-1：從自己的卡組上面查看5張卡片，將最多1張卡片加入手牌。之後，將其餘卡片依任意順序放到卡組下面，並廢棄1張自己的手牌。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-118",
+    "variant_id": "OP15-118_p2",
+    "name": "艾涅爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "若自己場上的咚‼卡在6張以下時，這張角色卡不會因對手的效果而離開場上、力量值+2000。【登場時】咚‼-1：從自己的卡組上面查看5張卡片，將最多1張卡片加入手牌。之後，將其餘卡片依任意順序放到卡組下面，並廢棄1張自己的手牌。",
+    "source": "神之島的冒險【OP-15】"
+  }
+]

@@ -1,0 +1,494 @@
+[
+  {
+    "card_id": "OP14-001",
+    "variant_id": "OP14-001",
+    "name": "托拉法爾加・羅",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】選擇2張自己擁有《超新星》或《哈特海賊團》特徵的角色卡。在這個回合，交換選擇的角色卡的原本力量值。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-001",
+    "variant_id": "OP14-001_p1",
+    "name": "托拉法爾加・羅",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】選擇2張自己擁有《超新星》或《哈特海賊團》特徵的角色卡。在這個回合，交換選擇的角色卡的原本力量值。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-002",
+    "variant_id": "OP14-002",
+    "name": "烏魯基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "超新星",
+      "破戒僧海賊團"
+    ],
+    "effect": "【攻擊時】若這張角色卡的力量值5000以上時，抽1張卡片，並KO最多1張對手原本力量值3000以下的角色卡。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-003",
+    "variant_id": "OP14-003",
+    "name": "卡波涅・培基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "超新星",
+      "火戰車海賊團"
+    ],
+    "effect": "這張角色卡不會因對手原本力量值5000以下的角色卡效果而遭到KO。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-004",
+    "variant_id": "OP14-004",
+    "name": "卡文迪許",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "貌美海賊團"
+    ],
+    "effect": "若這張角色卡的力量值5000以上時，這張角色卡獲得【速攻】。(這張卡片在登場的回合即可攻擊)",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-005",
+    "variant_id": "OP14-005",
+    "name": "奇拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "超新星",
+      "基德海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】附加最多1張休息狀態的咚‼卡在1張自己的領航卡或角色卡。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-006",
+    "variant_id": "OP14-006",
+    "name": "夏奇＆企鵝",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "哈特海賊團"
+    ],
+    "effect": "【攻擊時】若這張角色卡的力量值5000以上時，最多1張對手的角色卡，在這個回合，力量值-2000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-007",
+    "variant_id": "OP14-007",
+    "name": "珠寶・波妮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "超新星",
+      "波妮海賊團"
+    ],
+    "effect": "-",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-008",
+    "variant_id": "OP14-008",
+    "name": "刮盤人・亞普",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "超新星",
+      "ONAIR海賊團"
+    ],
+    "effect": "-",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-009",
+    "variant_id": "OP14-009",
+    "name": "托拉法爾加・羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "【速攻】【對方攻擊時】【每回合1次】可以廢棄2張自己的手牌：選擇自己的領航卡和1張自己的角色卡。在這場對戰中，交換選擇的角色卡的原本力量值。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-009",
+    "variant_id": "OP14-009_p1",
+    "name": "托拉法爾加・羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "【速攻】【對方攻擊時】【每回合1次】可以廢棄2張自己的手牌：選擇自己的領航卡和1張自己的角色卡。在這場對戰中，交換選擇的角色卡的原本力量值。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-010",
+    "variant_id": "OP14-010",
+    "name": "巴吉魯・霍金斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "超新星",
+      "霍金斯海賊團"
+    ],
+    "effect": "【KO時】從自己的卡組上面查看5張卡片，使最多1張除了「巴吉魯・霍金斯」以外力量值2000以下擁有《超新星》特徵的角色卡登場。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-011",
+    "variant_id": "OP14-011",
+    "name": "巴特洛馬",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "巴特俱樂部"
+    ],
+    "effect": "【咚‼×2】這張角色卡獲得【防禦】。(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-012",
+    "variant_id": "OP14-012",
+    "name": "培波",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "純毛族",
+      "哈特海賊團"
+    ],
+    "effect": "【攻擊時】若這張角色卡的力量值5000以上時，附加最多2張休息狀態的咚‼卡在1張自己的領航卡或角色卡。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-013",
+    "variant_id": "OP14-013",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張除了「蒙其・D・魯夫」以外擁有《超新星》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。【攻擊時】最多1張對手的角色卡，在這個回合，力量值-1000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-013",
+    "variant_id": "OP14-013_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張除了「蒙其・D・魯夫」以外擁有《超新星》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。【攻擊時】最多1張對手的角色卡，在這個回合，力量值-1000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-014",
+    "variant_id": "OP14-014",
+    "name": "尤斯塔斯・基德",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "超新星",
+      "基德海賊團"
+    ],
+    "effect": "【防禦】【登場時】若自己的領航卡擁有《超新星》特徵時，使最多1張自己手牌中力量值2000以下紅色的角色卡登場。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-015",
+    "variant_id": "OP14-015",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【速攻】(這張卡片在登場的回合即可攻擊)【攻擊時】最多1張對手的角色卡，在這個回合，力量值-1000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-015",
+    "variant_id": "OP14-015_p1",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【速攻】(這張卡片在登場的回合即可攻擊)【攻擊時】最多1張對手的角色卡，在這個回合，力量值-1000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-016",
+    "variant_id": "OP14-016",
+    "name": "X・多雷古",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "超新星",
+      "海軍",
+      "多雷古海賊團"
+    ],
+    "effect": "【對方回合中】【每回合1次】若自己擁有《超新星》特徵的角色卡因對手的效果即將離開場上時，可以替換成自己的領航卡，在這個回合，力量值-2000。【咚‼×1】【攻擊時】最多1張對手的角色卡，在這個回合，力量值-2000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-017",
+    "variant_id": "OP14-017",
+    "name": "移植",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "【主要】選擇2張對手原本力量值9000以下的角色卡。在這個回合，交換選擇的角色卡的原本力量值。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-018",
+    "variant_id": "OP14-018",
+    "name": "開始反擊吧",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "【反擊】若場上有力量值8000以上的角色卡時，最多1張自己的領航卡或角色卡，在這場對戰中，力量值+4000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-019",
+    "variant_id": "OP14-019",
+    "name": "我有個「計策」…能搞垮「四皇」之一!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "【主要】從自己的卡組上面查看4張卡片，公開最多1張擁有《超新星》或《草帽一行人》特徵的角色卡，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "蒼海的七傑【OP-14】"
+  }
+]

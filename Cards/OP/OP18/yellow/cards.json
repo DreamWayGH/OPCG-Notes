@@ -1,0 +1,510 @@
+[
+  {
+    "card_id": "OP18-079",
+    "variant_id": "OP18-079",
+    "name": "斯帕達姆",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑",
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "CP9"
+    ],
+    "effect": "【啟動主要】可將2張自己的咚‼卡和這張領航卡置為休息狀態、並廢棄1張自己手牌中擁有包含『CP』特徵的卡片：將最多1張自己卡組上面的卡片加入生命值區上面。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-079",
+    "variant_id": "OP18-079_p1",
+    "name": "斯帕達姆",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑",
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "CP9"
+    ],
+    "effect": "【啟動主要】可將2張自己的咚‼卡和這張領航卡置為休息狀態、並廢棄1張自己手牌中擁有包含『CP』特徵的卡片：將最多1張自己卡組上面的卡片加入生命值區上面。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-098",
+    "variant_id": "OP18-098",
+    "name": "鬼蜘蛛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "中將",
+      "海軍"
+    ],
+    "effect": "【防禦不可】(這張卡片不會遭到防禦)",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-099",
+    "variant_id": "OP18-099",
+    "name": "卡古",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "CP9"
+    ],
+    "effect": "【登場時】將最多1張自己手牌中擁有包含『CP』特徵的卡片，以正面朝上加入自己生命值區上面或下面。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-099",
+    "variant_id": "OP18-099_p1",
+    "name": "卡古",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "CP9"
+    ],
+    "effect": "【登場時】將最多1張自己手牌中擁有包含『CP』特徵的卡片，以正面朝上加入自己生命值區上面或下面。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-100",
+    "variant_id": "OP18-100",
+    "name": "卡莉法",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "CP9"
+    ],
+    "effect": "【登場時】抽1張卡片，並將最多1張自己手牌中擁有包含『CP』特徵的卡片，以正面朝上加入自己生命值區上面或下面。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-100",
+    "variant_id": "OP18-100_p1",
+    "name": "卡莉法",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "CP9"
+    ],
+    "effect": "【登場時】抽1張卡片，並將最多1張自己手牌中擁有包含『CP』特徵的卡片，以正面朝上加入自己生命值區上面或下面。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-101",
+    "variant_id": "OP18-101",
+    "name": "隈取",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "CP9"
+    ],
+    "effect": "【KO時】將最多1張自己手牌中擁有包含『CP』特徵的卡片，以正面朝上加入自己生命值區上面或下面。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-102",
+    "variant_id": "OP18-102",
+    "name": "傑利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "CP6"
+    ],
+    "effect": "-",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-103",
+    "variant_id": "OP18-103",
+    "name": "賈布拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "CP9"
+    ],
+    "effect": "【KO時】將最多1張自己卡組上面的卡片加入生命值區上面。之後，將最多1張對手生命值區上面的卡片放置在廢棄區。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-104",
+    "variant_id": "OP18-104",
+    "name": "斯托洛貝里",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "中將",
+      "海軍"
+    ],
+    "effect": "【消失】(若這張卡片造成傷害時，觸發器不會發動且該張卡片即放置到廢棄區)",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-105",
+    "variant_id": "OP18-105",
+    "name": "斯帕達姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "CP9"
+    ],
+    "effect": "-",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-106",
+    "variant_id": "OP18-106",
+    "name": "鬥犬",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "中將",
+      "海軍"
+    ],
+    "effect": "【雙重攻擊】(這張卡片造成的傷害為2)",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-107",
+    "variant_id": "OP18-107",
+    "name": "奈洛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "5",
+    "features": [
+      "CP9"
+    ],
+    "effect": "【防禦】",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-108",
+    "variant_id": "OP18-108",
+    "name": "法古佛立德",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "CP9"
+    ],
+    "effect": "【登場時】可以廢棄1張自己手牌中擁有包含『CP』特徵的卡片：抽2張卡片。【啟動主要】可將這張角色卡置為休息狀態：最多1張自己的「斯帕達姆」，在這個回合，力量值+1000。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-109",
+    "variant_id": "OP18-109",
+    "name": "梟",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "CP9"
+    ],
+    "effect": "【防禦】",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-110",
+    "variant_id": "OP18-110",
+    "name": "布魯諾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "CP9"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看4張卡片，公開最多1張除了「布魯諾」以外擁有包含『CP』特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-111",
+    "variant_id": "OP18-111",
+    "name": "飛鼠",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "中將",
+      "海軍"
+    ],
+    "effect": "【速攻】(這張卡片在登場的回合即可攻擊)",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-112",
+    "variant_id": "OP18-112",
+    "name": "火燒山",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "中將",
+      "海軍"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-113",
+    "variant_id": "OP18-113",
+    "name": "羅布・路基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "CP9"
+    ],
+    "effect": "【登場時】/【KO時】將最多1張對手生命值區上面的卡片放置在廢棄區。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-113",
+    "variant_id": "OP18-113_p1",
+    "name": "羅布・路基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "CP9"
+    ],
+    "effect": "【登場時】/【KO時】將最多1張對手生命值區上面的卡片放置在廢棄區。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-114",
+    "variant_id": "OP18-114",
+    "name": "瓦傑",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "CP7"
+    ],
+    "effect": "【登場時】查看自己全數的生命值卡，並依任意順序放置。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-115",
+    "variant_id": "OP18-115",
+    "name": "十指槍",
+    "category": "EVENT",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "CP9"
+    ],
+    "effect": "【主要】KO最多1張對手費用5以下的角色卡。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-116",
+    "variant_id": "OP18-116",
+    "name": "鐵塊空木",
+    "category": "EVENT",
+    "life": null,
+    "cost": "-",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "CP9"
+    ],
+    "effect": "【反擊】可以廢棄1張自己的手牌：最多1張自己的領航卡或角色卡，在這場對戰中，力量值+3000。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-117",
+    "variant_id": "OP18-117",
+    "name": "非常召集",
+    "category": "EVENT",
+    "life": null,
+    "cost": "10",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "海軍",
+      "CP9"
+    ],
+    "effect": "【主要】可將自己的生命值卡全數放置在廢棄區：若自己的領航卡是「斯帕達姆」時，將角色卡全數放置在廢棄區、並使合計最多5張自己卡組或廢棄區中卡片名稱不同擁有《中將》特徵的角色卡登場。之後，將卡組洗牌。",
+    "source": "補充包 神的支配【OP-18】"
+  }
+]

@@ -1,0 +1,545 @@
+[
+  {
+    "card_id": "OP12-041",
+    "variant_id": "OP12-041",
+    "name": "香吉士",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "賓什莫克家",
+      "草帽一行人"
+    ],
+    "effect": "【啟動主要】【每回合1次】咚‼-1：發動最多1張自己手牌中原本費用3以下擁有《草帽一行人》特徵的事件卡。【攻擊時】若自己場上的咚‼卡少於等於對手場上的咚‼卡時，從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-041",
+    "variant_id": "OP12-041_p1",
+    "name": "香吉士",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "賓什莫克家",
+      "草帽一行人"
+    ],
+    "effect": "【啟動主要】【每回合1次】咚‼-1：發動最多1張自己手牌中原本費用3以下擁有《草帽一行人》特徵的事件卡。【攻擊時】若自己場上的咚‼卡少於等於對手場上的咚‼卡時，從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-061",
+    "variant_id": "OP12-061",
+    "name": "唐吉訶德・羅希南特",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【每回合1次】若自己的「托拉法爾加・羅」即將遭到KO時，可以替換成將1張自己生命值區上面的卡片加入手牌。【啟動主要】【每回合1次】咚‼-1：在這個回合，接下來使自己手牌中費用4以上的「托拉法爾加・羅」登場的支付費用減少2。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-061",
+    "variant_id": "OP12-061_p1",
+    "name": "唐吉訶德・羅希南特",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【每回合1次】若自己的「托拉法爾加・羅」即將遭到KO時，可以替換成將1張自己生命值區上面的卡片加入手牌。【啟動主要】【每回合1次】咚‼-1：在這個回合，接下來使自己手牌中費用4以上的「托拉法爾加・羅」登場的支付費用減少2。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-062",
+    "variant_id": "OP12-062",
+    "name": "賓什莫克・索菈",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "杰爾馬王國",
+      "賓什莫克家"
+    ],
+    "effect": "【登場時】若自己的領航卡是「香吉士」、自己場上的咚‼卡少於等於對手場上的咚‼卡時，從咚‼卡組追加最多1張休息狀態的咚‼卡。之後，抽1張卡片。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-063",
+    "variant_id": "OP12-063",
+    "name": "賓什莫克・麗珠",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "若自己廢棄區有4張以上事件卡時，這張角色卡的力量值+2000、費用+5。【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-063",
+    "variant_id": "OP12-063_p1",
+    "name": "賓什莫克・麗珠",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "若自己廢棄區有4張以上事件卡時，這張角色卡的力量值+2000、費用+5。【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-064",
+    "variant_id": "OP12-064",
+    "name": "威爾可",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "海軍",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "-",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-065",
+    "variant_id": "OP12-065",
+    "name": "艾波利歐・伊娃柯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "推進城",
+      "革命軍"
+    ],
+    "effect": "若自己廢棄區有4張以上事件卡時，這張角色卡獲得【防禦】。【KO時】將最多1張自己廢棄區中的事件卡，加入手牌。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-066",
+    "variant_id": "OP12-066",
+    "name": "卡爾涅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "東方藍"
+    ],
+    "effect": "若自己廢棄區有4張以上事件卡時，這張角色卡獲得【防禦】。(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-067",
+    "variant_id": "OP12-067",
+    "name": "卡門",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "東方藍"
+    ],
+    "effect": "-",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-068",
+    "variant_id": "OP12-068",
+    "name": "銀仔",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "東方藍",
+      "克利克海賊團"
+    ],
+    "effect": "-",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-069",
+    "variant_id": "OP12-069",
+    "name": "克洛克達爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "【對方攻擊時】【每回合1次】咚‼-1：若自己的領航卡擁有包含『B・W』特徵時，最多1張自己的領航卡或角色卡，在這場對戰中，力量值+2000。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-070",
+    "variant_id": "OP12-070",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "阿拉巴斯坦王國",
+      "草帽一行人"
+    ],
+    "effect": "自己廢棄區中每有5張事件卡，這張角色卡，力量值+1000。這張角色卡因對手的效果即將離開場上時，可以替換成將1張自己場上的咚‼卡放回咚‼卡組。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-070",
+    "variant_id": "OP12-070_p1",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "阿拉巴斯坦王國",
+      "草帽一行人"
+    ],
+    "effect": "自己廢棄區中每有5張事件卡，這張角色卡，力量值+1000。這張角色卡因對手的效果即將離開場上時，可以替換成將1張自己場上的咚‼卡放回咚‼卡組。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-071",
+    "variant_id": "OP12-071",
+    "name": "夏洛特・普琳",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看4張卡片，公開最多1張「香吉士」或事件卡，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-072",
+    "variant_id": "OP12-072",
+    "name": "哲普",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "東方藍"
+    ],
+    "effect": "自己場上的咚‼卡被放回咚‼卡組時，若自己的領航卡是「香吉士」，這張角色卡，在這個回合，獲得【速攻】。(這張卡片在登場的回合即可攻擊)",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-073",
+    "variant_id": "OP12-073",
+    "name": "托拉法爾加・羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "【登場時】若自己場上的咚‼卡少於等於對手場上的咚‼卡時，從自己的咚‼卡組追加最多1張活動狀態的咚‼卡。之後，自己的「唐吉訶德・羅希南特」和自己擁有《哈特海賊團》特徵的角色卡全數，在下一個對手結束階段結束前，力量值+1000。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-073",
+    "variant_id": "OP12-073_p1",
+    "name": "托拉法爾加・羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "【登場時】若自己場上的咚‼卡少於等於對手場上的咚‼卡時，從自己的咚‼卡組追加最多1張活動狀態的咚‼卡。之後，自己的「唐吉訶德・羅希南特」和自己擁有《哈特海賊團》特徵的角色卡全數，在下一個對手結束階段結束前，力量值+1000。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-074",
+    "variant_id": "OP12-074",
+    "name": "派迪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "東方藍"
+    ],
+    "effect": "【登場時】可以廢棄1張自己手牌中的事件卡：若自己的領航卡是「香吉士」時，從自己的咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-075",
+    "variant_id": "OP12-075",
+    "name": "Miss All星期天",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【登場時】KO最多1張對手費用3以下的角色卡。之後，對手可以從咚‼卡組追加1張活動狀態的咚‼卡。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-076",
+    "variant_id": "OP12-076",
+    "name": "莫內",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "龐克哈薩特",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "-",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-077",
+    "variant_id": "OP12-077",
+    "name": "這是將你製造的聲音全部消除的魔術",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "哈特海賊團"
+    ],
+    "effect": "【主要】選擇最多1張自己的「托拉法爾加・羅」，在這個回合，力量值+2000。之後，在這個回合，若選擇的卡片攻擊時，對手無法發動【防禦】。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-078",
+    "variant_id": "OP12-078",
+    "name": "串燒",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【主要】若自己場上的咚‼卡少於等於對手場上的咚‼卡時，抽1張卡片。之後，最多1張對手的角色卡，在這個回合，力量值-3000。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-079",
+    "variant_id": "OP12-079",
+    "name": "魯夫是將要成為「海賊王」的男人!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【主要】若自己的領航卡是「香吉士」時，從卡組上面查看3張卡片，將最多1張卡片加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-080",
+    "variant_id": "OP12-080",
+    "name": "芭拉蒂",
+    "category": "STAGE",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "東方藍"
+    ],
+    "effect": "【啟動主要】可以將這張舞台卡放置在持有者的卡組下面：若自己的領航卡是「香吉士」時，從自己的卡組上面查看3張卡片，公開最多1張事件卡，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "師徒的情義【OP-12】"
+  }
+]

@@ -1,0 +1,270 @@
+[
+  {
+    "card_id": "EB01-021",
+    "variant_id": "EB01-021",
+    "name": "般若拔",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "推進城"
+    ],
+    "effect": "我方回合結束時，可將我方1張費用2以上《推進城》角色返回手牌，追加1張活動咚!!。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-021",
+    "variant_id": "EB01-021_p1",
+    "name": "般若拔(異圖卡)",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "推進城"
+    ],
+    "effect": "我方回合結束時，可將我方1張費用2以上《推進城》角色返回手牌，追加1張活動咚!!。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-022",
+    "variant_id": "EB01-022",
+    "name": "雷電",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "推進城",
+      "革命軍"
+    ],
+    "effect": "我方回合結束時若手牌不多於2張，抽2張。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-022",
+    "variant_id": "EB01-022_p1",
+    "name": "雷電(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "推進城",
+      "革命軍"
+    ],
+    "effect": "我方回合結束時若手牌不多於2張，抽2張。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-023",
+    "variant_id": "EB01-023",
+    "name": "艾德華・衛伯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "王下七武海"
+    ],
+    "effect": "登場時抽1張。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-024",
+    "variant_id": "EB01-024",
+    "name": "哈姆雷特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "百獸海賊團",
+      "SMILE"
+    ],
+    "effect": "若手牌不多於4張，我方所有《SMILE》角色+1000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-025",
+    "variant_id": "EB01-025",
+    "name": "佛特黎克斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "百獸海賊團",
+      "SMILE"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-026",
+    "variant_id": "EB01-026",
+    "name": "貝雷特王子",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "射",
+    "block": "2",
+    "features": [
+      "推進城"
+    ],
+    "effect": "咚!!×1攻擊時，若手牌不多於1張，將對手1張費用3以下角色返回手牌。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-027",
+    "variant_id": "EB01-027",
+    "name": "Mr.1(達茲・波涅士)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "B・W"
+    ],
+    "effect": "若領袖有《B・W》特徵，廢棄區每有2張事件此卡+1000；登場抽2張並棄1張手牌。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-027",
+    "variant_id": "EB01-027_p1",
+    "name": "Mr.1(達茲・波涅士)(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "B・W"
+    ],
+    "effect": "若領袖有《B・W》特徵，廢棄區每有2張事件此卡+1000；登場抽2張並棄1張手牌。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-028",
+    "variant_id": "EB01-028",
+    "name": "橡膠拳王螺旋彈",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "推進城",
+      "草帽一行人"
+    ],
+    "effect": "反擊時若領袖有《推進城》特徵，我方領袖或角色永久+2000，並令對手將1張活動角色返回手牌。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-029",
+    "variant_id": "EB01-029",
+    "name": "抱歉，我要死了",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "東方藍",
+      "草帽一行人"
+    ],
+    "effect": "反擊時公開牌組頂卡；若其費用4以上，可將我方1張角色返回手牌，之後將公開卡放到牌組底。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-030",
+    "variant_id": "EB01-030",
+    "name": "羅格鎮",
+    "category": "STAGE",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "東方藍"
+    ],
+    "effect": "主要階段可將此舞台與1張手牌放回牌組底，抽2張。",
+    "source": "回憶收藏【EB-01】"
+  }
+]

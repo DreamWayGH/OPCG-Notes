@@ -1,0 +1,517 @@
+[
+  {
+    "card_id": "OP18-001",
+    "variant_id": "OP18-001",
+    "name": "飛毛腿",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "動物",
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "自己擁有《動物》和《阿拉巴斯坦王國》兩種特徵的角色卡全數，獲得【速攻】、力量值+1000。【每回合1次】自己擁有《阿拉巴斯坦王國》特徵的角色卡遭到KO時，抽1張卡片。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-001",
+    "variant_id": "OP18-001_p1",
+    "name": "飛毛腿",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "動物",
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "自己擁有《動物》和《阿拉巴斯坦王國》兩種特徵的角色卡全數，獲得【速攻】、力量值+1000。【每回合1次】自己擁有《阿拉巴斯坦王國》特徵的角色卡遭到KO時，抽1張卡片。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-041",
+    "variant_id": "OP18-041",
+    "name": "Miss All星期天",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "自己原本力量值3000以上擁有包含『B・W』特徵的角色卡遭到KO時，抽1張卡片，對手廢棄1張自身的手牌。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-041",
+    "variant_id": "OP18-041_p1",
+    "name": "Miss All星期天",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "自己原本力量值3000以上擁有包含『B・W』特徵的角色卡遭到KO時，抽1張卡片，對手廢棄1張自身的手牌。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-042",
+    "variant_id": "OP18-042",
+    "name": "哈克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "魚人族",
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "【KO時】抽1張卡片。【啟動主要】【每回合1次】附加最多1張休息狀態的咚‼卡在1張自己擁有《多雷斯羅薩》特徵的領航卡或角色卡。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-043",
+    "variant_id": "OP18-043",
+    "name": "F-鱷魚",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "動物",
+      "阿拉巴斯坦王國",
+      "B・W"
+    ],
+    "effect": "-",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-044",
+    "variant_id": "OP18-044",
+    "name": "Mr.賓茲＆Miss凱瑟蓮娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【咚‼×1】這張角色卡的力量值+1000。【登場時】抽1張卡片，並廢棄1張自己的手牌。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-045",
+    "variant_id": "OP18-045",
+    "name": "Mr.王子",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "阿拉巴斯坦王國",
+      "草帽一行人"
+    ],
+    "effect": "在規則上，這張卡片的卡片名稱也可視為「香吉士」。自己廢棄區中每有5張事件卡，這張角色卡，力量值+1000。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-046",
+    "variant_id": "OP18-046",
+    "name": "Mr.0＆Miss All星期天",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特/知",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "【登場時】抽2張卡片，並附加最多各2張休息狀態的咚‼卡在自己的領航卡和自己全數的角色卡。【對方攻擊時】可以廢棄1張自己的手牌：自己擁有包含『B・W』特徵的領航卡，在這個回合，原本的力量值變更成7000。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-046",
+    "variant_id": "OP18-046_p1",
+    "name": "Mr.0＆Miss All星期天",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特/知",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "【登場時】抽2張卡片，並附加最多各2張休息狀態的咚‼卡在自己的領航卡和自己全數的角色卡。【對方攻擊時】可以廢棄1張自己的手牌：自己擁有包含『B・W』特徵的領航卡，在這個回合，原本的力量值變更成7000。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-047",
+    "variant_id": "OP18-047",
+    "name": "Mr.1(達茲・波涅士)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "十字公會",
+      "前B・W"
+    ],
+    "effect": "【登場時】自己擁有《十字公會》或包含『B・W』特徵的領航卡，在這個回合，獲得【防禦不可】。(這張卡片不會遭到防禦)",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-048",
+    "variant_id": "OP18-048",
+    "name": "Mr.1＆Miss雙手指",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【速攻】(這張卡片在登場的回合即可攻擊)【登場時】使最多1張自己手牌中費用5以下擁有包含『B・W』特徵的角色卡登場。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-048",
+    "variant_id": "OP18-048_p1",
+    "name": "Mr.1＆Miss雙手指",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【速攻】(這張卡片在登場的回合即可攻擊)【登場時】使最多1張自己手牌中費用5以下擁有包含『B・W』特徵的角色卡登場。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-049",
+    "variant_id": "OP18-049",
+    "name": "Mr.2・馮・克雷(班薩姆)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張擁有包含『B・W』特徵的卡片，並加入手牌，將其餘卡片依任意順序放到卡組下面。之後，附加最多1張休息狀態的咚‼卡在1張自己的領航卡或角色卡。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-050",
+    "variant_id": "OP18-050",
+    "name": "Mr.3＆Miss黃金週",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特/知",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【防禦】【登場時】若自己的領航卡擁有包含『B・W』特徵時，最多1張對手費用7以下的角色卡，在下一個對手結束階段結束前，無法進行攻擊。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-051",
+    "variant_id": "OP18-051",
+    "name": "Mr.4＆Miss聖誕節",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬/打",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【咚‼×1】這張角色卡的力量值+1000。【登場時】可將5張自己的咚‼卡置為休息狀態：將最多各1張費用6以下和5以下的角色卡依持有者的任意順序放置在卡組下面。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-051",
+    "variant_id": "OP18-051_p1",
+    "name": "Mr.4＆Miss聖誕節",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬/打",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【咚‼×1】這張角色卡的力量值+1000。【登場時】可將5張自己的咚‼卡置為休息狀態：將最多各1張費用6以下和5以下的角色卡依持有者的任意順序放置在卡組下面。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-052",
+    "variant_id": "OP18-052",
+    "name": "Mr.5＆Miss情人節",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打/特",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【咚‼×1】這張角色卡的力量值+1000。【登場時】使最多1張自己手牌中費用3以下擁有包含『B・W』特徵的角色卡登場。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-053",
+    "variant_id": "OP18-053",
+    "name": "Mr.7＆Miss父親節",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "射",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【咚‼×1】這張角色卡的力量值+1000。【登場時】從自己的卡組上面查看3張卡片，並任意變換排列順序放到卡組上面或下面。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-054",
+    "variant_id": "OP18-054",
+    "name": "Mr.8＆Miss星期一",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打/射",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【咚‼×1】這張角色卡的力量值+1000。【對方回合中】【每回合1次】若自己擁有包含『B・W』特徵的角色卡因對手的效果即將離開場上時，可以替換成廢棄1張自己的手牌。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-055",
+    "variant_id": "OP18-055",
+    "name": "Mr.9＆Miss星期三",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬/打",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【咚‼×1】這張角色卡的力量值+1000。【登場時】將最多1張對手費用2以下的角色卡放回持有者的手牌。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-056",
+    "variant_id": "OP18-056",
+    "name": "Mr.13&Miss星期五",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "動物",
+      "B・W"
+    ],
+    "effect": "【咚‼×1】這張角色卡的力量值+1000。【登場時】可將1張除了這張角色卡以外自己擁有包含『B・W』特徵的角色卡放置在卡組下面：對手廢棄1張自身的手牌。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-057",
+    "variant_id": "OP18-057",
+    "name": "微塵斬",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【主要】可將3張自己的咚‼卡置為休息狀態：將最多1張費用5以下的角色卡放回持有者的手牌。【反擊】自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-058",
+    "variant_id": "OP18-058",
+    "name": "憑你是救不了國家的",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "【主要】可將1張自己的角色卡放回持有者的手牌：將最多1張費用4以下的角色卡放置在持有者的卡組下面。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-059",
+    "variant_id": "OP18-059",
+    "name": "祝武運昌隆",
+    "category": "EVENT",
+    "life": null,
+    "cost": "-",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "【主要】可將1張自己的咚‼卡置為休息狀態、並廢棄1張自己手牌中擁有包含『B・W』特徵的卡片：抽2張卡片。【反擊】可以廢棄1張自己的手牌：最多1張自己的領航卡或角色卡，在這場對戰中，力量值+3000。",
+    "source": "補充包 神的支配【OP-18】"
+  }
+]

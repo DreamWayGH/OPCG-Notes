@@ -1,0 +1,521 @@
+[
+  {
+    "card_id": "OP13-003",
+    "variant_id": "OP13-003",
+    "name": "哥爾・D・羅傑",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "海賊王",
+      "羅傑海賊團"
+    ],
+    "effect": "若自己場上有咚‼卡時，將1張在自己咚‼階段放置的咚‼卡附加在自己的領航卡。若自己場上的咚‼卡在9張以下時，這張領航卡的力量值-2000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-003",
+    "variant_id": "OP13-003_p1",
+    "name": "哥爾・D・羅傑",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "海賊王",
+      "羅傑海賊團"
+    ],
+    "effect": "若自己場上有咚‼卡時，將1張在自己咚‼階段放置的咚‼卡附加在自己的領航卡。若自己場上的咚‼卡在9張以下時，這張領航卡的力量值-2000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-060",
+    "variant_id": "OP13-060",
+    "name": "天月時",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "和之國",
+      "羅傑海賊團"
+    ],
+    "effect": "若自己擁有包含『羅傑海賊團』特徵的角色卡因對手的效果即將遭到KO時，可以替換成將這張角色卡放置在廢棄區。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-061",
+    "variant_id": "OP13-061",
+    "name": "犬嵐",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "純毛族",
+      "羅傑海賊團"
+    ],
+    "effect": "【登場時】若有自己已附加的咚‼卡時，從咚‼卡組追加最多1張休息狀態的咚‼卡。之後，KO最多1張對手費用1以下的角色卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-062",
+    "variant_id": "OP13-062",
+    "name": "可樂克斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "羅傑海賊團"
+    ],
+    "effect": "【登場時】若有自己已附加的咚‼卡時，從咚‼卡組追加最多1張活動狀態的咚‼卡。【攻擊時】將最多1張對手原本力量值3000以下的角色卡放回持有者的手牌。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-063",
+    "variant_id": "OP13-063",
+    "name": "光月御田",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "和之國",
+      "光月家",
+      "羅傑海賊團"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】若有自己已附加的咚‼卡時，從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-064",
+    "variant_id": "OP13-064",
+    "name": "哥爾・D・羅傑",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "13000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "海賊王",
+      "羅傑海賊團"
+    ],
+    "effect": "自己的領航卡和未擁有包含『羅傑海賊團』特徵的角色卡全數，效果無效。【登場時】咚‼-3：自己的領航卡，在下一個對手結束階段結束前，力量值+2000。之後，對手的角色卡全數，在下一個對手結束階段結束前，力量值-2000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-064",
+    "variant_id": "OP13-064_p1",
+    "name": "哥爾・D・羅傑",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "13000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "海賊王",
+      "羅傑海賊團"
+    ],
+    "effect": "自己的領航卡和未擁有包含『羅傑海賊團』特徵的角色卡全數，效果無效。【登場時】咚‼-3：自己的領航卡，在下一個對手結束階段結束前，力量值+2000。之後，對手的角色卡全數，在下一個對手結束階段結束前，力量值-2000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-065",
+    "variant_id": "OP13-065",
+    "name": "傑克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "羅傑海賊團"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張除了「傑克」以外擁有包含『羅傑海賊團』特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-065",
+    "variant_id": "OP13-065_p1",
+    "name": "傑克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "羅傑海賊團"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張除了「傑克」以外擁有包含『羅傑海賊團』特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-066",
+    "variant_id": "OP13-066",
+    "name": "席爾巴斯・雷利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "羅傑海賊團"
+    ],
+    "effect": "【速攻】【登場時】若有自己已附加的咚‼卡時，將最多1張對手費用5以下的角色卡置為休息狀態。之後，這回合結束時，從咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-066",
+    "variant_id": "OP13-066_p1",
+    "name": "席爾巴斯・雷利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "羅傑海賊團"
+    ],
+    "effect": "【速攻】【登場時】若有自己已附加的咚‼卡時，將最多1張對手費用5以下的角色卡置為休息狀態。之後，這回合結束時，從咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-067",
+    "variant_id": "OP13-067",
+    "name": "斯克巴・賈巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "羅傑海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有包含『羅傑海賊團』特徵時，抽2張卡片，並廢棄1張自己的手牌。之後，從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-068",
+    "variant_id": "OP13-068",
+    "name": "道格拉斯・巴列德",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "FILM",
+      "前羅傑海賊團"
+    ],
+    "effect": "若自己場上的咚‼卡有8張以上時，這張角色卡的力量值+2000。【登場時】若自己的領航卡擁有包含『羅傑海賊團』特徵時，從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-069",
+    "variant_id": "OP13-069",
+    "name": "湯姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "W7"
+    ],
+    "effect": "【登場時】咚‼-1：將最多1張自己廢棄區中費用3以下的舞台卡，加入手牌。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-070",
+    "variant_id": "OP13-070",
+    "name": "拿破崙",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "歡樂友人",
+      "BIG MOM海賊團"
+    ],
+    "effect": "-",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-071",
+    "variant_id": "OP13-071",
+    "name": "貓蝮蛇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "純毛族",
+      "羅傑海賊團"
+    ],
+    "effect": "【登場時】若自己場上的咚‼卡有8張以上時，KO最多1張對手原本力量值3000以下的角色卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-072",
+    "variant_id": "OP13-072",
+    "name": "巴其",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "羅傑海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有包含『羅傑海賊團』特徵、且有自己已附加的咚‼卡時，從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-073",
+    "variant_id": "OP13-073",
+    "name": "普羅米修斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "歡樂友人",
+      "BIG MOM海賊團"
+    ],
+    "effect": "-",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-074",
+    "variant_id": "OP13-074",
+    "name": "赫拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "歡樂友人",
+      "BIG MOM海賊團"
+    ],
+    "effect": "【登場時】使最多1張自己手牌中力量值3000以下擁有《歡樂友人》特徵的角色卡登場。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-075",
+    "variant_id": "OP13-075",
+    "name": "來打一場活著才能享受的「廝殺」吧!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "海賊王",
+      "羅傑海賊團"
+    ],
+    "effect": "【主要】可將1張自己的咚‼卡置為休息狀態：若自己的領航卡是「哥爾・D・羅傑」、且有自己已附加的咚‼卡時，從咚‼卡組追加最多1張休息狀態的咚‼卡。【反擊】自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-076",
+    "variant_id": "OP13-076",
+    "name": "神避",
+    "category": "EVENT",
+    "life": null,
+    "cost": "-",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "海賊王",
+      "羅傑海賊團"
+    ],
+    "effect": "【主要】可將5張自己的咚‼卡置為休息狀態：若有自己已附加的咚‼卡時，最多1張對手的角色卡，在這個回合，力量值-8000。【反擊】可以廢棄1張自己的手牌：最多1張自己的領航卡或角色卡，在這場對戰中，力量值+3000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-076",
+    "variant_id": "OP13-076_p1",
+    "name": "神避",
+    "category": "EVENT",
+    "life": null,
+    "cost": "-",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "海賊王",
+      "羅傑海賊團"
+    ],
+    "effect": "【主要】可將5張自己的咚‼卡置為休息狀態：若有自己已附加的咚‼卡時，最多1張對手的角色卡，在這個回合，力量值-8000。【反擊】可以廢棄1張自己的手牌：最多1張自己的領航卡或角色卡，在這場對戰中，力量值+3000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-077",
+    "variant_id": "OP13-077",
+    "name": "去爬上頂點吧!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "前羅傑海賊團"
+    ],
+    "effect": "【主要】可將3張自己的咚‼卡置為休息狀態：若有自己已附加的咚‼卡時，KO最多1張對手原本力量值4000以下的角色卡和最多1張對手原本力量值3000以下的角色卡。【反擊】自己的領航卡，在這個回合，力量值+3000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-078",
+    "variant_id": "OP13-078",
+    "name": "奧爾・傑克森號",
+    "category": "STAGE",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "羅傑海賊團"
+    ],
+    "effect": "【每回合1次】若自己擁有包含『羅傑海賊團』特徵的角色卡因對手的效果即將離開場上時，從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "傳承的意志【OP-13】"
+  }
+]

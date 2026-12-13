@@ -1,0 +1,550 @@
+[
+  {
+    "card_id": "OP11-040",
+    "variant_id": "OP11-040",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "3",
+    "cost": null,
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "我方回合開始時，可以發動。若自己場上的咚‼卡有8張以上時，從自己的卡組上面查看5張卡片，公開最多1張擁有《草帽一行人》特徵的卡片，並加入手牌。之後，將其餘卡片任意變換排列順序放到卡組上面或下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-040",
+    "variant_id": "OP11-040_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "3",
+    "cost": null,
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "我方回合開始時，可以發動。若自己場上的咚‼卡有8張以上時，從自己的卡組上面查看5張卡片，公開最多1張擁有《草帽一行人》特徵的卡片，並加入手牌。之後，將其餘卡片任意變換排列順序放到卡組上面或下面。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-062",
+    "variant_id": "OP11-062",
+    "name": "夏洛特・卡塔克利",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【攻擊時】/【對方攻擊時】【每回合1次】咚‼-1：從對手的卡組上面查看1張卡片。之後，這張領航卡，在這場對戰中，力量值+1000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-062",
+    "variant_id": "OP11-062_p1",
+    "name": "夏洛特・卡塔克利",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【攻擊時】/【對方攻擊時】【每回合1次】咚‼-1：從對手的卡組上面查看1張卡片。之後，這張領航卡，在這場對戰中，力量值+1000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-063",
+    "variant_id": "OP11-063",
+    "name": "小莎蒂",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "推進城"
+    ],
+    "effect": "【登場時】咚‼-1(可將自己場上的咚‼卡依指定的數量放回咚‼卡組)：若自己的領航卡擁有《推進城》特徵時，將最多1張對手費用3以下的角色卡置為休息狀態。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-064",
+    "variant_id": "OP11-064",
+    "name": "薩魯戴斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "推進城"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-065",
+    "variant_id": "OP11-065",
+    "name": "夏洛特・亞娜娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "若場上有除了「夏洛特・亞娜娜」以外自己紫色擁有《BIG MOM海賊團》特徵的角色卡時，這張角色卡獲得【防禦】。(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-066",
+    "variant_id": "OP11-066",
+    "name": "夏洛特・歐本",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【啟動主要】可將這張角色卡置為休息狀態：聲明任意的費用，並公開1張對手卡組上面的卡片。若公開的卡片費用和聲明的費用一樣時，KO最多1張對手原本費用3以下的角色卡。之後，從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-067",
+    "variant_id": "OP11-067",
+    "name": "夏洛特・卡塔克利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【防禦】【我方回合結束時】將最多2張自己費用3以上擁有《BIG MOM海賊團》特徵的角色卡置為活動狀態。之後，從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-067",
+    "variant_id": "OP11-067_p1",
+    "name": "夏洛特・卡塔克利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【防禦】【我方回合結束時】將最多2張自己費用3以上擁有《BIG MOM海賊團》特徵的角色卡置為活動狀態。之後，從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-068",
+    "variant_id": "OP11-068",
+    "name": "夏洛特・代佛克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-069",
+    "variant_id": "OP11-069",
+    "name": "夏洛特・布璃叡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【登場時】可將1張自己生命值區上面的卡片加入手牌：若自己的領航卡擁有《BIG MOM海賊團》特徵時，從咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-070",
+    "variant_id": "OP11-070",
+    "name": "夏洛特・普琳",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張費用2以上擁有《BIG MOM海賊團》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。【啟動主要】咚‼-1,可將這張角色卡置為休息狀態：從對手的卡組上面查看1張卡片。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-070",
+    "variant_id": "OP11-070_p1",
+    "name": "夏洛特・普琳",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張費用2以上擁有《BIG MOM海賊團》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。【啟動主要】咚‼-1,可將這張角色卡置為休息狀態：從對手的卡組上面查看1張卡片。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-071",
+    "variant_id": "OP11-071",
+    "name": "夏洛特・裴洛斯培勒",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】可以廢棄1張自己的手牌：聲明任意的費用，並公開1張對手卡組上面的卡片。若公開的卡片費用和聲明的費用一樣時，抽1張卡片，並從咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-072",
+    "variant_id": "OP11-072",
+    "name": "夏洛特・蒙德爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】咚‼-1,可將這張角色卡置為休息狀態：對手將2張自身廢棄區中的卡片依任意順序放到卡組下面。之後，將1張自己生命值區上面的卡片加入手牌。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-073",
+    "variant_id": "OP11-073",
+    "name": "夏洛特・莉莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "四皇",
+      "BIG MOM海賊團"
+    ],
+    "effect": "若自己的領航卡擁有《BIG MOM海賊團》特徵時，這張角色卡獲得【速攻】。【對方攻擊時】【每回合1次】咚‼-5：聲明任意的費用，並公開1張對手卡組上面的卡片。若公開的卡片費用和聲明的費用一樣時，最多1張自己的領航卡，在這個回合，力量值+2000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-073",
+    "variant_id": "OP11-073_p1",
+    "name": "夏洛特・莉莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "四皇",
+      "BIG MOM海賊團"
+    ],
+    "effect": "若自己的領航卡擁有《BIG MOM海賊團》特徵時，這張角色卡獲得【速攻】。【對方攻擊時】【每回合1次】咚‼-5：聲明任意的費用，並公開1張對手卡組上面的卡片。若公開的卡片費用和聲明的費用一樣時，最多1張自己的領航卡，在這個回合，力量值+2000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-074",
+    "variant_id": "OP11-074",
+    "name": "蘇特羅慎",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】咚‼-1,可將這張角色卡置為休息狀態：聲明任意的費用，並公開1張對手卡組上面的卡片。若公開的卡片費用和聲明的費用一樣時，將最多1張對手費用4以下的角色卡置為休息狀態。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-075",
+    "variant_id": "OP11-075",
+    "name": "哈古瓦爾・D・薩烏羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "巨人族",
+      "歐哈拉",
+      "前海軍"
+    ],
+    "effect": "【登場時】若自己的領航卡是「妮可・羅賓」、自己場上的咚‼卡有7張以上時，抽2張卡片。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-076",
+    "variant_id": "OP11-076",
+    "name": "般若拔",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "推進城"
+    ],
+    "effect": "【防禦】【登場時】若自己的領航卡擁有《推進城》特徵時，使最多1張自己手牌中費用3以下擁有《推進城》特徵的角色卡登場。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-077",
+    "variant_id": "OP11-077",
+    "name": "藍道夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "歡樂友人",
+      "BIG MOM海賊團"
+    ],
+    "effect": "【我方回合中】【每回合1次】自己場上的咚‼卡被放回咚‼卡組時，最多1張自己擁有《BIG MOM海賊團》特徵的角色卡，在下一個對手回合結束前，費用+2。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-078",
+    "variant_id": "OP11-078",
+    "name": "10個孩子們",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "-",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-079",
+    "variant_id": "OP11-079",
+    "name": "男人的較量…不需要那種膚淺的掩護!!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "【反擊】聲明任意的費用，並公開1張對手卡組上面的卡片。若公開的卡片費用和聲明的費用一樣時，最多1張自己的領航卡或角色卡，在這場對戰中，力量值+5000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-080",
+    "variant_id": "OP11-080",
+    "name": "二檔",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【主要】可將2張自己的咚‼卡置為休息狀態：若自己的領航卡包含藍色時，從咚‼卡組追加最多1張休息狀態的咚‼卡。【反擊】最多1張自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-080",
+    "variant_id": "OP11-080_p1",
+    "name": "二檔",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【主要】可將2張自己的咚‼卡置為休息狀態：若自己的領航卡包含藍色時，從咚‼卡組追加最多1張休息狀態的咚‼卡。【反擊】最多1張自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "補充包 神速之拳【OP-11】"
+  },
+  {
+    "card_id": "OP11-081",
+    "variant_id": "OP11-081",
+    "name": "皇帝劍破破刃",
+    "category": "EVENT",
+    "life": null,
+    "cost": "6",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "四皇",
+      "BIG MOM海賊團"
+    ],
+    "effect": "【主要】聲明任意的費用，並公開1張對手卡組上面的卡片。若公開的卡片費用和聲明的費用一樣時，KO最多1張對手原本費用8以下的角色卡。",
+    "source": "補充包 神速之拳【OP-11】"
+  }
+]

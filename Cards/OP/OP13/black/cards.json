@@ -1,0 +1,835 @@
+[
+  {
+    "card_id": "OP13-004",
+    "variant_id": "OP13-004",
+    "name": "薩波",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "若自己的生命值卡在4張以上時，這張領航卡的力量值-1000。【咚‼×1】若場上有自己費用8以上的角色卡時，自己的領航卡和角色卡全數，力量值+1000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-004",
+    "variant_id": "OP13-004_p1",
+    "name": "薩波",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "若自己的生命值卡在4張以上時，這張領航卡的力量值-1000。【咚‼×1】若場上有自己費用8以上的角色卡時，自己的領航卡和角色卡全數，力量值+1000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-079",
+    "variant_id": "OP13-079",
+    "name": "伊姆",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "？",
+    "block": "4",
+    "features": [
+      "？"
+    ],
+    "effect": "在規則上，自己無法將費用2以上的事件卡放入卡組，並在遊戲開始時，使最多1張自己卡組中擁有《聖地馬力喬亞》特徵的舞台卡登場。【啟動主要】【每回合1次】可將1張自己擁有《天龍人》特徵的角色卡、或自己的手牌放置到廢棄區：抽1張卡片。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-079",
+    "variant_id": "OP13-079_p1",
+    "name": "伊姆",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "？",
+    "block": "4",
+    "features": [
+      "？"
+    ],
+    "effect": "在規則上，自己無法將費用2以上的事件卡放入卡組，並在遊戲開始時，使最多1張自己卡組中擁有《聖地馬力喬亞》特徵的舞台卡登場。【啟動主要】【每回合1次】可將1張自己擁有《天龍人》特徵的角色卡、或自己的手牌放置到廢棄區：抽1張卡片。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-080",
+    "variant_id": "OP13-080",
+    "name": "夜殘刨瀧・V・茄壽郎聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "天龍人",
+      "五老星"
+    ],
+    "effect": "若自己廢棄區有7張以上卡片時，這張角色卡不會因對手的效果而離開場上、獲得【速攻】。【攻擊時】若自己廢棄區有10張以上卡片時，最多1張對手的角色卡，在這個回合，力量值-2000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-080",
+    "variant_id": "OP13-080_p1",
+    "name": "夜殘刨瀧・V・茄壽郎聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "天龍人",
+      "五老星"
+    ],
+    "effect": "若自己廢棄區有7張以上卡片時，這張角色卡不會因對手的效果而離開場上、獲得【速攻】。【攻擊時】若自己廢棄區有10張以上卡片時，最多1張對手的角色卡，在這個回合，力量值-2000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-080",
+    "variant_id": "OP13-080_p2",
+    "name": "夜殘刨瀧・V・茄壽郎聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "天龍人",
+      "五老星"
+    ],
+    "effect": "若自己廢棄區有7張以上卡片時，這張角色卡不會因對手的效果而離開場上、獲得【速攻】。【攻擊時】若自己廢棄區有10張以上卡片時，最多1張對手的角色卡，在這個回合，力量值-2000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-081",
+    "variant_id": "OP13-081",
+    "name": "可亞拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "若自己的領航卡擁有《革命軍》特徵時，這張角色卡的費用+3。【啟動主要】【每回合1次】可將1張自己廢棄區中的卡片放置在卡組下面：附加最多1張休息狀態的咚‼卡在自己的領航卡或角色卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-082",
+    "variant_id": "OP13-082",
+    "name": "五老星",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬/特",
+    "block": "4",
+    "features": [
+      "天龍人",
+      "五老星"
+    ],
+    "effect": "【啟動主要】若自己的領航卡是「伊姆」時，可將1張自己的咚‼卡置為休息狀態、並廢棄1張自己的手牌：將自己的角色卡全數放置在廢棄區、並使最多5張自己廢棄區中力量值5000卡片名稱不同擁有《五老星》特徵的角色卡登場。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-082",
+    "variant_id": "OP13-082_p1",
+    "name": "五老星",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬/特",
+    "block": "4",
+    "features": [
+      "天龍人",
+      "五老星"
+    ],
+    "effect": "【啟動主要】若自己的領航卡是「伊姆」時，可將1張自己的咚‼卡置為休息狀態、並廢棄1張自己的手牌：將自己的角色卡全數放置在廢棄區、並使最多5張自己廢棄區中力量值5000卡片名稱不同擁有《五老星》特徵的角色卡登場。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-083",
+    "variant_id": "OP13-083",
+    "name": "傑伊葛西亞・薩圖恩聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "天龍人",
+      "五老星"
+    ],
+    "effect": "若自己廢棄區有7張以上卡片時，這張角色卡不會因對手的效果而離開場上。【登場時】從自己的卡組上面查看5張卡片，公開最多1張擁有《五老星》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-083",
+    "variant_id": "OP13-083_p1",
+    "name": "傑伊葛西亞・薩圖恩聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "天龍人",
+      "五老星"
+    ],
+    "effect": "若自己廢棄區有7張以上卡片時，這張角色卡不會因對手的效果而離開場上。【登場時】從自己的卡組上面查看5張卡片，公開最多1張擁有《五老星》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-083",
+    "variant_id": "OP13-083_p2",
+    "name": "傑伊葛西亞・薩圖恩聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "天龍人",
+      "五老星"
+    ],
+    "effect": "若自己廢棄區有7張以上卡片時，這張角色卡不會因對手的效果而離開場上。【登場時】從自己的卡組上面查看5張卡片，公開最多1張擁有《五老星》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-084",
+    "variant_id": "OP13-084",
+    "name": "雪帕德・十・彼德聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "天龍人",
+      "五老星"
+    ],
+    "effect": "若自己廢棄區有7張以上卡片時，這張角色卡不會因對手的效果而離開場上。【我方回合中】若自己廢棄區有10張以上卡片時，自己擁有《五老星》特徵的角色卡全數原本的力量值變更成7000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-084",
+    "variant_id": "OP13-084_p1",
+    "name": "雪帕德・十・彼德聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "天龍人",
+      "五老星"
+    ],
+    "effect": "若自己廢棄區有7張以上卡片時，這張角色卡不會因對手的效果而離開場上。【我方回合中】若自己廢棄區有10張以上卡片時，自己擁有《五老星》特徵的角色卡全數原本的力量值變更成7000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-084",
+    "variant_id": "OP13-084_p2",
+    "name": "雪帕德・十・彼德聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "天龍人",
+      "五老星"
+    ],
+    "effect": "若自己廢棄區有7張以上卡片時，這張角色卡不會因對手的效果而離開場上。【我方回合中】若自己廢棄區有10張以上卡片時，自己擁有《五老星》特徵的角色卡全數原本的力量值變更成7000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-085",
+    "variant_id": "OP13-085",
+    "name": "查爾馬克聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "天龍人"
+    ],
+    "effect": "-",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-086",
+    "variant_id": "OP13-086",
+    "name": "夏露莉雅宮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "天龍人"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看3張卡片，公開最多1張除了「夏露莉雅宮」以外擁有《天龍人》特徵的卡片，並加入手牌。之後，將其餘卡片放到廢棄區、並廢棄1張自己的手牌。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-087",
+    "variant_id": "OP13-087",
+    "name": "查爾羅斯聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "天龍人"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】將1張自己卡組上面的卡片放置在廢棄區。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-088",
+    "variant_id": "OP13-088",
+    "name": "泰利・基爾戴歐",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "-",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-089",
+    "variant_id": "OP13-089",
+    "name": "托普曼・沃裘利聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "天龍人",
+      "五老星"
+    ],
+    "effect": "若自己廢棄區有7張以上卡片時，這張角色卡不會因對手的效果而離開場上、獲得【防禦】。【KO時】抽1張卡片。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-089",
+    "variant_id": "OP13-089_p1",
+    "name": "托普曼・沃裘利聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "天龍人",
+      "五老星"
+    ],
+    "effect": "若自己廢棄區有7張以上卡片時，這張角色卡不會因對手的效果而離開場上、獲得【防禦】。【KO時】抽1張卡片。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-089",
+    "variant_id": "OP13-089_p2",
+    "name": "托普曼・沃裘利聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "天龍人",
+      "五老星"
+    ],
+    "effect": "若自己廢棄區有7張以上卡片時，這張角色卡不會因對手的效果而離開場上、獲得【防禦】。【KO時】抽1張卡片。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-090",
+    "variant_id": "OP13-090",
+    "name": "哈克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "-",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-091",
+    "variant_id": "OP13-091",
+    "name": "馬卡司・馬茲聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "天龍人",
+      "五老星"
+    ],
+    "effect": "若自己廢棄區有7張以上卡片時，這張角色卡不會因對手的效果而離開場上、獲得【防禦】。【登場時】可以廢棄1張自己的手牌：KO最多1張對手原本費用5以下的角色卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-091",
+    "variant_id": "OP13-091_p1",
+    "name": "馬卡司・馬茲聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "天龍人",
+      "五老星"
+    ],
+    "effect": "若自己廢棄區有7張以上卡片時，這張角色卡不會因對手的效果而離開場上、獲得【防禦】。【登場時】可以廢棄1張自己的手牌：KO最多1張對手原本費用5以下的角色卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-091",
+    "variant_id": "OP13-091_p2",
+    "name": "馬卡司・馬茲聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "天龍人",
+      "五老星"
+    ],
+    "effect": "若自己廢棄區有7張以上卡片時，這張角色卡不會因對手的效果而離開場上、獲得【防禦】。【登場時】可以廢棄1張自己的手牌：KO最多1張對手原本費用5以下的角色卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-092",
+    "variant_id": "OP13-092",
+    "name": "繆斯卡爾特聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "天龍人"
+    ],
+    "effect": "【登場時】若自己的生命值卡在3張以下時，使最多1張自己廢棄區中費用1擁有《聖地馬力喬亞》特徵的舞台卡登場。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-093",
+    "variant_id": "OP13-093",
+    "name": "摩甘茲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "新聞記者"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】抽2張卡片，並廢棄2張自己的手牌。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-094",
+    "variant_id": "OP13-094",
+    "name": "尤克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "科學家"
+    ],
+    "effect": "【登場時】最多1張自己擁有《天龍人》特徵的角色卡，在這個回合，力量值+2000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-095",
+    "variant_id": "OP13-095",
+    "name": "羅斯瓦德聖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "天龍人"
+    ],
+    "effect": "【登場時】可以廢棄1張自己的手牌：若自己的角色卡只有擁有《天龍人》特徵的角色卡時，KO最多2張對手原本費用3以下的角色卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-096",
+    "variant_id": "OP13-096",
+    "name": "「五老星」在此!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "天龍人",
+      "五老星"
+    ],
+    "effect": "【主要】從自己的卡組上面查看3張卡片，公開最多1張除了「「五老星」在此!!!」以外擁有《天龍人》特徵的卡片，並加入手牌。之後，將其餘卡片放到廢棄區。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-097",
+    "variant_id": "OP13-097",
+    "name": "不可能永遠保持…世界的均衡",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "天龍人",
+      "五老星"
+    ],
+    "effect": "【主要】可將5張自己的咚‼卡置為休息狀態：若自己場上的角色卡只有擁有《天龍人》特徵的角色卡時，KO最多1張對手原本費用6以下的角色卡。【反擊】自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-098",
+    "variant_id": "OP13-098",
+    "name": "本來就…不存在吧…",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "天龍人",
+      "五老星"
+    ],
+    "effect": "【主要】可將1張自己的咚‼卡置為休息狀態：若自己的領航卡是「伊姆」時，KO最多1張對手費用7的舞台卡。【反擊】若自己的領航卡是「伊姆」時，最多1張自己的領航卡或角色卡，在這場對戰中，力量值+4000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-099",
+    "variant_id": "OP13-099",
+    "name": "虛位王座",
+    "category": "STAGE",
+    "life": null,
+    "cost": "7",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "聖地馬力喬亞"
+    ],
+    "effect": "【我方回合中】若自己廢棄區有19張以上卡片時，自己的領航卡，力量值+1000。【啟動主要】可將這張卡片和3張自己的咚‼卡置為休息狀態：使最多1張自己手牌中費用數值在自己場上的咚‼卡張數以下黑色擁有《五老星》特徵的角色卡登場。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-120",
+    "variant_id": "OP13-120_p1",
+    "name": "薩波",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "【防禦】【啟動主要】【每回合1次】最多1張自己的角色卡，在下一個對手回合結束前，費用+2。之後，附加最多1張休息狀態的咚‼卡在自己的領航卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-120",
+    "variant_id": "OP13-120_p2",
+    "name": "薩波",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "【防禦】【啟動主要】【每回合1次】最多1張自己的角色卡，在下一個對手回合結束前，費用+2。之後，附加最多1張休息狀態的咚‼卡在自己的領航卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-120",
+    "variant_id": "OP13-120_p3",
+    "name": "薩波",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "【防禦】【啟動主要】【每回合1次】最多1張自己的角色卡，在下一個對手回合結束前，費用+2。之後，附加最多1張休息狀態的咚‼卡在自己的領航卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-120",
+    "variant_id": "OP13-120_p4",
+    "name": "薩波",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "【防禦】【啟動主要】【每回合1次】最多1張自己的角色卡，在下一個對手回合結束前，費用+2。之後，附加最多1張休息狀態的咚‼卡在自己的領航卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-120",
+    "variant_id": "OP13-120",
+    "name": "薩波",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "【防禦】【啟動主要】【每回合1次】最多1張自己的角色卡，在下一個對手回合結束前，費用+2。之後，附加最多1張休息狀態的咚‼卡在自己的領航卡。",
+    "source": "傳承的意志【OP-13】"
+  }
+]

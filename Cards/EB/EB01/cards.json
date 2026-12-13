@@ -1,0 +1,1642 @@
+[
+  {
+    "card_id": "EB01-001",
+    "variant_id": "EB01-001",
+    "name": "光月御田",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "和之國",
+      "光月家"
+    ],
+    "effect": "規則上，我方《和之國》角色都獲得反擊+1000；咚!!×1攻擊時，若我方有費用5以上《和之國》角色，此領袖到下個我方回合開始前+1000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-001",
+    "variant_id": "EB01-001_p1",
+    "name": "光月御田(異圖卡)",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "和之國",
+      "光月家"
+    ],
+    "effect": "規則上，我方《和之國》角色都獲得反擊+1000；咚!!×1攻擊時，若我方有費用5以上《和之國》角色，此領袖到下個我方回合開始前+1000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-002",
+    "variant_id": "EB01-002",
+    "name": "以藏",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "2",
+    "features": [
+      "和之國",
+      "白鬍子海賊團"
+    ],
+    "effect": "登場可將1張休息咚!!附加到我方領袖或角色；每回合一次於對手攻擊時可棄1張手牌，若領袖有《和之國》或《白鬍子海賊團》特徵，使對手1張領袖或角色本回合-2000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-003",
+    "variant_id": "EB01-003",
+    "name": "基德&奇拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬/特",
+    "block": "2",
+    "features": [
+      "超新星",
+      "基德海賊團"
+    ],
+    "effect": "具有速攻；攻擊時若對手生命2張以下，此卡本回合+2000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-003",
+    "variant_id": "EB01-003_p1",
+    "name": "基德&奇拉(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬/特",
+    "block": "2",
+    "features": [
+      "超新星",
+      "基德海賊團"
+    ],
+    "effect": "具有速攻；攻擊時若對手生命2張以下，此卡本回合+2000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-004",
+    "variant_id": "EB01-004",
+    "name": "寇沙",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "2",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "攻擊時可使我方1張活動領袖本回合-5000，讓對手1張角色本回合-3000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-005",
+    "variant_id": "EB01-005",
+    "name": "多馬",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團旗下"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-006",
+    "variant_id": "EB01-006",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "草帽一行人"
+    ],
+    "effect": "具有防禦能力；咚!!×2攻擊時可使對手1張角色本回合-3000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-006",
+    "variant_id": "EB01-006_p1",
+    "name": "多尼多尼・喬巴(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "草帽一行人"
+    ],
+    "effect": "具有防禦能力；咚!!×2攻擊時可使對手1張角色本回合-3000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-006",
+    "variant_id": "EB01-006_p2",
+    "name": "多尼多尼・喬巴(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "草帽一行人"
+    ],
+    "effect": "具有防禦能力；咚!!×2攻擊時可使對手1張角色本回合-3000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-007",
+    "variant_id": "EB01-007",
+    "name": "大和",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "和之國"
+    ],
+    "effect": "每回合一次可將1張休息咚!!附加到我方領袖或角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-008",
+    "variant_id": "EB01-008",
+    "name": "小歐斯Jr.",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "巨人族",
+      "白鬍子海賊團旗下"
+    ],
+    "effect": "每回合一次，若此卡即將被效果KO，可棄1張手牌中的事件或舞台代替。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-009",
+    "variant_id": "EB01-009",
+    "name": "少囉唆！走吧！",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "磁鼓王國",
+      "草帽一行人"
+    ],
+    "effect": "反擊時查看牌組頂5張，可登場1張費用3以下《動物》角色，其餘放回牌組底。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-010",
+    "variant_id": "EB01-010",
+    "name": "你怎麼可能…打得贏我！",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "W7",
+      "草帽一行人"
+    ],
+    "effect": "反擊時KO對手1張原力量6000以下角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-011",
+    "variant_id": "EB01-011",
+    "name": "迷你梅利2號",
+    "category": "STAGE",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "主要階段可休息此舞台並將我方1張原力量1000角色放回牌組底，抽1張。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-012",
+    "variant_id": "EB01-012",
+    "name": "卡文迪許",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "超新星",
+      "貌美海賊團"
+    ],
+    "effect": "登場時或攻擊時，若領袖有《超新星》特徵且我方沒有其他卡文迪許，可將最多2張我方咚!!轉為活動。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-012",
+    "variant_id": "EB01-012_p1",
+    "name": "卡文迪許(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "超新星",
+      "貌美海賊團"
+    ],
+    "effect": "登場時或攻擊時，若領袖有《超新星》特徵且我方沒有其他卡文迪許，可將最多2張我方咚!!轉為活動。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-013",
+    "variant_id": "EB01-013",
+    "name": "光月日和",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "和之國",
+      "光月家"
+    ],
+    "effect": "主要階段可犧牲此卡，從手牌登場1張不同名、費用5以下《和之國》角色，然後抽1張。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-013",
+    "variant_id": "EB01-013_p1",
+    "name": "光月日和(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "和之國",
+      "光月家"
+    ],
+    "effect": "主要階段可犧牲此卡，從手牌登場1張不同名、費用5以下《和之國》角色，然後抽1張。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-014",
+    "variant_id": "EB01-014",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "FILM",
+      "草帽一行人"
+    ],
+    "effect": "咚!!×1；我方回合中，每有3張休息咚!!，此卡+1000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-015",
+    "variant_id": "EB01-015",
+    "name": "刮盤人・亞普",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "超新星",
+      "ONAIR海賊團"
+    ],
+    "effect": "登場時使對手1張費用2以下角色休息。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-016",
+    "variant_id": "EB01-016",
+    "name": "鬢豪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "和之國"
+    ],
+    "effect": "主要階段可休息此卡，KO對手1張休息且費用1以下角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-017",
+    "variant_id": "EB01-017",
+    "name": "布魯諾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "FILM",
+      "CP0"
+    ],
+    "effect": "具有防禦能力。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-018",
+    "variant_id": "EB01-018",
+    "name": "大山",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "和之國"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-019",
+    "variant_id": "EB01-019",
+    "name": "盾白線",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "反擊時我方領袖或角色永久+4000；再查看牌組頂3張，最多拿取1張《唐吉訶德海賊團》角色，其餘放回牌組底。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-020",
+    "variant_id": "EB01-020",
+    "name": "移植",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "主要階段若領袖有《超新星》特徵，可將我方1張角色返回手牌，再從手牌登場1張不同顏色且費用2以下角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-021",
+    "variant_id": "EB01-021",
+    "name": "般若拔",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "推進城"
+    ],
+    "effect": "我方回合結束時，可將我方1張費用2以上《推進城》角色返回手牌，追加1張活動咚!!。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-021",
+    "variant_id": "EB01-021_p1",
+    "name": "般若拔(異圖卡)",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "推進城"
+    ],
+    "effect": "我方回合結束時，可將我方1張費用2以上《推進城》角色返回手牌，追加1張活動咚!!。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-022",
+    "variant_id": "EB01-022",
+    "name": "雷電",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "推進城",
+      "革命軍"
+    ],
+    "effect": "我方回合結束時若手牌不多於2張，抽2張。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-022",
+    "variant_id": "EB01-022_p1",
+    "name": "雷電(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "推進城",
+      "革命軍"
+    ],
+    "effect": "我方回合結束時若手牌不多於2張，抽2張。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-023",
+    "variant_id": "EB01-023",
+    "name": "艾德華・衛伯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "王下七武海"
+    ],
+    "effect": "登場時抽1張。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-024",
+    "variant_id": "EB01-024",
+    "name": "哈姆雷特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "百獸海賊團",
+      "SMILE"
+    ],
+    "effect": "若手牌不多於4張，我方所有《SMILE》角色+1000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-025",
+    "variant_id": "EB01-025",
+    "name": "佛特黎克斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "百獸海賊團",
+      "SMILE"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-026",
+    "variant_id": "EB01-026",
+    "name": "貝雷特王子",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "射",
+    "block": "2",
+    "features": [
+      "推進城"
+    ],
+    "effect": "咚!!×1攻擊時，若手牌不多於1張，將對手1張費用3以下角色返回手牌。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-027",
+    "variant_id": "EB01-027",
+    "name": "Mr.1(達茲・波涅士)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "B・W"
+    ],
+    "effect": "若領袖有《B・W》特徵，廢棄區每有2張事件此卡+1000；登場抽2張並棄1張手牌。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-027",
+    "variant_id": "EB01-027_p1",
+    "name": "Mr.1(達茲・波涅士)(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "B・W"
+    ],
+    "effect": "若領袖有《B・W》特徵，廢棄區每有2張事件此卡+1000；登場抽2張並棄1張手牌。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-028",
+    "variant_id": "EB01-028",
+    "name": "橡膠拳王螺旋彈",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "推進城",
+      "草帽一行人"
+    ],
+    "effect": "反擊時若領袖有《推進城》特徵，我方領袖或角色永久+2000，並令對手將1張活動角色返回手牌。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-029",
+    "variant_id": "EB01-029",
+    "name": "抱歉，我要死了",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "東方藍",
+      "草帽一行人"
+    ],
+    "effect": "反擊時公開牌組頂卡；若其費用4以上，可將我方1張角色返回手牌，之後將公開卡放到牌組底。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-030",
+    "variant_id": "EB01-030",
+    "name": "羅格鎮",
+    "category": "STAGE",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "東方藍"
+    ],
+    "effect": "主要階段可將此舞台與1張手牌放回牌組底，抽2張。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-031",
+    "variant_id": "EB01-031",
+    "name": "卡莉法",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "W7",
+      "GC"
+    ],
+    "effect": "登場支付咚!!-1；若領袖有《W7》特徵，從廢棄區將最多2張費用4以下角色加入手牌。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-031",
+    "variant_id": "EB01-031_p1",
+    "name": "卡莉法(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "W7",
+      "GC"
+    ],
+    "effect": "登場支付咚!!-1；若領袖有《W7》特徵，從廢棄區將最多2張費用4以下角色加入手牌。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-032",
+    "variant_id": "EB01-032",
+    "name": "軍狼",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "推進城"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-033",
+    "variant_id": "EB01-033",
+    "name": "布魯諾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "W7"
+    ],
+    "effect": "登場支付咚!!-1；若領袖有《W7》特徵，可從手牌或廢棄區登場1張不同名、費用5的《W7》角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-034",
+    "variant_id": "EB01-034",
+    "name": "Miss星期三",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "B・W"
+    ],
+    "effect": "具有防禦能力；每回合一次於對手攻擊時支付咚!!-1，若領袖有《B・W》特徵，追加1張活動咚!!。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-034",
+    "variant_id": "EB01-034_p1",
+    "name": "Miss星期三(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "B・W"
+    ],
+    "effect": "具有防禦能力；每回合一次於對手攻擊時支付咚!!-1，若領袖有《B・W》特徵，追加1張活動咚!!。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-035",
+    "variant_id": "EB01-035",
+    "name": "Miss星期一",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "B・W"
+    ],
+    "effect": "若領袖有《B・W》特徵，登場使我方領袖或角色本回合+1000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-036",
+    "variant_id": "EB01-036",
+    "name": "米諾吉娃娃",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "推進城",
+      "獄卒獣"
+    ],
+    "effect": "具有速攻；若領袖有《推進城》特徵，被KO時追加1張休息咚!!。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-037",
+    "variant_id": "EB01-037",
+    "name": "Mr.9",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "B・W"
+    ],
+    "effect": "每回合一次於對手攻擊時支付咚!!-1，KO對手1張費用2以下角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-038",
+    "variant_id": "EB01-038",
+    "name": "人妖道",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "B・W"
+    ],
+    "effect": "反擊時支付咚!!-1；若領袖有《B・W》特徵，可將攻擊改為以我方所選角色為對象。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-039",
+    "variant_id": "EB01-039",
+    "name": "降三世引奈落",
+    "category": "EVENT",
+    "life": null,
+    "cost": "5",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "四皇",
+      "百獸海賊團"
+    ],
+    "effect": "主要階段支付咚!!-1，KO對手1張費用8以下角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-040",
+    "variant_id": "EB01-040",
+    "name": "居魯士",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑",
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "每回合一次可將生命頂卡翻為正面，KO對手1張費用0角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-040",
+    "variant_id": "EB01-040_p1",
+    "name": "居魯士(異圖卡)",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑",
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "每回合一次可將生命頂卡翻為正面，KO對手1張費用0角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-041",
+    "variant_id": "EB01-041",
+    "name": "可樂克斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "原羅傑海賊團"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-042",
+    "variant_id": "EB01-042",
+    "name": "史卡雷多",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "主要階段可犧牲此卡，從手牌登場1張不同名、費用3以下《多雷斯羅薩》角色，並使對手1張角色本回合費用-2。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-043",
+    "variant_id": "EB01-043",
+    "name": "斯帕達因",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "CP9"
+    ],
+    "effect": "登場時可將廢棄區3張含《CP》特徵的卡放回牌組底，從廢棄區以休息狀態登場1張不同名、費用4以下含《CP》特徵角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-044",
+    "variant_id": "EB01-044",
+    "name": "法古佛立德",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "CP9"
+    ],
+    "effect": "主要階段可休息此卡，使我方1張斯帕達姆本回合+3000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-045",
+    "variant_id": "EB01-045",
+    "name": "布魯克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "倫巴海賊團"
+    ],
+    "effect": "若對手場上有費用0角色，此卡登場回合獲得速攻。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-046",
+    "variant_id": "EB01-046",
+    "name": "布魯克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時或攻擊時可使對手1張角色本回合費用-1，之後KO對手1張費用0角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-046",
+    "variant_id": "EB01-046_p1",
+    "name": "布魯克(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時或攻擊時可使對手1張角色本回合費用-1，之後KO對手1張費用0角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-047",
+    "variant_id": "EB01-047",
+    "name": "拉布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "4000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物"
+    ],
+    "effect": "每回合一次，角色被KO時抽1張再棄1張手牌。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-048",
+    "variant_id": "EB01-048",
+    "name": "拉布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物"
+    ],
+    "effect": "主要階段可休息此卡，使對手1張角色本回合費用-4。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-048",
+    "variant_id": "EB01-048_p1",
+    "name": "拉布(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物"
+    ],
+    "effect": "主要階段可休息此卡，使對手1張角色本回合費用-4。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-049",
+    "variant_id": "EB01-049",
+    "name": "T彭恩",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "W7",
+      "海軍"
+    ],
+    "effect": "登場時KO對手1張費用2以下角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-049",
+    "variant_id": "EB01-049_p1",
+    "name": "T彭恩(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "W7",
+      "海軍"
+    ],
+    "effect": "登場時KO對手1張費用2以下角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-050",
+    "variant_id": "EB01-050",
+    "name": "我想活下去！",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "反擊時若我方廢棄區至少30張卡，將牌組頂卡加入生命頂。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-051",
+    "variant_id": "EB01-051",
+    "name": "指槍",
+    "category": "EVENT",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "CP9"
+    ],
+    "effect": "主要階段將牌組頂2張送入廢棄區，KO對手1張費用5以下角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-052",
+    "variant_id": "EB01-052",
+    "name": "碧歐菈",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "具有防禦能力；登場時選擇查看並重排對手全部生命，或將我方全部生命翻為背面。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-052",
+    "variant_id": "EB01-052_p1",
+    "name": "碧歐菈(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "具有防禦能力；登場時選擇查看並重排對手全部生命，或將我方全部生命翻為背面。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-053",
+    "variant_id": "EB01-053",
+    "name": "葛斯提諾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "科学者"
+    ],
+    "effect": "登場時將對手1張費用3以下角色正面朝上放到其生命區頂或底。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-054",
+    "variant_id": "EB01-054",
+    "name": "甘・福爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "空島"
+    ],
+    "effect": "具有防禦能力；登場時若對手生命不多於1張，KO對手1張費用3以下角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-055",
+    "variant_id": "EB01-055",
+    "name": "夏洛特・肯珀特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-056",
+    "variant_id": "EB01-056",
+    "name": "夏洛特・芙蘭佩",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "登場時可將我方生命頂卡或底卡加入手牌，然後抽1張。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-056",
+    "variant_id": "EB01-056_p1",
+    "name": "夏洛特・芙蘭佩(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "登場時可將我方生命頂卡或底卡加入手牌，然後抽1張。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-057",
+    "variant_id": "EB01-057",
+    "name": "白星",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "人魚族"
+    ],
+    "effect": "具有防禦能力；若被對手效果KO，將牌組頂卡加入生命頂。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-057",
+    "variant_id": "EB01-057_p1",
+    "name": "白星(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "人魚族"
+    ],
+    "effect": "具有防禦能力；若被對手效果KO，將牌組頂卡加入生命頂。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-058",
+    "variant_id": "EB01-058",
+    "name": "蒙布朗・庫力凱",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "猿山聯合軍"
+    ],
+    "effect": "咚!!×1；我方回合中若生命不多於2張，此卡+2000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-059",
+    "variant_id": "EB01-059",
+    "name": "雷迎",
+    "category": "EVENT",
+    "life": null,
+    "cost": "6",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "空島"
+    ],
+    "effect": "主要階段KO對手1張角色，之後將我方生命頂卡送入廢棄區，直到生命剩1張。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-060",
+    "variant_id": "EB01-060",
+    "name": "我乃神是也",
+    "category": "EVENT",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "空島"
+    ],
+    "effect": "主要階段從手牌或廢棄區登場1張費用7以下艾涅爾，之後將我方生命頂卡送入廢棄區，直到生命剩1張。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-061",
+    "variant_id": "EB01-061",
+    "name": "Mr.2・馮・克雷(班薩姆)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "前B・W"
+    ],
+    "effect": "登場時追加1張活動咚!!；攻擊時選擇對手1張角色，此卡本回合原本力量變為與其相同。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-061",
+    "variant_id": "EB01-061_p1",
+    "name": "Mr.2・馮・克雷(班薩姆)(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "前B・W"
+    ],
+    "effect": "登場時追加1張活動咚!!；攻擊時選擇對手1張角色，此卡本回合原本力量變為與其相同。",
+    "source": "回憶收藏【EB-01】"
+  }
+]

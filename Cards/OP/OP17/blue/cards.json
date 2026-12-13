@@ -1,0 +1,569 @@
+[
+  {
+    "card_id": "OP17-039",
+    "variant_id": "OP17-039",
+    "name": "洛克斯・Ｄ・吉貝克",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "【攻擊時】可以廢棄1張自己的手牌：公開1張自己卡組上面的卡片。若公開的卡片擁有包含『洛克斯海賊團』特徵時，抽2張卡片。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-039",
+    "variant_id": "OP17-039_p1",
+    "name": "洛克斯・Ｄ・吉貝克",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "【攻擊時】可以廢棄1張自己的手牌：公開1張自己卡組上面的卡片。若公開的卡片擁有包含『洛克斯海賊團』特徵時，抽2張卡片。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-040",
+    "variant_id": "OP17-040",
+    "name": "艾德華・紐蓋特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "【登場時】抽1張卡片。【每回合1次】自己擁有包含『洛克斯海賊團』特徵的領航卡攻擊時或遭受攻擊時，廢棄1張自己的手牌即可發動。自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-041",
+    "variant_id": "OP17-041",
+    "name": "王直",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "【防禦】【登場時】可以廢棄1張自己的手牌：將對手原本費用1的角色卡全數依持有者的任意順序放置在卡組下面。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-042",
+    "variant_id": "OP17-042",
+    "name": "海道",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "【防禦】【登場時】可以公開3張自己手牌中擁有包含『洛克斯海賊團』特徵的卡片：最多1張對手的角色卡，在這個回合，力量值-3000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-043",
+    "variant_id": "OP17-043",
+    "name": "剛椎",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "這張角色卡即將離開場上時，可以替換成廢棄2張自己的手牌。【登場時】自己的領航卡，在下一個對手回合結束前，原本的力量值變更成6000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-044",
+    "variant_id": "OP17-044",
+    "name": "約翰船長",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "若自己的領航卡擁有包含『洛克斯海賊團』特徵、這張角色卡在休息狀態時，對手只能攻擊角色卡「約翰船長」。【啟動主要】可將這張角色卡置為休息狀態：抽1張卡片，並廢棄1張自己的手牌。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-045",
+    "variant_id": "OP17-045",
+    "name": "凶",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "4000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "若自己的角色卡因對手的效果即將離開場上時，可以替換成廢棄2張自己的手牌。【登場時】抽1張卡片。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-045",
+    "variant_id": "OP17-045_p1",
+    "name": "凶",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "4000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "若自己的角色卡因對手的效果即將離開場上時，可以替換成廢棄2張自己的手牌。【登場時】抽1張卡片。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-046",
+    "variant_id": "OP17-046",
+    "name": "嘉蘭",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "1000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "亞馬遜百合",
+      "洛克斯海賊團"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】將最多1張費用5以下的角色卡，放置到持有者的卡組下面。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-046",
+    "variant_id": "OP17-046_p1",
+    "name": "嘉蘭",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "1000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "亞馬遜百合",
+      "洛克斯海賊團"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】將最多1張費用5以下的角色卡，放置到持有者的卡組下面。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-047",
+    "variant_id": "OP17-047",
+    "name": "獅鬼",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "FILM",
+      "推進城",
+      "金獅子海賊團"
+    ],
+    "effect": "【我方回合結束時】若自己的手牌在2張以下時，對手將1張自身的手牌放置在卡組下面。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-048",
+    "variant_id": "OP17-048",
+    "name": "獅鬼",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "【速攻：角色】【攻擊時】/【對方攻擊時】【每回合1次】可以廢棄1張自己手牌中擁有包含『洛克斯海賊團』特徵的卡片：最多1張對手的角色卡，在這個回合，力量值-3000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-048",
+    "variant_id": "OP17-048_p1",
+    "name": "獅鬼",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "【速攻：角色】【攻擊時】/【對方攻擊時】【每回合1次】可以廢棄1張自己手牌中擁有包含『洛克斯海賊團』特徵的卡片：最多1張對手的角色卡，在這個回合，力量值-3000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-049",
+    "variant_id": "OP17-049",
+    "name": "夏洛特・莉莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "【登場時】對手選擇下列其中一項。・抽2張卡片。・對手廢棄2張自身的手牌。【對方攻擊時】【每回合1次】可以廢棄1張自己的手牌：最多1張自己的領航卡或角色卡，在這場對戰中，力量值+1000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-049",
+    "variant_id": "OP17-049_p1",
+    "name": "夏洛特・莉莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "【登場時】對手選擇下列其中一項。・抽2張卡片。・對手廢棄2張自身的手牌。【對方攻擊時】【每回合1次】可以廢棄1張自己的手牌：最多1張自己的領航卡或角色卡，在這場對戰中，力量值+1000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-050",
+    "variant_id": "OP17-050",
+    "name": "蘇特羅慎",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看2張卡片，並任意變換排列順序放到卡組上面或下面。之後，抽1張卡片。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-051",
+    "variant_id": "OP17-051",
+    "name": "吉貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "魚人族",
+      "推進城",
+      "太陽海賊團"
+    ],
+    "effect": "-",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-052",
+    "variant_id": "OP17-052",
+    "name": "首領・馬龍",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "射",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "【登場時】將最多1張自己廢棄區中費用0藍色的事件卡，加入手牌。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-053",
+    "variant_id": "OP17-053",
+    "name": "巴貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "魚人族",
+      "洛克斯海賊團"
+    ],
+    "effect": "【KO時】對手將2張自身的手牌依任意順序放置在卡組下面。【啟動主要】【每回合1次】可以廢棄1張自己的手牌：這張角色卡，在這個回合，力量值+3000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-054",
+    "variant_id": "OP17-054",
+    "name": "白金漢絲媞希女士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "【登場時】最多1張對手原本費用6以下的角色卡，在下一個對手結束階段結束前，無法進行攻擊。【啟動主要】可將3張自己的咚‼卡和這張角色卡置為休息狀態：最多1張對手的角色卡，在下一個對手結束階段結束前，無法進行攻擊。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-054",
+    "variant_id": "OP17-054_p1",
+    "name": "白金漢絲媞希女士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "【登場時】最多1張對手原本費用6以下的角色卡，在下一個對手結束階段結束前，無法進行攻擊。【啟動主要】可將3張自己的咚‼卡和這張角色卡置為休息狀態：最多1張對手的角色卡，在下一個對手結束階段結束前，無法進行攻擊。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-055",
+    "variant_id": "OP17-055",
+    "name": "世上根本沒有永恆的權力!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "-",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "【主要】可將1張自己的咚‼卡置為休息狀態：最多1張自己的「洛克斯・D・吉貝克」，在這個回合，獲得【防禦不可】。【反擊】最多1張自己擁有包含『洛克斯海賊團』特徵的領航卡或角色卡，在這場對戰中，力量值+2000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-056",
+    "variant_id": "OP17-056",
+    "name": "洛克斯海賊團",
+    "category": "EVENT",
+    "life": null,
+    "cost": "-",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "【主要】可將5張自己的咚‼卡置為休息狀態：將最多1張費用6以下的角色卡放回持有者的手牌。【反擊】最多1張自己擁有包含『洛克斯海賊團』特徵的領航卡或角色卡，在這場對戰中，力量值+2000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-057",
+    "variant_id": "OP17-057",
+    "name": "蜂巢",
+    "category": "STAGE",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "【對方攻擊時】可將這張舞台卡置為休息狀態，並廢棄1張自己的手牌：最多1張自己擁有包含『洛克斯海賊團』特徵的領航卡或角色卡，在這場對戰中，力量值+1000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-118",
+    "variant_id": "OP17-118",
+    "name": "洛克斯・Ｄ・吉貝克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "X",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "若自己的角色卡只有未持有反擊的角色卡時，手牌中這張卡片持有反擊+2000。【登場時】抽1張卡片，並使最多2張自己手牌中卡片名稱不同擁有《洛克斯海賊團》特徵的卡片、費用合計在9以下登場。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-118",
+    "variant_id": "OP17-118_p1",
+    "name": "洛克斯・Ｄ・吉貝克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "X",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "若自己的角色卡只有未持有反擊的角色卡時，手牌中這張卡片持有反擊+2000。【登場時】抽1張卡片，並使最多2張自己手牌中卡片名稱不同擁有《洛克斯海賊團》特徵的卡片、費用合計在9以下登場。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-118",
+    "variant_id": "OP17-118_p2",
+    "name": "洛克斯・Ｄ・吉貝克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "X",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "若自己的角色卡只有未持有反擊的角色卡時，手牌中這張卡片持有反擊+2000。【登場時】抽1張卡片，並使最多2張自己手牌中卡片名稱不同擁有《洛克斯海賊團》特徵的卡片、費用合計在9以下登場。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  }
+]

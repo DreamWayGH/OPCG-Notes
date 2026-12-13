@@ -1,0 +1,1976 @@
+[
+  {
+    "card_id": "EB03-001",
+    "variant_id": "EB03-001_p2",
+    "name": "納菲魯塔利・薇薇",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "每回合一次可棄1張手牌代替我方原費用4以上角色被KO；休息此領袖可令對手角色-2000，並讓我方1張沒有攻擊時效果的角色本回合獲得速攻。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-001",
+    "variant_id": "EB05-001",
+    "name": "珠寶・波妮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "超新星",
+      "波妮海賊團"
+    ],
+    "effect": "若領袖有《超新星》特徵，登場抽2張並可從手牌登場最多2張力量2000以下角色；每回合一次可使對手力量6000以上領袖或角色-1000，持續至下一個對手回合結束。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-001",
+    "variant_id": "EB05-001_p1",
+    "name": "珠寶・波妮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "超新星",
+      "波妮海賊團"
+    ],
+    "effect": "若領袖有《超新星》特徵，登場抽2張並可從手牌登場最多2張力量2000以下角色；每回合一次可使對手力量6000以上領袖或角色-1000，持續至下一個對手回合結束。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-002",
+    "variant_id": "EB05-002",
+    "name": "朵爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "海軍"
+    ],
+    "effect": "登場查看牌組頂5張，最多拿取2張費用2以上的《海軍》卡，其餘放回牌組底；之後棄1張手牌。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-003",
+    "variant_id": "EB05-003",
+    "name": "帕西雅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "夏波帝群島"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-004",
+    "variant_id": "EB05-004",
+    "name": "BABY5",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "龐克哈薩特",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "登場時可公開手牌中的2張事件抽2張；被KO時可將手牌中1張力量6000以下角色以休息狀態登場。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-004",
+    "variant_id": "EB05-004_p1",
+    "name": "BABY5",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "龐克哈薩特",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "登場時可公開手牌中的2張事件抽2張；被KO時可將手牌中1張力量6000以下角色以休息狀態登場。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-005",
+    "variant_id": "EB05-005",
+    "name": "貝洛・蓓媞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "登場時最多3張我方《革命軍》且有觸發器的角色本回合+2000；主要階段可將此卡送入廢棄區，使對手1張角色本回合-2000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-006",
+    "variant_id": "EB05-006",
+    "name": "白金漢絲媞希女士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "每回合一次可將生命頂卡加入手牌，選擇使我方1張角色本回合+3000，或使對手1張角色本回合-4000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-006",
+    "variant_id": "EB05-006_p1",
+    "name": "白金漢絲媞希女士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "每回合一次可將生命頂卡加入手牌，選擇使我方1張角色本回合+3000，或使對手1張角色本回合-4000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-007",
+    "variant_id": "EB05-007",
+    "name": "莫內",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "1000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "龐克哈薩特",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "登場時可公開手牌中合計3張事件或《龐克哈薩特》卡來抽1張；我方回合結束時此卡+5000，持續至下一個對手回合結束。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-008",
+    "variant_id": "EB05-008",
+    "name": "魯夫…趁現在吧",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "主要階段可附加1張活動咚!!到領袖並公開手牌中2張紅色事件，使對手1張休息角色本回合-7000；反擊時若我方沒有費用5以上角色，可使我方領袖或角色永久+4000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-009",
+    "variant_id": "EB05-009",
+    "name": "陪我一起死吧!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "東方藍",
+      "草帽一行人"
+    ],
+    "effect": "主要階段使我方所有原力量4000以下角色+1000，持續至下一個對手回合結束；反擊時我方領袖永久+3000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-010",
+    "variant_id": "EB05-010",
+    "name": "妮可・羅賓",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "每回合一次，沒有防禦能力的我方知屬性角色被KO時，可將牌組頂卡加入生命頂；每回合一次可將我方1張力量6000以下知屬性角色轉為活動。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-010",
+    "variant_id": "EB05-010_p1",
+    "name": "妮可・羅賓",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "每回合一次，沒有防禦能力的我方知屬性角色被KO時，可將牌組頂卡加入生命頂；每回合一次可將我方1張力量6000以下知屬性角色轉為活動。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-010",
+    "variant_id": "EB05-010_p2",
+    "name": "妮可・羅賓",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "每回合一次，沒有防禦能力的我方知屬性角色被KO時，可將牌組頂卡加入生命頂；每回合一次可將我方1張力量6000以下知屬性角色轉為活動。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-011",
+    "variant_id": "EB05-011",
+    "name": "乙姬",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "若領袖是白星公主，可將生命區1張卡翻為背面，令對手1張費用5以下角色休息。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-012",
+    "variant_id": "EB05-012",
+    "name": "海咪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "登場時可令對手1張費用6以下角色休息。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-013",
+    "variant_id": "EB05-013",
+    "name": "雪莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "每回合一次於對手攻擊時可將1張咚!!轉為休息，使我方《魚人族》或《人魚族》領袖永久+2000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-014",
+    "variant_id": "EB05-014",
+    "name": "白星公主",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "X",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "登場查看牌組頂5張，最多拿取合計2張「梅卡洛」或《海王類》卡，其餘送入廢棄區；休息此卡可使我方1張力量6000以下《海王類》角色本回合獲得速攻。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-014",
+    "variant_id": "EB05-014_p1",
+    "name": "白星公主",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "X",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "登場查看牌組頂5張，最多拿取合計2張「梅卡洛」或《海王類》卡，其餘送入廢棄區；休息此卡可使我方1張力量6000以下《海王類》角色本回合獲得速攻。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-014",
+    "variant_id": "EB05-014_p2",
+    "name": "白星公主",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "X",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "登場查看牌組頂5張，最多拿取合計2張「梅卡洛」或《海王類》卡，其餘送入廢棄區；休息此卡可使我方1張力量6000以下《海王類》角色本回合獲得速攻。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-015",
+    "variant_id": "EB05-015",
+    "name": "達絲琪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "東方藍",
+      "海軍"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-016",
+    "variant_id": "EB05-016",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "我方回合登場時，可從手牌登場1張費用5以下的知屬性角色。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-016",
+    "variant_id": "EB05-016_p1",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "我方回合登場時，可從手牌登場1張費用5以下的知屬性角色。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-017",
+    "variant_id": "EB05-017",
+    "name": "魚咖啡廳舞者們",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "對手攻擊時可將1張咚!!轉為休息並犧牲此卡，使我方《魚人族》或《人魚族》領袖永久+4000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-018",
+    "variant_id": "EB05-018",
+    "name": "蕾貝卡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "登場時可使對手1張休息且費用6以下的角色，在下一個對手重整階段不能轉為活動。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-018",
+    "variant_id": "EB05-018_p1",
+    "name": "蕾貝卡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "登場時可使對手1張休息且費用6以下的角色，在下一個對手重整階段不能轉為活動。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-019",
+    "variant_id": "EB05-019",
+    "name": "我要開國!!我想跟你們一起戰鬥!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "反擊時可將我方1張卡轉為休息，使我方1張《和之國》領袖或角色永久+4000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-020",
+    "variant_id": "EB05-020",
+    "name": "我叫做白星!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "若我方領袖是白星公主，可將其轉為休息來抽2張。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-021",
+    "variant_id": "EB05-021",
+    "name": "亞爾麗塔",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "十字公會"
+    ],
+    "effect": "登場抽2張，並可從手牌登場1張費用8以下《十字公會》角色；之後本回合不能再登場角色。攻擊時可使對手1張角色本回合效果無效。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-021",
+    "variant_id": "EB05-021_p1",
+    "name": "亞爾麗塔",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "十字公會"
+    ],
+    "effect": "登場抽2張，並可從手牌登場1張費用8以下《十字公會》角色；之後本回合不能再登場角色。攻擊時可使對手1張角色本回合效果無效。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-022",
+    "variant_id": "EB05-022",
+    "name": "八爪子",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "魚人族",
+      "魚人島"
+    ],
+    "effect": "被KO時抽2張。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-023",
+    "variant_id": "EB05-023",
+    "name": "阿染",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "登場時可棄2張手牌中的事件來抽3張。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-024",
+    "variant_id": "EB05-024",
+    "name": "小莎蒂",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "推進城"
+    ],
+    "effect": "若領袖有《推進城》特徵，此卡獲得防禦能力且費用+2。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-025",
+    "variant_id": "EB05-025",
+    "name": "托米諾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "推進城"
+    ],
+    "effect": "登場查看牌組頂3張，最多拿取1張《推進城》卡，其餘依任意順序放到牌組底。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-026",
+    "variant_id": "EB05-026",
+    "name": "希娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "海軍"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-027",
+    "variant_id": "EB05-027",
+    "name": "雲雀",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "射",
+    "block": "5",
+    "features": [
+      "海軍",
+      "SWORD"
+    ],
+    "effect": "登場抽3張並棄2張手牌，之後可將1張費用2以下角色放回持有者牌組底。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-028",
+    "variant_id": "EB05-028",
+    "name": "波雅・漢考克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "推進城",
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "登場時若對手手牌至少9張，令對手棄掉4張手牌。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-028",
+    "variant_id": "EB05-028_p1",
+    "name": "波雅・漢考克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "推進城",
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "登場時若對手手牌至少9張，令對手棄掉4張手牌。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-029",
+    "variant_id": "EB05-029",
+    "name": "袷羽檻",
+    "category": "EVENT",
+    "life": null,
+    "cost": "5",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "海軍"
+    ],
+    "effect": "主要階段可棄1張手牌，使對手1張費用6以下角色本回合效果無效並返回持有者手牌。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-030",
+    "variant_id": "EB05-030",
+    "name": "大家要保重哦♡",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "東方藍",
+      "草帽一行人"
+    ],
+    "effect": "主要階段若領袖是娜美，可將1張費用5以下角色返回持有者手牌；反擊時抽1張並使我方領袖或角色本回合+1000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-031",
+    "variant_id": "EB05-031",
+    "name": "賓什莫克・麗珠",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "登場時可支付咚!!-1；若領袖有《賓什莫克家》特徵，將牌組頂10張送入廢棄區。主要階段可犧牲此卡；若對手場上有原力量8000以上角色，從咚!!牌組追加最多4張活動咚!!。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-032",
+    "variant_id": "EB05-032",
+    "name": "烏爾蒂",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "百獸海賊團"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-033",
+    "variant_id": "EB05-033",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時若領袖有《草帽一行人》特徵，且我方咚!!比對手少至少6張，抽3張、棄2張，再追加最多4張休息咚!!。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-034",
+    "variant_id": "EB05-034",
+    "name": "砂糖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "登場時支付咚!!-2；若我方場上至少7張咚!!，使對手1張角色本回合-4000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-034",
+    "variant_id": "EB05-034_p1",
+    "name": "砂糖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "登場時支付咚!!-2；若我方場上至少7張咚!!，使對手1張角色本回合-4000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-035",
+    "variant_id": "EB05-035",
+    "name": "史比托",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "SMILE",
+      "百獸海賊團"
+    ],
+    "effect": "登場時支付咚!!-1，查看牌組頂5張並最多拿取2張《SMILE》卡，其餘放回牌組底；再可從手牌登場最多2張力量5000以下《SMILE》角色。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-036",
+    "variant_id": "EB05-036",
+    "name": "阿鶴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "海軍"
+    ],
+    "effect": "若領袖有《海軍》特徵，登場抽1張並從咚!!牌組追加1張休息咚!!。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-037",
+    "variant_id": "EB05-037",
+    "name": "黑瑪麗亞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "百獸海賊團"
+    ],
+    "effect": "登場查看牌組頂3張，最多拿取1張《百獸海賊團》卡，其餘依任意順序放回牌組底。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-037",
+    "variant_id": "EB05-037_p1",
+    "name": "黑瑪麗亞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "百獸海賊團"
+    ],
+    "effect": "登場查看牌組頂3張，最多拿取1張《百獸海賊團》卡，其餘依任意順序放回牌組底。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-038",
+    "variant_id": "EB05-038",
+    "name": "露西安",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "粉紅先生之妻"
+    ],
+    "effect": "登場時可使我方1張「粉紅先生」本回合+3000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-039",
+    "variant_id": "EB05-039",
+    "name": "桃色毒箭",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "主要階段支付咚!!-1；若領袖有《賓什莫克家》特徵，使對手1張角色本回合-4000。反擊時支付咚!!-1，使我方領袖永久+4000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-040",
+    "variant_id": "EB05-040",
+    "name": "你需要我對吧!!?♡",
+    "category": "EVENT",
+    "life": null,
+    "cost": "-",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "主要階段支付咚!!-1；若領袖有《賓什莫克家》特徵，使對手1張角色本回合-4000。反擊時支付咚!!-1，使我方領袖永久+4000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-041",
+    "variant_id": "EB05-041",
+    "name": "可亞拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-042",
+    "variant_id": "EB05-042",
+    "name": "忍",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "登場抽2張，然後棄2張手牌。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-043",
+    "variant_id": "EB05-043",
+    "name": "培羅娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "被KO時選擇KO對手1張費用6以下角色，或將其轉為休息。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-043",
+    "variant_id": "EB05-043_p1",
+    "name": "培羅娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "被KO時選擇KO對手1張費用6以下角色，或將其轉為休息。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-044",
+    "variant_id": "EB05-044",
+    "name": "Miss父親節",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "射",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "登場時若領袖有《B・W》特徵且對手場上有費用0角色，對手領袖本回合-1000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-045",
+    "variant_id": "EB05-045",
+    "name": "Miss星期一",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "登場時KO我方1張《B・W》角色；被KO時查看牌組頂3張，最多拿取1張《B・W》卡，其餘送入廢棄區。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-046",
+    "variant_id": "EB05-046",
+    "name": "大和",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "若場上有對手原力量8000以上角色，此卡獲得防禦能力並+3000。對手攻擊時可棄1張手牌；若我方廢棄區至少10張卡，我方領袖本回合原力量視為7000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-046",
+    "variant_id": "EB05-046_p1",
+    "name": "大和",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "若場上有對手原力量8000以上角色，此卡獲得防禦能力並+3000。對手攻擊時可棄1張手牌；若我方廢棄區至少10張卡，我方領袖本回合原力量視為7000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-047",
+    "variant_id": "EB05-047",
+    "name": "雷普莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "巨人族",
+      "艾爾帕布"
+    ],
+    "effect": "此卡費用+12；登場時可棄1張手牌，使我方廢棄區1張費用2以下角色登場。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-048",
+    "variant_id": "EB05-048",
+    "name": "刺蝟炸彈",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "主要階段可將1張咚!!轉為休息並KO我方1張《B・W》角色，使對手所有費用0角色本回合不能發動防禦能力；反擊時我方領袖永久+3000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-049",
+    "variant_id": "EB05-049",
+    "name": "特大鬼魂",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "主要階段可KO我方1張《恐怖三桅帆船海賊團》角色，使對手1張角色本回合費用-3；反擊時可KO我方同特徵角色，使我方領袖或角色永久+4000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-050",
+    "variant_id": "EB05-050",
+    "name": "阿特拉斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "蛋頭",
+      "科學家"
+    ],
+    "effect": "登場查看牌組頂4張，最多拿取1張知屬性卡，其餘依任意順序放回牌組底。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-051",
+    "variant_id": "EB05-051",
+    "name": "阿比留",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "5",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "登場時可將對手1張角色轉為休息，其費用不得高於雙方生命區張數總和。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-052",
+    "variant_id": "EB05-052",
+    "name": "嘉蘭",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "亞馬遜百合",
+      "洛克斯海賊團"
+    ],
+    "effect": "我方受到傷害時，可將此卡送入廢棄區來代替承受該傷害。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-052",
+    "variant_id": "EB05-052_p1",
+    "name": "嘉蘭",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "亞馬遜百合",
+      "洛克斯海賊團"
+    ],
+    "effect": "我方受到傷害時，可將此卡送入廢棄區來代替承受該傷害。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-053",
+    "variant_id": "EB05-053",
+    "name": "夏洛特・普萊麗芮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "人魚族",
+      "魚人島",
+      "太陽海賊團"
+    ],
+    "effect": "每回合一次攻擊時，若對手至少9張手牌，可將我方1張手牌放到生命區頂。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-054",
+    "variant_id": "EB05-054",
+    "name": "夏洛特・布璃叡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-055",
+    "variant_id": "EB05-055",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "東方藍",
+      "草帽一行人"
+    ],
+    "effect": "我方回合登場時，若領袖是知屬性，將牌組頂卡加入生命區頂。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-055",
+    "variant_id": "EB05-055_p1",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "東方藍",
+      "草帽一行人"
+    ],
+    "effect": "我方回合登場時，若領袖是知屬性，將牌組頂卡加入生命區頂。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-055",
+    "variant_id": "EB05-055_p2",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "東方藍",
+      "草帽一行人"
+    ],
+    "effect": "我方回合登場時，若領袖是知屬性，將牌組頂卡加入生命區頂。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-055",
+    "variant_id": "EB05-055_p3",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "東方藍",
+      "草帽一行人"
+    ],
+    "effect": "我方回合登場時，若領袖是知屬性，將牌組頂卡加入生命區頂。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-056",
+    "variant_id": "EB05-056",
+    "name": "妮可・歐爾比雅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "歐哈拉"
+    ],
+    "effect": "登場時可棄1張有觸發器的手牌；若領袖是妮可・羅賓，抽2張。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-057",
+    "variant_id": "EB05-057",
+    "name": "虹子",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "東方藍"
+    ],
+    "effect": "每回合一次可將最多1張休息咚!!附加到我方特屬性或知屬性的領袖或角色。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-057",
+    "variant_id": "EB05-057_p1",
+    "name": "虹子",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "東方藍"
+    ],
+    "effect": "每回合一次可將最多1張休息咚!!附加到我方特屬性或知屬性的領袖或角色。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-058",
+    "variant_id": "EB05-058",
+    "name": "貝爾梅爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "5",
+    "features": [
+      "東方藍",
+      "前海軍"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-059",
+    "variant_id": "EB05-059",
+    "name": "夏洛特・普琳大人!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "主要階段抽1張；我方所有原力量4000且有《BIG MOM海賊團》特徵的角色，在下一個對手回合結束前不會被KO。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-060",
+    "variant_id": "EB05-060",
+    "name": "「莉莉絲」就拜託你們了!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "蛋頭",
+      "科學家"
+    ],
+    "effect": "主要階段可將我方1張費用5以上《蛋頭》角色送入廢棄區，將牌組頂卡放到生命區頂；反擊時可將生命頂卡翻為正面，使我方領袖或角色永久+4000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-061",
+    "variant_id": "EB05-061",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "每回合一次，若我方原力量6000以下角色即將因對手效果離場，可將生命頂卡加入手牌代替；登場時可從手牌登場1張費用2以下紅色角色。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-061",
+    "variant_id": "EB05-061_p1",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "每回合一次，若我方原力量6000以下角色即將因對手效果離場，可將生命頂卡加入手牌代替；登場時可從手牌登場1張費用2以下紅色角色。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "OP11-022",
+    "variant_id": "OP11-022_p2",
+    "name": "白星公主",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "此領袖不能攻擊；每回合一次可休息1張咚!!並將生命頂卡翻為正面，從手牌登場費用不高於我方咚!!數量的《海王類》角色或「梅卡洛」。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "OP11-041",
+    "variant_id": "OP11-041_p2",
+    "name": "娜美",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "我方回合每回合一次，生命卡離開時若手牌不多於7張可抽1張；咚!!×1、對手攻擊時每回合一次可棄1張手牌使此領袖本回合+2000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "OP13-100",
+    "variant_id": "OP13-100_p2",
+    "name": "珠寶・波妮",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "波妮海賊團"
+    ],
+    "effect": "我方回合每回合一次，有觸發器的我方角色登場時，可將最多2張休息咚!!附加到我方領袖或角色。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "OP14-041",
+    "variant_id": "OP14-041_p2",
+    "name": "波雅・漢考克",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "對手回合我方角色登場時抽1張；咚!!×1每回合一次，我方原力量至少5000且有《亞馬遜百合》或《九蛇海賊團》特徵的角色被KO時，可將對手生命頂卡加入其手牌。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "OP15-039",
+    "variant_id": "OP15-039_p3",
+    "name": "蕾貝卡",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "此領袖不能攻擊；主要階段可休息此領袖並將我方1張《多雷斯羅薩》角色返回手牌，從手牌登場1張費用3的同特徵角色。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-006",
+    "variant_id": "EB05-006_p2",
+    "name": "白金漢絲媞希女士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "每回合一次可將生命頂卡加入手牌，選擇使我方1張角色本回合+3000，或使對手1張角色本回合-4000。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-016",
+    "variant_id": "EB05-016_p2",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "我方回合登場時，可從手牌登場1張費用5以下的知屬性角色。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "EB05-031",
+    "variant_id": "EB05-031_p1",
+    "name": "賓什莫克・麗珠",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "登場時可支付咚!!-1；若領袖有《賓什莫克家》特徵，將牌組頂10張送入廢棄區。主要階段可犧牲此卡；若對手場上有原力量8000以上角色，從咚!!牌組追加最多4張活動咚!!。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "OP01-016",
+    "variant_id": "OP01-016_p9",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "X",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場查看牌組頂5張，最多拿取1張除娜美以外的《草帽一行人》卡，其餘依任意順序放回牌組底。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "OP14-033",
+    "variant_id": "OP14-033_p3",
+    "name": "培羅娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "西凱阿爾王國",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "登場時可使對手最多2張費用5以下角色直到下一個對手回合結束前不能休息；被KO時可休息我方1張卡，從手牌登場1張費用5以下綠色角色。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "OP17-081",
+    "variant_id": "OP17-081_p1",
+    "name": "桂樂茲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "巨人族",
+      "艾爾帕布",
+      "新巨兵海賊團"
+    ],
+    "effect": "若領袖有《艾爾帕布》特徵，此卡費用+12；登場時可棄1張手牌，將我方廢棄區1張非桂樂茲且費用8以下角色加入手牌。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "OP17-109",
+    "variant_id": "OP17-109_p1",
+    "name": "夏洛特・普琳",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "登場時可棄1張有觸發器的手牌來抽3張。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  },
+  {
+    "card_id": "ST17-004",
+    "variant_id": "ST17-004_p3",
+    "name": "波雅・漢考克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "此卡有防禦能力；登場查看牌組頂3張並任意排列回牌組頂或底，之後可將最多1張休息咚!!附加到我方《王下七武海》領袖或角色。",
+    "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
+  }
+]

@@ -1,0 +1,578 @@
+[
+  {
+    "card_id": "OP13-001",
+    "variant_id": "OP13-001",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【咚‼×1】【對方攻擊時】若自己活動狀態的咚‼卡在5張以下時，可將自己任意張數的咚‼卡置為休息狀態。每有1張休息狀態的咚‼卡，這張領航卡或最多1張擁有《草帽一行人》特徵的角色卡，在這場對戰中，力量值+2000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-001",
+    "variant_id": "OP13-001_p2",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【咚‼×1】【對方攻擊時】若自己活動狀態的咚‼卡在5張以下時，可將自己任意張數的咚‼卡置為休息狀態。每有1張休息狀態的咚‼卡，這張領航卡或最多1張擁有《草帽一行人》特徵的角色卡，在這場對戰中，力量值+2000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-002",
+    "variant_id": "OP13-002",
+    "name": "波特卡斯・D・艾斯",
+    "category": "LEADER",
+    "life": "3",
+    "cost": null,
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【對方攻擊時】【每回合1次】可以廢棄1張自己的手牌：最多1張對手的領航卡或角色卡，在這場對戰中，力量值-2000。【咚‼×1】【每回合1次】自己受到傷害時或自己原本力量值6000以上的角色卡遭到KO時，抽1張卡片。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-002",
+    "variant_id": "OP13-002_p1",
+    "name": "波特卡斯・D・艾斯",
+    "category": "LEADER",
+    "life": "3",
+    "cost": null,
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【對方攻擊時】【每回合1次】可以廢棄1張自己的手牌：最多1張對手的領航卡或角色卡，在這場對戰中，力量值-2000。【咚‼×1】【每回合1次】自己受到傷害時或自己原本力量值6000以上的角色卡遭到KO時，抽1張卡片。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-003",
+    "variant_id": "OP13-003",
+    "name": "哥爾・D・羅傑",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "海賊王",
+      "羅傑海賊團"
+    ],
+    "effect": "若自己場上有咚‼卡時，將1張在自己咚‼階段放置的咚‼卡附加在自己的領航卡。若自己場上的咚‼卡在9張以下時，這張領航卡的力量值-2000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-003",
+    "variant_id": "OP13-003_p1",
+    "name": "哥爾・D・羅傑",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "海賊王",
+      "羅傑海賊團"
+    ],
+    "effect": "若自己場上有咚‼卡時，將1張在自己咚‼階段放置的咚‼卡附加在自己的領航卡。若自己場上的咚‼卡在9張以下時，這張領航卡的力量值-2000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-004",
+    "variant_id": "OP13-004",
+    "name": "薩波",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "若自己的生命值卡在4張以上時，這張領航卡的力量值-1000。【咚‼×1】若場上有自己費用8以上的角色卡時，自己的領航卡和角色卡全數，力量值+1000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-004",
+    "variant_id": "OP13-004_p1",
+    "name": "薩波",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "若自己的生命值卡在4張以上時，這張領航卡的力量值-1000。【咚‼×1】若場上有自己費用8以上的角色卡時，自己的領航卡和角色卡全數，力量值+1000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-005",
+    "variant_id": "OP13-005",
+    "name": "雷電",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "【登場時】附加最多1張休息狀態的咚‼卡在自己的領航卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-006",
+    "variant_id": "OP13-006",
+    "name": "烏普・史拉布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "佛夏村"
+    ],
+    "effect": "【登場時】附加最多2張休息狀態的咚‼卡在1張自己的「蒙其・D・魯夫」。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-007",
+    "variant_id": "OP13-007",
+    "name": "艾斯＆薩波＆魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "哥雅王國"
+    ],
+    "effect": "【啟動主要】可以附加1張自己活動狀態的咚‼卡在1張自己的領航卡或角色卡，並將這張角色卡放置在廢棄區：最多1張對手的角色卡，在這個回合，力量值-3000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-007",
+    "variant_id": "OP13-007_p1",
+    "name": "艾斯＆薩波＆魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "哥雅王國"
+    ],
+    "effect": "【啟動主要】可以附加1張自己活動狀態的咚‼卡在1張自己的領航卡或角色卡，並將這張角色卡放置在廢棄區：最多1張對手的角色卡，在這個回合，力量值-3000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-008",
+    "variant_id": "OP13-008",
+    "name": "艾波利歐・伊娃柯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "若自己擁有《革命軍》特徵的角色卡因對手的效果即將遭到KO時，可以替換成將這張角色卡放置在廢棄區。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-009",
+    "variant_id": "OP13-009",
+    "name": "卡莉・達坦",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "山賊"
+    ],
+    "effect": "若場上有除了這張卡片以外擁有《山賊》特徵的角色卡時，這張角色卡獲得【雙重攻擊】。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-010",
+    "variant_id": "OP13-010",
+    "name": "近海霸主",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "海王類",
+      "東方藍"
+    ],
+    "effect": "-",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-011",
+    "variant_id": "OP13-011",
+    "name": "納菲魯塔利・寇布拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "-",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-012",
+    "variant_id": "OP13-012",
+    "name": "納菲魯塔利・薇薇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看4張卡片，公開最多1張費用2以上、擁有《阿拉巴斯坦王國》或《草帽一行人》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-013",
+    "variant_id": "OP13-013",
+    "name": "西格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "3000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "山賊"
+    ],
+    "effect": "【登場時】KO最多1張對手力量值0以下的角色卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-014",
+    "variant_id": "OP13-014",
+    "name": "波特卡斯・D・露珠",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "巴鐵利拉"
+    ],
+    "effect": "-",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-015",
+    "variant_id": "OP13-015",
+    "name": "瑪姬",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "佛夏村"
+    ],
+    "effect": "【啟動主要】可將這張角色卡置為休息狀態：最多1張自己的「蒙其・D・魯夫」，在這個回合，力量值+2000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-016",
+    "variant_id": "OP13-016",
+    "name": "蒙其・D・卡普",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【登場時】若自己的領航卡是「薩波」或「波特卡斯・D・艾斯」或「蒙其・D・魯夫」時，從自己的卡組上面查看4張卡片，公開最多1張費用3以上的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-016",
+    "variant_id": "OP13-016_p1",
+    "name": "蒙其・D・卡普",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【登場時】若自己的領航卡是「薩波」或「波特卡斯・D・艾斯」或「蒙其・D・魯夫」時，從自己的卡組上面查看4張卡片，公開最多1張費用3以上的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-017",
+    "variant_id": "OP13-017",
+    "name": "蒙其・D・多拉格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "【每回合1次】若自己擁有《革命軍》特徵的角色卡因對手的效果即將離開場上時，可以替換成這張角色卡，在這個回合，力量值-2000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-018",
+    "variant_id": "OP13-018",
+    "name": "瓦波爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "邪惡黑組織磁鼓王國"
+    ],
+    "effect": "-",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-019",
+    "variant_id": "OP13-019",
+    "name": "「火焰」說無法原諒你!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "【主要】可將4張自己的咚‼卡置為休息狀態：最多1張對手的角色卡，在這個回合，力量值-3000。之後，KO最多1張對手力量值3000以下的角色卡。【反擊】自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-020",
+    "variant_id": "OP13-020",
+    "name": "拳・骨・隕石",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "海軍"
+    ],
+    "effect": "【主要】最多1張對手的角色卡，在這個回合，力量值-5000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-021",
+    "variant_id": "OP13-021",
+    "name": "橡膠槍亂打",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【主要】附加最多1張休息狀態的咚‼卡在1張自己的「蒙其・D・魯夫」。之後，最多1張對手的角色卡，在這個回合，力量值-2000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-022",
+    "variant_id": "OP13-022",
+    "name": "佛夏村",
+    "category": "STAGE",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "佛夏村"
+    ],
+    "effect": "【啟動主要】可將這張舞台卡置為休息狀態：最多1張自己的原本力量值2000以下的角色卡，在這個回合，力量值+1000。",
+    "source": "傳承的意志【OP-13】"
+  }
+]

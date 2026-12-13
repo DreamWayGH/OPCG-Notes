@@ -1,0 +1,580 @@
+[
+  {
+    "card_id": "OP14-041",
+    "variant_id": "OP14-041",
+    "name": "波雅・漢考克",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "【對方回合中】自己的角色卡登場時，抽1張卡片。【咚‼×1】【每回合1次】自己原本力量值5000以上、擁有《亞馬遜百合》或《九蛇海賊團》特徵的角色卡遭到KO時，將最多1張對手生命值區上面的卡片加入持有者的手牌。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-041",
+    "variant_id": "OP14-041_p1",
+    "name": "波雅・漢考克",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "【對方回合中】自己的角色卡登場時，抽1張卡片。【咚‼×1】【每回合1次】自己原本力量值5000以上、擁有《亞馬遜百合》或《九蛇海賊團》特徵的角色卡遭到KO時，將最多1張對手生命值區上面的卡片加入持有者的手牌。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-080",
+    "variant_id": "OP14-080",
+    "name": "月光・摩利亞",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】可以KO1張自己擁有《恐怖三桅帆船海賊團》特徵的角色卡：自己的領航卡和角色卡全數，在這個回合，力量值+1000。【攻擊時】可以廢棄3張自己的手牌：將最多1張自己卡組上面的卡片加入生命值區上面。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-080",
+    "variant_id": "OP14-080_p1",
+    "name": "月光・摩利亞",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】可以KO1張自己擁有《恐怖三桅帆船海賊團》特徵的角色卡：自己的領航卡和角色卡全數，在這個回合，力量值+1000。【攻擊時】可以廢棄3張自己的手牌：將最多1張自己卡組上面的卡片加入生命值區上面。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-100",
+    "variant_id": "OP14-100",
+    "name": "阿布薩羅姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【KO時】從自己的卡組上面查看3張卡片，公開最多1張擁有《恐怖三桅帆船海賊團》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-101",
+    "variant_id": "OP14-101",
+    "name": "歐斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "10000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "巨人族",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "-",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-102",
+    "variant_id": "OP14-102",
+    "name": "庫馬希",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "-",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-103",
+    "variant_id": "OP14-103",
+    "name": "嘉蘭(紐婆婆)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "亞馬遜百合"
+    ],
+    "effect": "【登場時】可將1張自己生命值區上面或下面的卡片加入手牌：將最多1張自己的手牌加入生命值區上面。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-104",
+    "variant_id": "OP14-104",
+    "name": "月光・摩利亞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【登場時】將最多1張自己廢棄區中費用4以下擁有《恐怖三桅帆船海賊團》特徵的角色卡，以正面朝上加入生命值區上面或使其登場。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-104",
+    "variant_id": "OP14-104_p1",
+    "name": "月光・摩利亞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【登場時】將最多1張自己廢棄區中費用4以下擁有《恐怖三桅帆船海賊團》特徵的角色卡，以正面朝上加入生命值區上面或使其登場。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-105",
+    "variant_id": "OP14-105",
+    "name": "蛇髮魔女三姐妹",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬/特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】可以公開3張自己手牌中擁有《亞馬遜百合》或《九蛇海賊團》特徵的卡片：附加最多各1張休息狀態的咚‼卡在自己的領航卡和自己全數的角色卡。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-106",
+    "variant_id": "OP14-106",
+    "name": "薩洛梅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "動物",
+      "亞馬遜百合"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-107",
+    "variant_id": "OP14-107",
+    "name": "夏克雅克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "亞馬遜百合"
+    ],
+    "effect": "【登場時】若對手的生命值卡在3張以下時，抽2張卡片，並廢棄2張自己的手牌。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-108",
+    "variant_id": "OP14-108",
+    "name": "席爾巴斯・雷利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "前羅傑海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡有多種顏色、對手的生命值卡在3張以下時，KO最多1張對手原本力量值7000以下的角色卡。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-109",
+    "variant_id": "OP14-109",
+    "name": "維多莉亞・辛朵莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【防禦】",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-110",
+    "variant_id": "OP14-110",
+    "name": "赫古巴庫醫生",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【KO時】使最多1張自己廢棄區中除了「赫古巴庫醫生」以外費用4以下持有【觸發器】的角色卡登場。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-111",
+    "variant_id": "OP14-111",
+    "name": "培羅娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【登場時】/【KO時】最多1張對手費用6以下的角色卡，在下一個對手結束階段結束前，無法進行攻擊。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-111",
+    "variant_id": "OP14-111_p1",
+    "name": "培羅娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【登場時】/【KO時】最多1張對手費用6以下的角色卡，在下一個對手結束階段結束前，無法進行攻擊。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-112",
+    "variant_id": "OP14-112",
+    "name": "波雅・漢考克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《王下七武海》特徵時，將最多1張自己卡組上面的卡片加入生命值區上面。之後，將最多1張對手生命值區上面的卡片加入持有者的手牌。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-112",
+    "variant_id": "OP14-112_p1",
+    "name": "波雅・漢考克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《王下七武海》特徵時，將最多1張自己卡組上面的卡片加入生命值區上面。之後，將最多1張對手生命值區上面的卡片加入持有者的手牌。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-113",
+    "variant_id": "OP14-113",
+    "name": "雛菊",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "亞馬遜百合"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張擁有《亞馬遜百合》或《九蛇海賊團》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面，並廢棄1張自己的手牌。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-114",
+    "variant_id": "OP14-114",
+    "name": "蘭",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "九蛇海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】附加最多1張休息狀態的咚‼卡在1張自己擁有《九蛇海賊團》特徵的領航卡或角色卡。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-115",
+    "variant_id": "OP14-115",
+    "name": "龍膽",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "九蛇海賊團"
+    ],
+    "effect": "【對方回合中】【KO時】將最多1張自己卡組上面的卡片加入生命值區上面。之後，自己將受到1傷害。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-116",
+    "variant_id": "OP14-116",
+    "name": "火焰蛇神",
+    "category": "EVENT",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "九蛇海賊團"
+    ],
+    "effect": "【反擊】最多1張自己的領航卡或角色卡，在這場對戰中，力量值+2000。之後，使最多1張自己手牌中費用4以下擁有《亞馬遜百合》或《九蛇海賊團》特徵的角色卡登場。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-117",
+    "variant_id": "OP14-117",
+    "name": "飛散蝙蝠",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【反擊】最多1張自己擁有《恐怖三桅帆船海賊團》特徵的領航卡或角色卡，在這場對戰中，力量值+3000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-118",
+    "variant_id": "OP14-118",
+    "name": "本宮…好害怕哦♡",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "【反擊】若自己的生命值卡在2張以下時，最多1張對手活動狀態的角色卡，在這個回合，無法進行攻擊。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-118",
+    "variant_id": "OP14-118_p1",
+    "name": "本宮…好害怕哦♡",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "【反擊】若自己的生命值卡在2張以下時，最多1張對手活動狀態的角色卡，在這個回合，無法進行攻擊。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-112",
+    "variant_id": "OP14-112_p2",
+    "name": "波雅・漢考克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《王下七武海》特徵時，將最多1張自己卡組上面的卡片加入生命值區上面。之後，將最多1張對手生命值區上面的卡片加入持有者的手牌。",
+    "source": "蒼海的七傑【OP-14】"
+  }
+]

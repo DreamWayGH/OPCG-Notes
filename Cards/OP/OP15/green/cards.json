@@ -1,0 +1,463 @@
+[
+  {
+    "card_id": "OP15-001",
+    "variant_id": "OP15-001",
+    "name": "克利克",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "東方藍",
+      "克利克海賊團"
+    ],
+    "effect": "【咚‼×1】【對方回合中】若自己的角色卡只有擁有《東方藍》特徵的角色卡時，對手的角色卡全數力量值-2000。【啟動主要】【每回合1次】將最多1張對手已附加2張以上咚‼卡的角色卡置為休息狀態。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-001",
+    "variant_id": "OP15-001_p1",
+    "name": "克利克",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "東方藍",
+      "克利克海賊團"
+    ],
+    "effect": "【咚‼×1】【對方回合中】若自己的角色卡只有擁有《東方藍》特徵的角色卡時，對手的角色卡全數力量值-2000。【啟動主要】【每回合1次】將最多1張對手已附加2張以上咚‼卡的角色卡置為休息狀態。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-022",
+    "variant_id": "OP15-022",
+    "name": "布魯克",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "在規則上，即使自己的卡組0張卡片，也不會輸掉遊戲，而是在卡組剩下0張卡片的回合結束時，輸掉遊戲。【啟動主要】【每回合1次】將4張自己卡組上面的卡片放置在廢棄區。之後，若自己的卡組0張卡片時，將最多1張自己的角色卡置為活動狀態。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-022",
+    "variant_id": "OP15-022_p1",
+    "name": "布魯克",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "在規則上，即使自己的卡組0張卡片，也不會輸掉遊戲，而是在卡組剩下0張卡片的回合結束時，輸掉遊戲。【啟動主要】【每回合1次】將4張自己卡組上面的卡片放置在廢棄區。之後，若自己的卡組0張卡片時，將最多1張自己的角色卡置為活動狀態。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-023",
+    "variant_id": "OP15-023",
+    "name": "惡龍",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "東方藍",
+      "惡龍海賊團"
+    ],
+    "effect": "【KO時】最多2張對手休息狀態的卡片，在下一個對手的重整階段無法為活動狀態。【啟動主要】【每回合1次】可以附加1張對手休息狀態的咚‼卡在1張對手的角色卡：附加最多1張持有者費用區的咚‼卡在1張領航卡或角色卡。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-024",
+    "variant_id": "OP15-024",
+    "name": "騙人布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【對方回合中】這張角色卡不會因對手的領航卡和角色卡效果置為休息狀態、獲得【防禦】。【KO時】將最多1張對手的領航卡或費用7以下的角色卡置為休息狀態。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-025",
+    "variant_id": "OP15-025",
+    "name": "克洛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "東方藍",
+      "黑貓海賊團"
+    ],
+    "effect": "【防禦】【登場時】附加最多2張對手費用區的咚‼卡在1張對手的角色卡。之後，這回合結束時，最多1張對手已附加3張以上咚‼卡休息狀態的角色卡，在下一個對手的重整階段無法為活動狀態。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-025",
+    "variant_id": "OP15-025_p1",
+    "name": "克洛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "東方藍",
+      "黑貓海賊團"
+    ],
+    "effect": "【防禦】【登場時】附加最多2張對手費用區的咚‼卡在1張對手的角色卡。之後，這回合結束時，最多1張對手已附加3張以上咚‼卡休息狀態的角色卡，在下一個對手的重整階段無法為活動狀態。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-026",
+    "variant_id": "OP15-026",
+    "name": "傑克斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "東方藍",
+      "黑貓海賊團"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看3張卡片，公開最多1張擁有《東方藍》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。【啟動主要】可將這張角色卡放置在廢棄區：附加最多1張對手休息狀態的咚‼卡在1張對手的角色卡。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-027",
+    "variant_id": "OP15-027",
+    "name": "喬拉可爾・密佛格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "東方藍",
+      "王下七武海"
+    ],
+    "effect": "【登場時】將最多1張對手已附加咚‼卡的角色卡置為休息狀態。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-028",
+    "variant_id": "OP15-028",
+    "name": "貓人兄弟",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "東方藍",
+      "黑貓海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《東方藍》特徵時，附加最多1張對手費用區的咚‼卡在1張對手的角色卡。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-029",
+    "variant_id": "OP15-029",
+    "name": "巴索羅繆・大熊",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "革命軍"
+    ],
+    "effect": "【登場時】最多1張對手費用5以下的角色卡，在下一個對手結束階段結束前，無法置為休息狀態。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-030",
+    "variant_id": "OP15-030",
+    "name": "藍藏",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "-",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-031",
+    "variant_id": "OP15-031",
+    "name": "布林布林",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "東方藍",
+      "海軍"
+    ],
+    "effect": "【登場時】選擇最多1張對手休息狀態的角色卡。若選擇的角色卡費用與已附加在該角色卡的咚‼卡張數一樣時，KO該張角色卡。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-032",
+    "variant_id": "OP15-032",
+    "name": "布魯克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【登場時】將最多1張對手的卡片置為休息狀態。【啟動主要】可將這張角色卡放置在廢棄區：若自己的領航卡擁有《草帽一行人》特徵時，將最多1張自己原本費用8以下的角色卡置為活動狀態。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-032",
+    "variant_id": "OP15-032_p1",
+    "name": "布魯克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【登場時】將最多1張對手的卡片置為休息狀態。【啟動主要】可將這張角色卡放置在廢棄區：若自己的領航卡擁有《草帽一行人》特徵時，將最多1張自己原本費用8以下的角色卡置為活動狀態。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-033",
+    "variant_id": "OP15-033",
+    "name": "荷帝・瓊斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "魚人島",
+      "新魚人海賊團"
+    ],
+    "effect": "【登場時】將自己擁有《魚人族》特徵的領航卡置為活動狀態。之後，將1張自己生命值區上面的卡片加入手牌。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-034",
+    "variant_id": "OP15-034",
+    "name": "尤奇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "倫巴海賊團"
+    ],
+    "effect": "【我方回合中】【登場時】最多1張自己的「布魯克」，在這個回合，力量值+2000。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-035",
+    "variant_id": "OP15-035",
+    "name": "拉布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "動物"
+    ],
+    "effect": "若自己原本力量值7000以下的角色卡因對手的效果即將離開場上時，可以替換成將2張自己的卡片置為休息狀態。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-036",
+    "variant_id": "OP15-036",
+    "name": "龍馬",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "和之國",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【登場時】/【攻擊時】KO最多1張對手休息狀態費用4以下的角色卡。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-037",
+    "variant_id": "OP15-037",
+    "name": "是強是弱讓結果來決定",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "東方藍",
+      "克利克海賊團"
+    ],
+    "effect": "【主要】從自己的卡組上面查看5張卡片，公開最多1張除了「是強是弱讓結果來決定」以外擁有《東方藍》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-038",
+    "variant_id": "OP15-038",
+    "name": "這是命令 誰都不准違抗我!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "東方藍",
+      "克利克海賊團"
+    ],
+    "effect": "【主要】最多1張對手已附加2張以上咚‼卡休息狀態費用8以下的角色卡，在下一個對手的重整階段無法為活動狀態。【反擊】最多1張自己的「克利克」，在這場對戰中，力量值+4000。",
+    "source": "神之島的冒險【OP-15】"
+  }
+]

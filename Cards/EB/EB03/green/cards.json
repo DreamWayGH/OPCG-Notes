@@ -1,0 +1,306 @@
+[
+  {
+    "card_id": "EB03-012",
+    "variant_id": "EB03-012",
+    "name": "玉兒",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "和之國"
+    ],
+    "effect": "主要階段可將此卡轉為休息，使對手1張費用3以下《動物》或《SMILE》角色，或1張咚!!轉為休息。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-013",
+    "variant_id": "EB03-013",
+    "name": "凱洛特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "登場回合每回合一次，可KO對手1張休息且費用5以下角色；之後可從手牌登場1張「佐烏」。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-013",
+    "variant_id": "EB03-013_p1",
+    "name": "凱洛特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "登場回合每回合一次，可KO對手1張休息且費用5以下角色；之後可從手牌登場1張「佐烏」。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-014",
+    "variant_id": "EB03-014",
+    "name": "克伊娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "東方藍",
+      "西摩志基村"
+    ],
+    "effect": "主要階段可將此卡轉為休息，將最多2張休息咚!!附加到我方斬屬性領袖。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-015",
+    "variant_id": "EB03-015",
+    "name": "海咪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "主要階段可將此卡轉為休息，將1張休息咚!!附加到我方《魚人族》或《人魚族》領袖／角色，之後使對手1張費用2以下角色休息。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-016",
+    "variant_id": "EB03-016",
+    "name": "光月日和",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "和之國",
+      "光月家"
+    ],
+    "effect": "若領袖是光月御田，登場抽1張；主要階段可將此卡送入廢棄區，將1張休息咚!!附加到我方《和之國》領袖。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-017",
+    "variant_id": "EB03-017",
+    "name": "珠寶・波妮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "超新星",
+      "波妮海賊團"
+    ],
+    "effect": "若領袖有《超新星》特徵，登場時可將我方1張咚!!轉為活動；之後使對手1張費用8以下角色直到下一個對手回合結束前不能休息。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-018",
+    "variant_id": "EB03-018",
+    "name": "達絲琪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "海軍"
+    ],
+    "effect": "對手回合中不會被對手效果KO，並具有防禦能力；我方回合結束時可休息1張咚!!並棄1張手牌，將此卡轉為活動。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-018",
+    "variant_id": "EB03-018_p1",
+    "name": "達絲琪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "海軍"
+    ],
+    "effect": "對手回合中不會被對手效果KO，並具有防禦能力；我方回合結束時可休息1張咚!!並棄1張手牌，將此卡轉為活動。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-019",
+    "variant_id": "EB03-019",
+    "name": "萬妲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "具有防禦能力。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-020",
+    "variant_id": "EB03-020",
+    "name": "出現了!真是不服輸～",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "FILM"
+    ],
+    "effect": "反擊時我方1張領袖或角色永久+2000；若場上有至少2張《FILM》角色，該卡再永久+2000。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-061",
+    "variant_id": "EB03-061",
+    "name": "美音",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "FILM"
+    ],
+    "effect": "每回合一次，我方咚!!可轉為活動，之後使對手1張費用4以下角色或咚!!休息；我方回合結束時可休息1張咚!!，將我方1張《FILM》角色轉為活動。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-061",
+    "variant_id": "EB03-061_p1",
+    "name": "美音",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "FILM"
+    ],
+    "effect": "每回合一次，我方咚!!可轉為活動，之後使對手1張費用4以下角色或咚!!休息；我方回合結束時可休息1張咚!!，將我方1張《FILM》角色轉為活動。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-061",
+    "variant_id": "EB03-061_p2",
+    "name": "美音",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "FILM"
+    ],
+    "effect": "每回合一次，我方咚!!可轉為活動，之後使對手1張費用4以下角色或咚!!休息；我方回合結束時可休息1張咚!!，將我方1張《FILM》角色轉為活動。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-018",
+    "variant_id": "EB03-018_p2",
+    "name": "達絲琪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "海軍"
+    ],
+    "effect": "對手回合中不會被對手效果KO，並具有防禦能力；我方回合結束時可休息1張咚!!並棄1張手牌，將此卡轉為活動。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  }
+]

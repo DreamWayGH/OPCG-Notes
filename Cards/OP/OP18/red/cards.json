@@ -1,0 +1,480 @@
+[
+  {
+    "card_id": "OP18-001",
+    "variant_id": "OP18-001",
+    "name": "飛毛腿",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "動物",
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "自己擁有《動物》和《阿拉巴斯坦王國》兩種特徵的角色卡全數，獲得【速攻】、力量值+1000。【每回合1次】自己擁有《阿拉巴斯坦王國》特徵的角色卡遭到KO時，抽1張卡片。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-001",
+    "variant_id": "OP18-001_p1",
+    "name": "飛毛腿",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "動物",
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "自己擁有《動物》和《阿拉巴斯坦王國》兩種特徵的角色卡全數，獲得【速攻】、力量值+1000。【每回合1次】自己擁有《阿拉巴斯坦王國》特徵的角色卡遭到KO時，抽1張卡片。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-002",
+    "variant_id": "OP18-002",
+    "name": "尹卡蘭姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "5",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "【登場時】可以廢棄1張自己手牌中擁有《阿拉巴斯坦王國》特徵的卡片：抽2張卡片。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-003",
+    "variant_id": "OP18-003",
+    "name": "海貓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "動物",
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "-",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-004",
+    "variant_id": "OP18-004",
+    "name": "飛毛腿",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "動物",
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "依照這張角色卡的力量值，適用下列效果。・若5000以上時，這張角色卡獲得【速攻】。・若6000以上時，這張角色卡獲得【消失】。・若7000以上時，這張角色卡獲得【防禦不可】。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-004",
+    "variant_id": "OP18-004_p1",
+    "name": "飛毛腿",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "動物",
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "依照這張角色卡的力量值，適用下列效果。・若5000以上時，這張角色卡獲得【速攻】。・若6000以上時，這張角色卡獲得【消失】。・若7000以上時，這張角色卡獲得【防禦不可】。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-005",
+    "variant_id": "OP18-005",
+    "name": "功夫海牛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "動物",
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "【我方回合中】每有1張自己的「功夫海牛」，這張角色卡的力量值+1000。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-006",
+    "variant_id": "OP18-006",
+    "name": "寇沙",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "若場上有自己的「納菲魯塔利・薇薇」時，這張角色卡獲得【速攻】、力量值+1000。(這張卡片在登場的回合即可攻擊)",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-007",
+    "variant_id": "OP18-007",
+    "name": "斯摩格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "阿拉巴斯坦王國",
+      "海軍"
+    ],
+    "effect": "若自己的領航卡擁有《海軍》特徵時，這張角色卡獲得【消失】、力量值+1000。(若這張卡片造成傷害時，觸發器不會發動且該張卡片即放置到廢棄區)",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-008",
+    "variant_id": "OP18-008",
+    "name": "加卡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "若自己的領航卡擁有《阿拉巴斯坦王國》特徵時，這張角色卡獲得【速攻】。【登場時】可以廢棄1張自己手牌中力量值5000以下的角色卡：抽2張卡片，這張角色卡，在這個回合，獲得【消失】。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-009",
+    "variant_id": "OP18-009",
+    "name": "超級飛毛腿鴨部隊",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "動物",
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "【速攻】(這張卡片在登場的回合即可攻擊)【啟動主要】可將這張角色卡放置在廢棄區：若自己的場上有9張以上咚‼卡時，使最多1張自己手牌中的「飛毛腿」登場。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-010",
+    "variant_id": "OP18-010",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "動物",
+      "阿拉巴斯坦王國",
+      "草帽一行人"
+    ],
+    "effect": "【KO時】將最多1張自己廢棄區中力量值4000以下的角色卡，加入手牌。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-011",
+    "variant_id": "OP18-011",
+    "name": "納菲魯塔利・薇薇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "自己擁有《動物》和《阿拉巴斯坦王國》兩種特徵的角色卡全數，力量值+1000。【對方回合中】這張角色卡獲得【防禦】、力量值+6000。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-011",
+    "variant_id": "OP18-011_p1",
+    "name": "納菲魯塔利・薇薇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "自己擁有《動物》和《阿拉巴斯坦王國》兩種特徵的角色卡全數，力量值+1000。【對方回合中】這張角色卡獲得【防禦】、力量值+6000。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-012",
+    "variant_id": "OP18-012",
+    "name": "剪刀",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "動物",
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "【攻擊時】最多1張自己擁有《動物》和《阿拉巴斯坦王國》兩種特徵的角色卡，在這個回合，力量值+1000。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-013",
+    "variant_id": "OP18-013",
+    "name": "貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "若自己的領航卡擁有《阿拉巴斯坦王國》特徵時，這張角色卡獲得【速攻】。【登場時】可以廢棄1張自己手牌中力量值5000以下的角色卡：抽2張卡片，將最多1張對手原本力量值3000以下的角色卡放置在廢棄區。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-014",
+    "variant_id": "OP18-014",
+    "name": "波特卡斯・D・艾斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "阿拉巴斯坦王國",
+      "白鬍子海賊團"
+    ],
+    "effect": "【攻擊時】最多1張自己擁有《阿拉巴斯坦王國》特徵的角色卡，在這個回合，獲得【速攻】。(這張卡片在登場的回合即可攻擊)",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-015",
+    "variant_id": "OP18-015",
+    "name": "睫毛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "動物",
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "【對方攻擊時】可將這張角色卡放置在廢棄區：若自己的領航卡擁有《阿拉巴斯坦王國》特徵時，最多1張對手的領航卡或角色卡，在這個回合，力量值-3000。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-016",
+    "variant_id": "OP18-016",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "阿拉巴斯坦王國",
+      "草帽一行人"
+    ],
+    "effect": "【消失】【KO時】使最多1張自己手牌中力量值6000以下擁有《阿拉巴斯坦王國》特徵的角色卡登場。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-017",
+    "variant_id": "OP18-017",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "阿拉巴斯坦王國",
+      "草帽一行人"
+    ],
+    "effect": "【每回合1次】若自己擁有《阿拉巴斯坦王國》特徵的角色卡因對手的效果即將離開場上時，可以替換成自己的領航卡，在這個回合，力量值-2000。【攻擊時】最多1張自己擁有《阿拉巴斯坦王國》特徵的角色卡，在這個回合，獲得【速攻】。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-018",
+    "variant_id": "OP18-018",
+    "name": "走吧飛毛腿!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "【主要】自己擁有《阿拉巴斯坦王國》特徵的角色卡全數，在這個回合，力量值+1000。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-019",
+    "variant_id": "OP18-019",
+    "name": "呱～!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "動物",
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "【主要】若場上沒有自己原本力量值7000以上的角色卡時，最多1張對手的角色卡，在這個回合，力量值-3000。【反擊】自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "補充包 神的支配【OP-18】"
+  },
+  {
+    "card_id": "OP18-020",
+    "variant_id": "OP18-020",
+    "name": "請你們不要再打了!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "【反擊】可將自己的生命值卡全數加入手牌：若自己的領航卡是「納菲魯塔利・薇薇」時，對手的領航卡和角色卡全數，在這個回合，力量值-5000。",
+    "source": "補充包 神的支配【OP-18】"
+  }
+]

@@ -1,0 +1,326 @@
+[
+  {
+    "card_id": "EB01-040",
+    "variant_id": "EB01-040",
+    "name": "居魯士",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑",
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "每回合一次可將生命頂卡翻為正面，KO對手1張費用0角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-040",
+    "variant_id": "EB01-040_p1",
+    "name": "居魯士(異圖卡)",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑",
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "每回合一次可將生命頂卡翻為正面，KO對手1張費用0角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-041",
+    "variant_id": "EB01-041",
+    "name": "可樂克斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "原羅傑海賊團"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-042",
+    "variant_id": "EB01-042",
+    "name": "史卡雷多",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "主要階段可犧牲此卡，從手牌登場1張不同名、費用3以下《多雷斯羅薩》角色，並使對手1張角色本回合費用-2。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-043",
+    "variant_id": "EB01-043",
+    "name": "斯帕達因",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "CP9"
+    ],
+    "effect": "登場時可將廢棄區3張含《CP》特徵的卡放回牌組底，從廢棄區以休息狀態登場1張不同名、費用4以下含《CP》特徵角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-044",
+    "variant_id": "EB01-044",
+    "name": "法古佛立德",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "CP9"
+    ],
+    "effect": "主要階段可休息此卡，使我方1張斯帕達姆本回合+3000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-045",
+    "variant_id": "EB01-045",
+    "name": "布魯克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "倫巴海賊團"
+    ],
+    "effect": "若對手場上有費用0角色，此卡登場回合獲得速攻。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-046",
+    "variant_id": "EB01-046",
+    "name": "布魯克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時或攻擊時可使對手1張角色本回合費用-1，之後KO對手1張費用0角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-046",
+    "variant_id": "EB01-046_p1",
+    "name": "布魯克(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時或攻擊時可使對手1張角色本回合費用-1，之後KO對手1張費用0角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-047",
+    "variant_id": "EB01-047",
+    "name": "拉布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "4000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物"
+    ],
+    "effect": "每回合一次，角色被KO時抽1張再棄1張手牌。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-048",
+    "variant_id": "EB01-048",
+    "name": "拉布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物"
+    ],
+    "effect": "主要階段可休息此卡，使對手1張角色本回合費用-4。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-048",
+    "variant_id": "EB01-048_p1",
+    "name": "拉布(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物"
+    ],
+    "effect": "主要階段可休息此卡，使對手1張角色本回合費用-4。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-049",
+    "variant_id": "EB01-049",
+    "name": "T彭恩",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "W7",
+      "海軍"
+    ],
+    "effect": "登場時KO對手1張費用2以下角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-049",
+    "variant_id": "EB01-049_p1",
+    "name": "T彭恩(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "W7",
+      "海軍"
+    ],
+    "effect": "登場時KO對手1張費用2以下角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-050",
+    "variant_id": "EB01-050",
+    "name": "我想活下去！",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "反擊時若我方廢棄區至少30張卡，將牌組頂卡加入生命頂。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-051",
+    "variant_id": "EB01-051",
+    "name": "指槍",
+    "category": "EVENT",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "CP9"
+    ],
+    "effect": "主要階段將牌組頂2張送入廢棄區，KO對手1張費用5以下角色。",
+    "source": "回憶收藏【EB-01】"
+  }
+]

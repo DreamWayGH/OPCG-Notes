@@ -1,0 +1,328 @@
+[
+  {
+    "card_id": "EB03-001",
+    "variant_id": "EB03-001",
+    "name": "納菲魯塔利・薇薇",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "每回合一次，我方原費用4以上角色即將被KO時可棄1張手牌代替；休息此領袖可使對手1張角色本回合-2000，並讓我方1張沒有攻擊時效果的角色本回合獲得速攻。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-001",
+    "variant_id": "EB03-001_p1",
+    "name": "納菲魯塔利・薇薇",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "每回合一次，我方原費用4以上角色即將被KO時可棄1張手牌代替；休息此領袖可使對手1張角色本回合-2000，並讓我方1張沒有攻擊時效果的角色本回合獲得速攻。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-021",
+    "variant_id": "EB03-021",
+    "name": "亞爾麗塔",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "十字公會"
+    ],
+    "effect": "登場時可棄1張手牌，將對手最多1張原力量4000以下角色及最多1張原費用3以下角色放回持有者牌組底。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-022",
+    "variant_id": "EB03-022",
+    "name": "伊絲卡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "海軍"
+    ],
+    "effect": "具有防禦能力；登場時將對手1張費用4以下角色放回持有者牌組底。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-023",
+    "variant_id": "EB03-023",
+    "name": "可雅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "東方藍"
+    ],
+    "effect": "登場查看牌組頂5張，並任意排列後放回牌組頂或底。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-024",
+    "variant_id": "EB03-024",
+    "name": "納菲魯塔利・薇薇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "具有防禦能力；登場時可從手牌登場1張費用5以下《阿拉巴斯坦王國》或《草帽一行人》角色；之後本回合不能再登場角色。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-024",
+    "variant_id": "EB03-024_p1",
+    "name": "納菲魯塔利・薇薇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "具有防禦能力；登場時可從手牌登場1張費用5以下《阿拉巴斯坦王國》或《草帽一行人》角色；之後本回合不能再登場角色。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-025",
+    "variant_id": "EB03-025",
+    "name": "希娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "海軍"
+    ],
+    "effect": "登場時可棄1張手牌，將1張原力量6000的角色放回持有者手牌。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-025",
+    "variant_id": "EB03-025_p1",
+    "name": "希娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "海軍"
+    ],
+    "effect": "登場時可棄1張手牌，將1張原力量6000的角色放回持有者手牌。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-026",
+    "variant_id": "EB03-026",
+    "name": "波雅・漢考克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "登場時若對手至少5張手牌，令對手選1張手牌放到牌組底；每回合一次可將我方1張角色放回牌組，將各1張休息咚!!附加到我方領袖與1張角色。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-026",
+    "variant_id": "EB03-026_p1",
+    "name": "波雅・漢考克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "登場時若對手至少5張手牌，令對手選1張手牌放到牌組底；每回合一次可將我方1張角色放回牌組，將各1張休息咚!!附加到我方領袖與1張角色。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-027",
+    "variant_id": "EB03-027",
+    "name": "雛菊",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "亞馬遜百合"
+    ],
+    "effect": "登場時將對手1張原力量7000的角色放回持有者手牌。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-028",
+    "variant_id": "EB03-028",
+    "name": "小悠",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "東方藍"
+    ],
+    "effect": "登場時棄1張手牌；主要階段可將此卡送入廢棄區，若手牌不多於4張則抽2張。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-029",
+    "variant_id": "EB03-029",
+    "name": "無禮的傢伙‼給我退下‼",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "主要階段可休息我方4張咚!!；若領袖是波雅・漢考克，從手牌登場1張費用6以下《亞馬遜百合》或《九蛇海賊團》角色。反擊時漢考克永久+3000。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-024",
+    "variant_id": "EB03-024_p2",
+    "name": "納菲魯塔利・薇薇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "具有防禦能力；登場時可從手牌登場1張費用5以下《阿拉巴斯坦王國》或《草帽一行人》角色；之後本回合不能再登場角色。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-026",
+    "variant_id": "EB03-026_p2",
+    "name": "波雅・漢考克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "登場時若對手至少5張手牌，令對手選1張手牌放到牌組底；每回合一次可將我方1張角色放回牌組，將各1張休息咚!!附加到我方領袖與1張角色。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  }
+]

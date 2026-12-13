@@ -1,0 +1,586 @@
+[
+  {
+    "card_id": "OP17-058",
+    "variant_id": "OP17-058",
+    "name": "海道",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "四皇",
+      "百獸海賊團"
+    ],
+    "effect": "【攻擊時】/【對方攻擊時】【每回合1次】咚‼-1：最多1張對手的角色卡，在這個回合，力量值-2000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-058",
+    "variant_id": "OP17-058_p1",
+    "name": "海道",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "四皇",
+      "百獸海賊團"
+    ],
+    "effect": "【攻擊時】/【對方攻擊時】【每回合1次】咚‼-1：最多1張對手的角色卡，在這個回合，力量值-2000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-059",
+    "variant_id": "OP17-059",
+    "name": "荒卷",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "上將",
+      "海軍"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】咚‼-1：抽1張卡片，並KO最多2張對手費用2以下的角色卡。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-060",
+    "variant_id": "OP17-060",
+    "name": "烏爾蒂＆培濟萬",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "百獸海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《百獸海賊團》特徵時，從咚‼卡組追加最多1張活動狀態的咚‼卡。之後，KO最多1張對手力量值3000以下的角色卡。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-061",
+    "variant_id": "OP17-061",
+    "name": "招牌大將",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "11000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打/特",
+    "block": "5",
+    "features": [
+      "魚人族",
+      "百獸海賊團"
+    ],
+    "effect": "【登場時】咚‼-1：若自己的領航卡擁有《百獸海賊團》特徵時，將最多1張自己卡組上面的卡片加入生命值區上面。【啟動主要】可將這張角色卡放置在廢棄區：使最多1張自己手牌中的「KING」或「QUEEN」或「JACK」登場。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-061",
+    "variant_id": "OP17-061_p1",
+    "name": "招牌大將",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "11000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打/特",
+    "block": "5",
+    "features": [
+      "魚人族",
+      "百獸海賊團"
+    ],
+    "effect": "【登場時】咚‼-1：若自己的領航卡擁有《百獸海賊團》特徵時，將最多1張自己卡組上面的卡片加入生命值區上面。【啟動主要】可將這張角色卡放置在廢棄區：使最多1張自己手牌中的「KING」或「QUEEN」或「JACK」登場。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-062",
+    "variant_id": "OP17-062",
+    "name": "海道",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "X",
+    "features": [
+      "四皇",
+      "百獸海賊團"
+    ],
+    "effect": "【防禦】【我方回合中】【每回合1次】自己場上的咚‼卡被放回咚‼卡組時，從咚‼卡組追加最多1張活動狀態的咚‼卡。之後，將最多1張自己的咚‼卡置為活動狀態。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-062",
+    "variant_id": "OP17-062_p1",
+    "name": "海道",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "X",
+    "features": [
+      "四皇",
+      "百獸海賊團"
+    ],
+    "effect": "【防禦】【我方回合中】【每回合1次】自己場上的咚‼卡被放回咚‼卡組時，從咚‼卡組追加最多1張活動狀態的咚‼卡。之後，將最多1張自己的咚‼卡置為活動狀態。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-062",
+    "variant_id": "OP17-062_p2",
+    "name": "海道",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "X",
+    "features": [
+      "四皇",
+      "百獸海賊團"
+    ],
+    "effect": "【防禦】【我方回合中】【每回合1次】自己場上的咚‼卡被放回咚‼卡組時，從咚‼卡組追加最多1張活動狀態的咚‼卡。之後，將最多1張自己的咚‼卡置為活動狀態。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-062",
+    "variant_id": "OP17-062_p3",
+    "name": "海道",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "X",
+    "features": [
+      "四皇",
+      "百獸海賊團"
+    ],
+    "effect": "【防禦】【我方回合中】【每回合1次】自己場上的咚‼卡被放回咚‼卡組時，從咚‼卡組追加最多1張活動狀態的咚‼卡。之後，將最多1張自己的咚‼卡置為活動狀態。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-063",
+    "variant_id": "OP17-063",
+    "name": "海道",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "四皇",
+      "百獸海賊團"
+    ],
+    "effect": "自己手牌中未持有反擊的角色卡全數持有反擊+1000。【啟動主要】【每回合1次】咚‼-1：若是這張角色卡登場的回合時，最多1張對手費用6以下的角色卡，在這個回合，效果無效，並將其KO。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-063",
+    "variant_id": "OP17-063_p1",
+    "name": "海道",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "四皇",
+      "百獸海賊團"
+    ],
+    "effect": "自己手牌中未持有反擊的角色卡全數持有反擊+1000。【啟動主要】【每回合1次】咚‼-1：若是這張角色卡登場的回合時，最多1張對手費用6以下的角色卡，在這個回合，效果無效，並將其KO。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-064",
+    "variant_id": "OP17-064",
+    "name": "KING",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "明月族",
+      "百獸海賊團"
+    ],
+    "effect": "【防禦】【對方攻擊時】【每回合1次】可以廢棄1張自己的手牌：最多1張自己的領航卡或角色卡，在這場對戰中，力量值+2000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-065",
+    "variant_id": "OP17-065",
+    "name": "QUEEN",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "百獸海賊團"
+    ],
+    "effect": "【消失】【登場時】咚‼-1：抽1張卡片，最多2張對手費用5以下的角色卡，在下一個對手結束階段結束前，無法進行攻擊。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-066",
+    "variant_id": "OP17-066",
+    "name": "黑炭大蛇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "和之國",
+      "黑炭家"
+    ],
+    "effect": "【登場時】咚‼-1：若場上有自己費用10以上的角色卡時，抽2張卡片，並廢棄1張自己的手牌。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-067",
+    "variant_id": "OP17-067",
+    "name": "黑炭勘十郎",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "和之國",
+      "黑炭家"
+    ],
+    "effect": "【登場時】咚‼-1：若場上有自己費用10以上的角色卡時，將最多1張對手的角色卡置為休息狀態。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-068",
+    "variant_id": "OP17-068",
+    "name": "佐佐木",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "百獸海賊團"
+    ],
+    "effect": "【攻擊時】可以廢棄2張自己的手牌：若自己的領航卡擁有《百獸海賊團》特徵時，從咚‼卡組追加最多2張休息狀態的咚‼卡。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-069",
+    "variant_id": "OP17-069",
+    "name": "JACK",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "魚人族",
+      "百獸海賊團"
+    ],
+    "effect": "【速攻：角色】(這張卡片在登場的回合即可攻擊角色卡)【登場時】咚‼-1：若自己的領航卡擁有《百獸海賊團》特徵時，最多1張對手的角色卡，在這個回合，力量值-2000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-070",
+    "variant_id": "OP17-070",
+    "name": "刮盤人・亞普",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "ONAIR海賊團",
+      "百獸海賊團"
+    ],
+    "effect": "-",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-070",
+    "variant_id": "OP17-070_p1",
+    "name": "刮盤人・亞普",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "ONAIR海賊團",
+      "百獸海賊團"
+    ],
+    "effect": "-",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-071",
+    "variant_id": "OP17-071",
+    "name": "福茲胡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "百獸海賊團",
+      "前CP9"
+    ],
+    "effect": "【登場時】咚‼-1：KO最多2張對手費用2以下的角色卡。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-072",
+    "variant_id": "OP17-072",
+    "name": "黑瑪麗亞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "百獸海賊團"
+    ],
+    "effect": "【防禦】【對方攻擊時】【每回合1次】可以廢棄1張自己的手牌：最多1張自己的領航卡或角色卡，在這場對戰中，力量值+1000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-073",
+    "variant_id": "OP17-073",
+    "name": "巴吉魯・霍金斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "1000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "百獸海賊團",
+      "霍金斯海賊團"
+    ],
+    "effect": "【登場時】可以廢棄1張自己的手牌：若自己的領航卡擁有《百獸海賊團》特徵時，從咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-074",
+    "variant_id": "OP17-074",
+    "name": "大和",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-075",
+    "variant_id": "OP17-075",
+    "name": "X・多雷古",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "海軍",
+      "多雷古海賊團",
+      "百獸海賊團"
+    ],
+    "effect": "【登場時】咚‼-2：廢棄1張對手的手牌。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-076",
+    "variant_id": "OP17-076",
+    "name": "嗷囉囉囉囉…！酒完全醒了",
+    "category": "EVENT",
+    "life": null,
+    "cost": "-",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "四皇",
+      "百獸海賊團"
+    ],
+    "effect": "【反擊】可以廢棄1張自己的手牌：最多1張自己的領航卡或角色卡，在這場對戰中，力量值+3000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-077",
+    "variant_id": "OP17-077",
+    "name": "軍荼利龍盛軍",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "四皇",
+      "百獸海賊團"
+    ],
+    "effect": "【主要】可將3張自己的咚‼卡置為休息狀態，並廢棄2張自己的手牌：若自己的領航卡擁有《百獸海賊團》特徵時，從咚‼卡組追加最多3張休息狀態的咚‼卡。【反擊】咚‼-1：自己的領航卡，在這場對戰中，力量值+4000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-078",
+    "variant_id": "OP17-078",
+    "name": "酒龍八卦",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "四皇",
+      "百獸海賊團"
+    ],
+    "effect": "【主要】可將2張自己的咚‼卡置為休息狀態，並廢棄2張自己的手牌：若自己的領航卡擁有《百獸海賊團》特徵時，從咚‼卡組追加最多3張休息狀態的咚‼卡。【反擊】最多1張自己的領航卡或角色卡，在這場對戰中，力量值+4000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  }
+]

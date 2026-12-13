@@ -1,0 +1,246 @@
+[
+  {
+    "card_id": "EB03-030",
+    "variant_id": "EB03-030",
+    "name": "碧歐菈",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-031",
+    "variant_id": "EB03-031",
+    "name": "賓什莫克・麗珠",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "我方回合登場時支付咚!!-1；若領袖是香吉士，發動我方廢棄區1張費用7以下事件的主要效果。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-031",
+    "variant_id": "EB03-031_p1",
+    "name": "賓什莫克・麗珠",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "我方回合登場時支付咚!!-1；若領袖是香吉士，發動我方廢棄區1張費用7以下事件的主要效果。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-032",
+    "variant_id": "EB03-032",
+    "name": "夏洛特・芙蘭佩",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "我方回合登場時，使我方1張夏洛特・卡塔克利本回合+2000。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-033",
+    "variant_id": "EB03-033",
+    "name": "夏洛特・布璃叡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "對手回合每回合一次，我方咚!!因自身效果返回咚!!牌組時，若領袖有《BIG MOM海賊團》特徵，追加1張休息咚!!。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-034",
+    "variant_id": "EB03-034",
+    "name": "夏洛特・莉莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "登場抽1張並將1張手牌放到牌組頂，之後追加1張活動咚!!；被KO時支付咚!!-1，將牌組頂卡加入生命區頂。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-034",
+    "variant_id": "EB03-034_p1",
+    "name": "夏洛特・莉莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "洛克斯海賊團"
+    ],
+    "effect": "登場抽1張並將1張手牌放到牌組頂，之後追加1張活動咚!!；被KO時支付咚!!-1，將牌組頂卡加入生命區頂。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-035",
+    "variant_id": "EB03-035",
+    "name": "夏洛特・普琳",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "具有防禦能力；登場時若我方咚!!不多於對手，追加1張休息咚!!。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-036",
+    "variant_id": "EB03-036",
+    "name": "BABY5",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "登場時支付咚!!-1，KO對手最多2張原費用3以下角色。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-037",
+    "variant_id": "EB03-037",
+    "name": "莉姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "ODYSSEY"
+    ],
+    "effect": "登場時若我方至少7張咚!!，使我方所有《ODYSSEY》領袖與角色至下一個對手回合結束前+1000。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-038",
+    "variant_id": "EB03-038",
+    "name": "多謝招待♡",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "主要階段可休息1張咚!!；若我方咚!!不多於對手且我方角色均有《杰爾馬》特徵，追加最多2張休息咚!!。反擊時我方領袖永久+3000。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-031",
+    "variant_id": "EB03-031_p2",
+    "name": "賓什莫克・麗珠",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "我方回合登場時支付咚!!-1；若領袖是香吉士，發動我方廢棄區1張費用7以下事件的主要效果。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  }
+]

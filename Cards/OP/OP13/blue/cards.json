@@ -1,0 +1,590 @@
+[
+  {
+    "card_id": "OP13-002",
+    "variant_id": "OP13-002",
+    "name": "波特卡斯・D・艾斯",
+    "category": "LEADER",
+    "life": "3",
+    "cost": null,
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【對方攻擊時】【每回合1次】可以廢棄1張自己的手牌：最多1張對手的領航卡或角色卡，在這場對戰中，力量值-2000。【咚‼×1】【每回合1次】自己受到傷害時或自己原本力量值6000以上的角色卡遭到KO時，抽1張卡片。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-002",
+    "variant_id": "OP13-002_p1",
+    "name": "波特卡斯・D・艾斯",
+    "category": "LEADER",
+    "life": "3",
+    "cost": null,
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【對方攻擊時】【每回合1次】可以廢棄1張自己的手牌：最多1張對手的領航卡或角色卡，在這場對戰中，力量值-2000。【咚‼×1】【每回合1次】自己受到傷害時或自己原本力量值6000以上的角色卡遭到KO時，抽1張卡片。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-041",
+    "variant_id": "OP13-041",
+    "name": "以藏",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "和之國",
+      "白鬍子海賊團"
+    ],
+    "effect": "【登場時】抽2張卡片。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-042",
+    "variant_id": "OP13-042",
+    "name": "艾德華・紐蓋特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "四皇",
+      "白鬍子海賊團"
+    ],
+    "effect": "【防禦】【登場時】抽2張卡片，並廢棄1張自己的手牌。之後，附加最多各2張休息狀態的咚‼卡在自己的領航卡和1張自己的角色卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-042",
+    "variant_id": "OP13-042_p1",
+    "name": "艾德華・紐蓋特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "四皇",
+      "白鬍子海賊團"
+    ],
+    "effect": "【防禦】【登場時】抽2張卡片，並廢棄1張自己的手牌。之後，附加最多各2張休息狀態的咚‼卡在自己的領航卡和1張自己的角色卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-043",
+    "variant_id": "OP13-043",
+    "name": "玉兒",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "和之國"
+    ],
+    "effect": "【登場時】若自己的生命值卡在3張以下時，抽2張卡片，並廢棄1張自己的手牌。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-044",
+    "variant_id": "OP13-044",
+    "name": "克利耶爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【攻擊時】附加最多1張休息狀態的咚‼卡在1張自己擁有包含『白鬍子海賊團』特徵的領航卡或角色卡。【KO時】抽1張卡片。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-045",
+    "variant_id": "OP13-045",
+    "name": "哈爾達",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【攻擊時】若自己的手牌在4張以下時，抽1張卡片。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-046",
+    "variant_id": "OP13-046",
+    "name": "比斯塔",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【雙重攻擊】【每回合1次】若這張角色卡即將遭到KO或因對手的效果即將離開場上時，可以替換成廢棄1張自己手牌中擁有包含『白鬍子海賊團』特徵的卡片。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-047",
+    "variant_id": "OP13-047",
+    "name": "佛薩",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "若自己擁有包含『白鬍子海賊團』特徵的角色卡因對手的效果即將遭到KO時，可以替換成將這張角色卡放置在廢棄區。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-048",
+    "variant_id": "OP13-048",
+    "name": "布朗明哥",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "-",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-049",
+    "variant_id": "OP13-049",
+    "name": "布雷海姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "-",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-050",
+    "variant_id": "OP13-050",
+    "name": "波雅・桑塔索妮雅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "九蛇海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡是「波雅・漢考克」時，使最多1張自己手牌中費用3以下的「波雅・漢考克」登場。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-051",
+    "variant_id": "OP13-051",
+    "name": "波雅・漢考克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "【KO時】若自己的領航卡是「波雅・漢考克」或有多種顏色時，抽2張卡片。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-051",
+    "variant_id": "OP13-051_p1",
+    "name": "波雅・漢考克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "【KO時】若自己的領航卡是「波雅・漢考克」或有多種顏色時，抽2張卡片。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-052",
+    "variant_id": "OP13-052",
+    "name": "波雅・瑪莉哥德",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "九蛇海賊團"
+    ],
+    "effect": "【防禦】【登場時】若自己的領航卡是「波雅・漢考克」時，使最多1張自己手牌中費用6以下的「波雅・漢考克」登場。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-053",
+    "variant_id": "OP13-053",
+    "name": "馬歇爾・D・汀奇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【攻擊時】可將1張自己擁有包含『白鬍子海賊團』特徵的角色卡放置到廢棄區：抽1張卡片，這張角色卡，在這個回合，獲得【消失】。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-054",
+    "variant_id": "OP13-054",
+    "name": "大和",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "和之國"
+    ],
+    "effect": "【登場時】若自己的生命值卡在3張以下時，抽2張卡片。之後，附加最多1張休息狀態的咚‼卡在自己的領航卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-054",
+    "variant_id": "OP13-054_p1",
+    "name": "大和",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "和之國"
+    ],
+    "effect": "【登場時】若自己的生命值卡在3張以下時，抽2張卡片。之後，附加最多1張休息狀態的咚‼卡在自己的領航卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-055",
+    "variant_id": "OP13-055",
+    "name": "落葉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【攻擊時】若自己的手牌在4張以下時，自己擁有包含『白鬍子海賊團』特徵的角色卡全數，在這個回合，力量值+1000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-056",
+    "variant_id": "OP13-056",
+    "name": "小歐斯Jr.",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "巨人族",
+      "白鬍子海賊團旗下"
+    ],
+    "effect": "【攻擊時】若自己的領航卡擁有包含『白鬍子海賊團』特徵時，抽1張卡片。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-057",
+    "variant_id": "OP13-057",
+    "name": "屈服在「力量」之下，就沒有生為男人的意義了",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【主要】可將1張自己的咚‼卡置為休息狀態：若自己的生命值卡在1張以下時，在這個回合，自己的領航卡攻擊時，對手無法發動【防禦】。【反擊】自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-058",
+    "variant_id": "OP13-058",
+    "name": "鳳梨碎石",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "前白鬍子海賊團"
+    ],
+    "effect": "【主要】可將1張自己的咚‼卡置為休息狀態：將最多1張對手力量值3000以下的角色卡放置在持有者的卡組下面。【反擊】自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-059",
+    "variant_id": "OP13-059",
+    "name": "明亮龐克",
+    "category": "EVENT",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【主要】可將1張自己的角色卡放回持有者的手牌：將最多1張費用6以下的角色卡放回持有者的手牌。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-119",
+    "variant_id": "OP13-119_p1",
+    "name": "波特卡斯・D・艾斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "若自己的生命值卡在3張以下時，這張角色卡獲得【速攻】。【登場時】附加最多1張休息狀態的咚‼卡在自己的領航卡。之後，可將最多1張對手費用5以下的角色卡放回持有者的手牌。若有執行此動作時，對手使最多1張自身手牌中費用4以下的角色卡登場。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-119",
+    "variant_id": "OP13-119_p2",
+    "name": "波特卡斯・D・艾斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "若自己的生命值卡在3張以下時，這張角色卡獲得【速攻】。【登場時】附加最多1張休息狀態的咚‼卡在自己的領航卡。之後，可將最多1張對手費用5以下的角色卡放回持有者的手牌。若有執行此動作時，對手使最多1張自身手牌中費用4以下的角色卡登場。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-119",
+    "variant_id": "OP13-119_p3",
+    "name": "波特卡斯・D・艾斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "若自己的生命值卡在3張以下時，這張角色卡獲得【速攻】。【登場時】附加最多1張休息狀態的咚‼卡在自己的領航卡。之後，可將最多1張對手費用5以下的角色卡放回持有者的手牌。若有執行此動作時，對手使最多1張自身手牌中費用4以下的角色卡登場。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-119",
+    "variant_id": "OP13-119_p4",
+    "name": "波特卡斯・D・艾斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "若自己的生命值卡在3張以下時，這張角色卡獲得【速攻】。【登場時】附加最多1張休息狀態的咚‼卡在自己的領航卡。之後，可將最多1張對手費用5以下的角色卡放回持有者的手牌。若有執行此動作時，對手使最多1張自身手牌中費用4以下的角色卡登場。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-119",
+    "variant_id": "OP13-119",
+    "name": "波特卡斯・D・艾斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "若自己的生命值卡在3張以下時，這張角色卡獲得【速攻】。【登場時】附加最多1張休息狀態的咚‼卡在自己的領航卡。之後，可將最多1張對手費用5以下的角色卡放回持有者的手牌。若有執行此動作時，對手使最多1張自身手牌中費用4以下的角色卡登場。",
+    "source": "傳承的意志【OP-13】"
+  }
+]

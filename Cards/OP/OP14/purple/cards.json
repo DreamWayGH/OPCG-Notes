@@ -1,0 +1,454 @@
+[
+  {
+    "card_id": "OP14-060",
+    "variant_id": "OP14-060",
+    "name": "唐吉訶德・多佛朗明哥",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【對方攻擊時】【每回合1次】咚‼-1：選擇自己的領航卡或1張自己擁有《唐吉訶德海賊團》特徵的的角色卡。攻擊的對象變更為選擇的卡片。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-060",
+    "variant_id": "OP14-060_p1",
+    "name": "唐吉訶德・多佛朗明哥",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【對方攻擊時】【每回合1次】咚‼-1：選擇自己的領航卡或1張自己擁有《唐吉訶德海賊團》特徵的的角色卡。攻擊的對象變更為選擇的卡片。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-061",
+    "variant_id": "OP14-061",
+    "name": "威爾可",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "龐克哈薩特",
+      "海軍",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【每回合1次】若自己擁有《唐吉訶德海賊團》特徵的角色卡因對手的效果即將離開場上時，可以替換成將1張自己場上的咚‼卡放回咚‼卡組。【攻擊時】咚‼-1：最多1張對手的角色卡，在這個回合，力量值-2000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-061",
+    "variant_id": "OP14-061_p1",
+    "name": "威爾可",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "龐克哈薩特",
+      "海軍",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【每回合1次】若自己擁有《唐吉訶德海賊團》特徵的角色卡因對手的效果即將離開場上時，可以替換成將1張自己場上的咚‼卡放回咚‼卡組。【攻擊時】咚‼-1：最多1張對手的角色卡，在這個回合，力量值-2000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-062",
+    "variant_id": "OP14-062",
+    "name": "古拉迪斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【KO時】咚‼-1(可將自己場上的咚‼卡依指定的數量放回咚‼卡組)：將最多1張對手原本力量值6000以下的角色卡KO、或置為休息狀態。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-063",
+    "variant_id": "OP14-063",
+    "name": "砂糖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【登場時】從咚‼卡組追加最多1張活動狀態的咚‼卡。【KO時】若對手的場上有6張以上咚‼卡時，使最多1張自己手牌中費用5以下擁有《唐吉訶德海賊團》特徵的角色卡登場。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-064",
+    "variant_id": "OP14-064",
+    "name": "喬菈",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【KO時】從咚‼卡組追加最多1張休息狀態的咚‼卡。之後，KO最多1張對手原本力量值0的角色卡。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-065",
+    "variant_id": "OP14-065",
+    "name": "粉紅先生",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【KO時】對手將1張自身場上的咚‼卡放回咚‼卡組。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-066",
+    "variant_id": "OP14-066",
+    "name": "帝雅曼鐵",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "-",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-067",
+    "variant_id": "OP14-067",
+    "name": "德林傑",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【KO時】從咚‼卡組追加最多1張休息狀態的咚‼卡，並從自己的卡組上面查看5張卡片，公開最多1張擁有《唐吉訶德海賊團》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-068",
+    "variant_id": "OP14-068",
+    "name": "托雷波爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【對方回合中】【每回合1次】自己場上的咚‼卡被放回咚‼卡組時，若自己的領航卡擁有《唐吉訶德海賊團》特徵，從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-069",
+    "variant_id": "OP14-069",
+    "name": "唐吉訶德・多佛朗明哥",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【登場時】咚‼-3：選擇下列其中一項。・若自己的領航卡擁有《唐吉訶德海賊團》特徵時，KO最多1張對手費用8以下的角色卡。・最多3張對手費用7以下的角色卡，在下一個對手結束階段結束前，無法置為休息狀態。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-069",
+    "variant_id": "OP14-069_p1",
+    "name": "唐吉訶德・多佛朗明哥",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【登場時】咚‼-3：選擇下列其中一項。・若自己的領航卡擁有《唐吉訶德海賊團》特徵時，KO最多1張對手費用8以下的角色卡。・最多3張對手費用7以下的角色卡，在下一個對手結束階段結束前，無法置為休息狀態。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-070",
+    "variant_id": "OP14-070",
+    "name": "水牛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "這張角色卡因對手的效果置為休息狀態時，可將1張自己場上的咚‼卡放回咚‼卡組。若有執行此動作時，將這張角色卡置為活動狀態。【防禦】",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-071",
+    "variant_id": "OP14-071",
+    "name": "皮卡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【我方回合結束時】若自己的領航卡擁有《唐吉訶德海賊團》特徵時，從咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-072",
+    "variant_id": "OP14-072",
+    "name": "BABY5",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【登場時】從咚‼卡組追加最多1張活動狀態的咚‼卡。【KO時】咚‼-1：將最多1張自己卡組上面的卡片加入生命值區上面。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-073",
+    "variant_id": "OP14-073",
+    "name": "馬赫拜茲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "-",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-074",
+    "variant_id": "OP14-074",
+    "name": "莫內",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "龐克哈薩特",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《唐吉訶德海賊團》特徵時，從咚‼卡組追加最多1張活動狀態的咚‼卡。【KO時】抽2張卡片，並廢棄1張自己的手牌。之後，從咚‼卡組追加最多2張休息狀態的咚‼卡。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-075",
+    "variant_id": "OP14-075",
+    "name": "拉歐G",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【KO時】從咚‼卡組追加最多1張休息狀態的咚‼卡。之後，最多1張對手的角色卡，在這個回合，力量值-2000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-076",
+    "variant_id": "OP14-076",
+    "name": "大海白浪",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【主要】可將2張自己的咚‼卡置為休息狀態：若自己的領航卡擁有《唐吉訶德海賊團》特徵時，從咚‼卡組追加最多1張休息狀態的咚‼卡。【反擊】自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-077",
+    "variant_id": "OP14-077",
+    "name": "五色線",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【反擊】最多1張自己的領航卡或角色卡，在這場對戰中，力量值+4000。之後，若場上有對手力量值6000以上的角色卡時，從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "蒼海的七傑【OP-14】"
+  },
+  {
+    "card_id": "OP14-078",
+    "variant_id": "OP14-078",
+    "name": "線彈",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "王下七武海",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【反擊】咚‼-1：若自己的領航卡擁有《唐吉訶德海賊團》特徵時，最多1張自己的領航卡或角色卡，在這場對戰中，力量值+2000。之後，該張卡片，在這個回合，力量值+2000。",
+    "source": "蒼海的七傑【OP-14】"
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "card_id": "OP13-001",
+    "variant_id": "OP13-001",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【咚‼×1】【對方攻擊時】若自己活動狀態的咚‼卡在5張以下時，可將自己任意張數的咚‼卡置為休息狀態。每有1張休息狀態的咚‼卡，這張領航卡或最多1張擁有《草帽一行人》特徵的角色卡，在這場對戰中，力量值+2000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-001",
+    "variant_id": "OP13-001_p2",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【咚‼×1】【對方攻擊時】若自己活動狀態的咚‼卡在5張以下時，可將自己任意張數的咚‼卡置為休息狀態。每有1張休息狀態的咚‼卡，這張領航卡或最多1張擁有《草帽一行人》特徵的角色卡，在這場對戰中，力量值+2000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-023",
+    "variant_id": "OP13-023",
+    "name": "美音",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "FILM"
+    ],
+    "effect": "【登場時】將最多2張自己的咚‼卡置為活動狀態。之後，在這個回合，自己無法使原本費用5以上的角色卡登場。【KO時】使最多1張自己手牌中費用5以下的角色卡，以休息狀態登場。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-023",
+    "variant_id": "OP13-023_p1",
+    "name": "美音",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "FILM"
+    ],
+    "effect": "【登場時】將最多2張自己的咚‼卡置為活動狀態。之後，在這個回合，自己無法使原本費用5以上的角色卡登場。【KO時】使最多1張自己手牌中費用5以下的角色卡，以休息狀態登場。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-024",
+    "variant_id": "OP13-024",
+    "name": "高登",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "FILM"
+    ],
+    "effect": "【登場時】可以公開1張自己手牌中擁有《音樂》或《FILM》特徵的卡片：這回合結束時，將最多2張自己的咚‼卡置為活動狀態。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-025",
+    "variant_id": "OP13-025",
+    "name": "克比",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "FILM",
+      "海軍"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】若自己的領航卡擁有《FILM》特徵或(打)屬性時，將最多1張自己的咚‼卡置為活動狀態。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-026",
+    "variant_id": "OP13-026",
+    "name": "千陽君",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "FILM",
+      "草帽一行人"
+    ],
+    "effect": "【啟動主要】【每回合1次】可將1張自己的咚‼卡置為休息狀態：這張角色卡，在下一個對手回合結束前，力量值+2000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-027",
+    "variant_id": "OP13-027",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "FILM",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】將最多2張自己的咚‼卡置為活動狀態。【我方回合結束時】若自己的領航卡擁有《FILM》或《草帽一行人》特徵時，將最多1張自己的咚‼卡置為活動狀態。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-027",
+    "variant_id": "OP13-027_p1",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "FILM",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】將最多2張自己的咚‼卡置為活動狀態。【我方回合結束時】若自己的領航卡擁有《FILM》或《草帽一行人》特徵時，將最多1張自己的咚‼卡置為活動狀態。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-028",
+    "variant_id": "OP13-028",
+    "name": "傑克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "FILM",
+      "四皇",
+      "紅髮海賊團"
+    ],
+    "effect": "【登場時】將自己的咚‼卡全數置為活動狀態。之後，在這個回合，自己無法使用手牌中的卡片。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-028",
+    "variant_id": "OP13-028_p1",
+    "name": "傑克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "FILM",
+      "四皇",
+      "紅髮海賊團"
+    ],
+    "effect": "【登場時】將自己的咚‼卡全數置為活動狀態。之後，在這個回合，自己無法使用手牌中的卡片。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-029",
+    "variant_id": "OP13-029",
+    "name": "吉貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "魚人族",
+      "FILM",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-030",
+    "variant_id": "OP13-030",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "動物",
+      "FILM",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】將最多2張自己的咚‼卡置為活動狀態。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-031",
+    "variant_id": "OP13-031",
+    "name": "托拉法爾加・羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "FILM",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "若自己的生命值卡在1張以下時，這張角色卡獲得【防禦】。【登場時】可將1張自己的角色卡放回持有者的手牌：使最多1張自己手牌中費用5以下的角色卡，以休息狀態登場。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-032",
+    "variant_id": "OP13-032",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "FILM",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】最多1張對手費用8以下的角色卡，在下一個對手結束階段結束前，無法置為休息狀態。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-033",
+    "variant_id": "OP13-033",
+    "name": "佛朗基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "FILM",
+      "草帽一行人"
+    ],
+    "effect": "【KO時】將最多2張對手的卡片置為休息狀態。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-034",
+    "variant_id": "OP13-034",
+    "name": "布魯克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "FILM",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《FILM》或《草帽一行人》特徵時，將最多1張自己的咚‼卡置為活動狀態。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-035",
+    "variant_id": "OP13-035",
+    "name": "培波",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "純毛族",
+      "FILM",
+      "哈特海賊團"
+    ],
+    "effect": "【我方回合結束時】將這張角色卡或最多1張自己的咚‼卡置為活動狀態。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-036",
+    "variant_id": "OP13-036",
+    "name": "貝魯梅柏",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "FILM",
+      "海軍"
+    ],
+    "effect": "-",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-037",
+    "variant_id": "OP13-037",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "FILM",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《FILM》或《草帽一行人》特徵時，將最多2張自己的咚‼卡置為活動狀態。【我方回合結束時】將這張角色卡置為活動狀態。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-038",
+    "variant_id": "OP13-038",
+    "name": "橡膠象槍",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【主要】將最多1張對手費用5以下的角色卡置為休息狀態。之後，這回合結束時，將最多2張自己的咚‼卡置為活動狀態。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-039",
+    "variant_id": "OP13-039",
+    "name": "橡膠蛇槍",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "魚人島",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【反擊】KO最多1張對手休息狀態費用4以下的角色卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-040",
+    "variant_id": "OP13-040",
+    "name": "既然知道他很強…一開始就使出全力吧!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【主要】可將2張自己的咚‼卡置為休息狀態：最多2張對手休息狀態費用7以下的角色卡，在下一個對手的重整階段無法為活動狀態。【反擊】自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-118",
+    "variant_id": "OP13-118_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "魚人島",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【雙重攻擊】【登場時】若自己的領航卡有多種顏色時，將最多4張自己的咚‼卡置為活動狀態。之後，在這個回合，自己無法使原本費用5以上的角色卡登場。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-118",
+    "variant_id": "OP13-118_p2",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "魚人島",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【雙重攻擊】【登場時】若自己的領航卡有多種顏色時，將最多4張自己的咚‼卡置為活動狀態。之後，在這個回合，自己無法使原本費用5以上的角色卡登場。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-118",
+    "variant_id": "OP13-118_p3",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "魚人島",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【雙重攻擊】【登場時】若自己的領航卡有多種顏色時，將最多4張自己的咚‼卡置為活動狀態。之後，在這個回合，自己無法使原本費用5以上的角色卡登場。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-118",
+    "variant_id": "OP13-118_p4",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "魚人島",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【雙重攻擊】【登場時】若自己的領航卡有多種顏色時，將最多4張自己的咚‼卡置為活動狀態。之後，在這個回合，自己無法使原本費用5以上的角色卡登場。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-118",
+    "variant_id": "OP13-118",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "魚人島",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【雙重攻擊】【登場時】若自己的領航卡有多種顏色時，將最多4張自己的咚‼卡置為活動狀態。之後，在這個回合，自己無法使原本費用5以上的角色卡登場。",
+    "source": "傳承的意志【OP-13】"
+  }
+]

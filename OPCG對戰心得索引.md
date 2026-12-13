@@ -1,0 +1,49 @@
+# OPCG 對戰心得
+
+這裡用來持續整理 OPCG（One Piece Card Game）的實戰紀錄、對局心得與處理細節。每次討論後，將可重用的資訊整理成 Markdown，並更新本索引，避免心得只留在聊天內容裡。
+
+## 怎麼開始
+
+- 目前使用的牌組與預設沿用規則請看[目前使用牌組](./目前使用牌組.md)。
+- 想整理一個特定對局：從[對戰組合攻略模板](./對戰組合模板.md)建立攻略。
+- 想記錄一場實戰：從[單場對戰紀錄模板](./單場紀錄模板.md)建立紀錄。
+- 新增文件、命名方式與整理原則請看[紀錄方式](./紀錄方式.md)。
+
+## 目前使用牌組
+
+- **藍洛克斯 OP17-039**（預設沿用；除非另有指定）
+
+## 對戰組合攻略
+
+- [藍洛克斯 vs 薩波（OP13-004）](./對戰組合/藍洛克斯-OP13-004-紅黑薩波.md)
+- [藍洛克斯 vs 紫海道（OP17-058）](./對戰組合/藍洛克斯-OP17-058-紫海道.md)
+- [藍洛克斯 vs 藍洛克斯（OP17-039 鏡像）](./對戰組合/藍洛克斯-OP17-039-藍洛克斯.md)
+- [藍洛克斯 vs 黑紫軍子（OP18-060）](./對戰組合/藍洛克斯-OP18-060-黑紫軍子.md)
+
+## 卡牌資料
+
+- [OP-18 神的支配](./Cards/OP/OP18/cards.json) · [顏色分類](./Cards/OP/OP18/)
+- [OP-17 世界最強的戰士](./Cards/OP/OP17/cards.json) · [顏色分類](./Cards/OP/OP17/)
+- [OP-16 決戰時刻](./Cards/OP/OP16/cards.json) · [顏色分類](./Cards/OP/OP16/)
+- [OP-15 神之島的冒險](./Cards/OP/OP15/cards.json) · [顏色分類](./Cards/OP/OP15/)
+- [OP-14 蒼海的七傑](./Cards/OP/OP14/cards.json) · [顏色分類](./Cards/OP/OP14/)
+- [OP-13 傳承的意志](./Cards/OP/OP13/cards.json) · [顏色分類](./Cards/OP/OP13/)
+- [OP-12 師徒的情義](./Cards/OP/OP12/cards.json) · [顏色分類](./Cards/OP/OP12/)
+- [OP-11 神速之拳](./Cards/OP/OP11/cards.json) · [顏色分類](./Cards/OP/OP11/)
+- [OP-10 王族血脈](./Cards/OP/OP10/cards.json) · [顏色分類](./Cards/OP/OP10/)
+
+全包資料保留卡片版本；顏色資料位於各系列資料夾，雙色卡會列入兩色。
+
+### EB 系列
+
+- [EB-05](./Cards/EB/EB05/cards.json) · [顏色分類](./Cards/EB/EB05/)
+- [EB-04](./Cards/EB/EB04/cards.json) · [顏色分類](./Cards/EB/EB04/)
+- [EB-03](./Cards/EB/EB03/cards.json) · [顏色分類](./Cards/EB/EB03/)
+- [EB-02](./Cards/EB/EB02/cards.json) · [顏色分類](./Cards/EB/EB02/)
+- [EB-01](./Cards/EB/EB01/cards.json) · [顏色分類](./Cards/EB/EB01/)
+
+EB 資料包含簡短效果摘要及官方卡表查詢連結；摘要不取代完整卡片文本。
+
+## 單場對戰紀錄
+
+尚未建立。記錄完成後，依日期列出近期對戰。

@@ -1,0 +1,524 @@
+[
+  {
+    "card_id": "OP15-002",
+    "variant_id": "OP15-002",
+    "name": "魯西",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "【攻擊時】/【對方攻擊時】可以廢棄自己手牌中任意張數的事件卡或舞台卡。每廢棄1張卡片，這張領航卡，在這場對戰中，力量值+1000。【啟動主要】【每回合1次】在這個回合，若自己發動原本費用3以上的事件卡時，抽1張卡片。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-002",
+    "variant_id": "OP15-002_p1",
+    "name": "魯西",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "【攻擊時】/【對方攻擊時】可以廢棄自己手牌中任意張數的事件卡或舞台卡。每廢棄1張卡片，這張領航卡，在這場對戰中，力量值+1000。【啟動主要】【每回合1次】在這個回合，若自己發動原本費用3以上的事件卡時，抽1張卡片。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-039",
+    "variant_id": "OP15-039",
+    "name": "蕾貝卡",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "這張領航卡無法進行攻擊。【啟動主要】可將這張領航卡置為休息狀態、並將1張自己擁有《多雷斯羅薩》特徵的角色卡放回持有者的手牌：使最多1張自己手牌中費用3擁有《多雷斯羅薩》特徵的角色卡登場。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-039",
+    "variant_id": "OP15-039_p1",
+    "name": "蕾貝卡",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "這張領航卡無法進行攻擊。【啟動主要】可將這張領航卡置為休息狀態、並將1張自己擁有《多雷斯羅薩》特徵的角色卡放回持有者的手牌：使最多1張自己手牌中費用3擁有《多雷斯羅薩》特徵的角色卡登場。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-040",
+    "variant_id": "OP15-040",
+    "name": "碧歐菈",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看3張卡片，公開最多1張擁有《多雷斯羅薩》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-041",
+    "variant_id": "OP15-041",
+    "name": "歐隆拜斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "約瑪利亞大船團"
+    ],
+    "effect": "【KO時】抽1張卡片。【啟動主要】【每回合1次】可將1張自己的角色卡放置在持有者的卡組下面：這張角色卡，在這個回合，獲得【速攻】。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-042",
+    "variant_id": "OP15-042",
+    "name": "居魯士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "【登場時】可以廢棄1張自己的手牌：若自己的領航卡是「蕾貝卡」時，這張角色卡，在這個回合，獲得【速攻】。【KO時】將廢棄區中的這張角色卡加入手牌。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-043",
+    "variant_id": "OP15-043",
+    "name": "凱利・放克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "蒙加羅王國"
+    ],
+    "effect": "【登場時】使最多1張自己手牌中的「鮑比・放克」登場。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-044",
+    "variant_id": "OP15-044",
+    "name": "可亞拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "【防禦】【KO時】從自己的卡組上面查看3張卡片，公開最多1張擁有《多雷斯羅薩》特徵的事件卡，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-045",
+    "variant_id": "OP15-045",
+    "name": "雜菜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "八寶水軍"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】可以廢棄1張自己手牌中的事件卡：抽2張卡片。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-046",
+    "variant_id": "OP15-046",
+    "name": "薩波",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "【防禦】【登場時】若自己的領航卡擁有《多雷斯羅薩》特徵時，發動最多1張自己手牌中擁有《多雷斯羅薩》特徵的事件卡。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-046",
+    "variant_id": "OP15-046_p1",
+    "name": "薩波",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "【防禦】【登場時】若自己的領航卡擁有《多雷斯羅薩》特徵時，發動最多1張自己手牌中擁有《多雷斯羅薩》特徵的事件卡。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-047",
+    "variant_id": "OP15-047",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】最多1張自己的角色卡，在這個回合，獲得【防禦不可】。(這張卡片不會遭到防禦)",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-047",
+    "variant_id": "OP15-047_p1",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】最多1張自己的角色卡，在這個回合，獲得【防禦不可】。(這張卡片不會遭到防禦)",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-048",
+    "variant_id": "OP15-048",
+    "name": "青椒",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "八寶水軍"
+    ],
+    "effect": "【登場時】可以廢棄1張自己手牌中的事件卡：抽2張卡片。【對方回合中】【KO時】對手將1張自身的手牌放置在卡組下面。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-049",
+    "variant_id": "OP15-049",
+    "name": "哈爾汀",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "巨人族",
+      "多雷斯羅薩",
+      "新巨兵海賊團"
+    ],
+    "effect": "-",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-050",
+    "variant_id": "OP15-050",
+    "name": "鮑比・放克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "蒙加羅王國"
+    ],
+    "effect": "若場上有自己的「凱利・放克」時，這張角色卡的力量值+3000。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-051",
+    "variant_id": "OP15-051",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "【對方回合中】若自己的領航卡擁有《多雷斯羅薩》特徵時，這張角色卡的力量值+3000。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-052",
+    "variant_id": "OP15-052",
+    "name": "雷奧",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "頓達塔族",
+      "多雷斯羅薩"
+    ],
+    "effect": "若自己原本力量值7000以下的角色卡因對手的效果即將離開場上時，可以替換成將1張自己的角色卡放置在持有者的卡組下面。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-053",
+    "variant_id": "OP15-053",
+    "name": "蕾貝卡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "【咚‼×1】這張角色卡獲得【防禦】。【登場時】從自己的卡組上面查看3張卡片，公開最多1張擁有《多雷斯羅薩》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-053",
+    "variant_id": "OP15-053_p1",
+    "name": "蕾貝卡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "【咚‼×1】這張角色卡獲得【防禦】。【登場時】從自己的卡組上面查看3張卡片，公開最多1張擁有《多雷斯羅薩》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-054",
+    "variant_id": "OP15-054",
+    "name": "我不會交給任何人的! 這是「那傢伙」的遺物",
+    "category": "EVENT",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "【主要】若自己的領航卡是「魯西」時，選擇下列其中一項。・抽2張卡片，並廢棄1張自己的手牌。之後，使最多1張自己手牌中費用4以下擁有《多雷斯羅薩》特徵的角色卡登場。・將最多1張舞台卡放回持有者的手牌。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-055",
+    "variant_id": "OP15-055",
+    "name": "魯夫前輩‼用這個爬上去!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "巴特俱樂部"
+    ],
+    "effect": "【主要】選擇下列其中一項。・抽2張卡片。・最多1張自己擁有《多雷斯羅薩》特徵的角色卡，在下一個對手結束階段結束前，獲得【防禦】。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-056",
+    "variant_id": "OP15-056",
+    "name": "「火焰果實」可以給我吃嗎？",
+    "category": "EVENT",
+    "life": null,
+    "cost": "7",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "【主要】抽2張卡片。之後，自己的領航卡「魯西」，在這個回合，獲得【雙重攻擊】，力量值+3000。(這張卡片造成的傷害為2)",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-057",
+    "variant_id": "OP15-057",
+    "name": "多雷斯羅薩王國",
+    "category": "STAGE",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《多雷斯羅薩》特徵時，抽1張卡片。【對方攻擊時】可將這張舞台卡置為休息狀態，並廢棄1張自己手牌中的事件卡或舞台卡：最多1張自己的領航卡或角色卡，在這場對戰中，力量值+2000。",
+    "source": "神之島的冒險【OP-15】"
+  }
+]

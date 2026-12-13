@@ -1,0 +1,315 @@
+[
+  {
+    "card_id": "EB01-001",
+    "variant_id": "EB01-001",
+    "name": "光月御田",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "和之國",
+      "光月家"
+    ],
+    "effect": "規則上，我方《和之國》角色都獲得反擊+1000；咚!!×1攻擊時，若我方有費用5以上《和之國》角色，此領袖到下個我方回合開始前+1000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-001",
+    "variant_id": "EB01-001_p1",
+    "name": "光月御田(異圖卡)",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "和之國",
+      "光月家"
+    ],
+    "effect": "規則上，我方《和之國》角色都獲得反擊+1000；咚!!×1攻擊時，若我方有費用5以上《和之國》角色，此領袖到下個我方回合開始前+1000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-002",
+    "variant_id": "EB01-002",
+    "name": "以藏",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "2",
+    "features": [
+      "和之國",
+      "白鬍子海賊團"
+    ],
+    "effect": "登場可將1張休息咚!!附加到我方領袖或角色；每回合一次於對手攻擊時可棄1張手牌，若領袖有《和之國》或《白鬍子海賊團》特徵，使對手1張領袖或角色本回合-2000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-003",
+    "variant_id": "EB01-003",
+    "name": "基德&奇拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬/特",
+    "block": "2",
+    "features": [
+      "超新星",
+      "基德海賊團"
+    ],
+    "effect": "具有速攻；攻擊時若對手生命2張以下，此卡本回合+2000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-003",
+    "variant_id": "EB01-003_p1",
+    "name": "基德&奇拉(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬/特",
+    "block": "2",
+    "features": [
+      "超新星",
+      "基德海賊團"
+    ],
+    "effect": "具有速攻；攻擊時若對手生命2張以下，此卡本回合+2000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-004",
+    "variant_id": "EB01-004",
+    "name": "寇沙",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "2",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "攻擊時可使我方1張活動領袖本回合-5000，讓對手1張角色本回合-3000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-005",
+    "variant_id": "EB01-005",
+    "name": "多馬",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團旗下"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-006",
+    "variant_id": "EB01-006",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "草帽一行人"
+    ],
+    "effect": "具有防禦能力；咚!!×2攻擊時可使對手1張角色本回合-3000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-006",
+    "variant_id": "EB01-006_p1",
+    "name": "多尼多尼・喬巴(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "草帽一行人"
+    ],
+    "effect": "具有防禦能力；咚!!×2攻擊時可使對手1張角色本回合-3000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-006",
+    "variant_id": "EB01-006_p2",
+    "name": "多尼多尼・喬巴(異圖卡)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "草帽一行人"
+    ],
+    "effect": "具有防禦能力；咚!!×2攻擊時可使對手1張角色本回合-3000。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-007",
+    "variant_id": "EB01-007",
+    "name": "大和",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "和之國"
+    ],
+    "effect": "每回合一次可將1張休息咚!!附加到我方領袖或角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-008",
+    "variant_id": "EB01-008",
+    "name": "小歐斯Jr.",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "巨人族",
+      "白鬍子海賊團旗下"
+    ],
+    "effect": "每回合一次，若此卡即將被效果KO，可棄1張手牌中的事件或舞台代替。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-009",
+    "variant_id": "EB01-009",
+    "name": "少囉唆！走吧！",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "磁鼓王國",
+      "草帽一行人"
+    ],
+    "effect": "反擊時查看牌組頂5張，可登場1張費用3以下《動物》角色，其餘放回牌組底。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-010",
+    "variant_id": "EB01-010",
+    "name": "你怎麼可能…打得贏我！",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "W7",
+      "草帽一行人"
+    ],
+    "effect": "反擊時KO對手1張原力量6000以下角色。",
+    "source": "回憶收藏【EB-01】"
+  },
+  {
+    "card_id": "EB01-011",
+    "variant_id": "EB01-011",
+    "name": "迷你梅利2號",
+    "category": "STAGE",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "主要階段可休息此舞台並將我方1張原力量1000角色放回牌組底，抽1張。",
+    "source": "回憶收藏【EB-01】"
+  }
+]

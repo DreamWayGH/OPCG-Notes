@@ -1,0 +1,569 @@
+[
+  {
+    "card_id": "OP15-098",
+    "variant_id": "OP15-098",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "空島",
+      "草帽一行人"
+    ],
+    "effect": "若自己原本力量值6000以上擁有《空島》特徵的角色卡因為對手而即將離開場上時，可以替換成將1張自己生命值區上面的卡片加入手牌。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-098",
+    "variant_id": "OP15-098_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "空島",
+      "草帽一行人"
+    ],
+    "effect": "若自己原本力量值6000以上擁有《空島》特徵的角色卡因為對手而即將離開場上時，可以替換成將1張自己生命值區上面的卡片加入手牌。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-099",
+    "variant_id": "OP15-099",
+    "name": "烏魯基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "空島",
+      "超新星",
+      "破戒僧海賊團"
+    ],
+    "effect": "【登場時】可以廢棄1張自己手牌中擁有《超新星》特徵的卡片：這張角色卡，在這個回合，獲得【速攻】。【啟動主要】可將1張自己生命值區上面的卡片翻成背面朝上：附加最多1張休息狀態的咚‼卡在1張自己的領航卡或角色卡。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-100",
+    "variant_id": "OP15-100",
+    "name": "卡馬奇利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "空島",
+      "香朵拉的戰士"
+    ],
+    "effect": "【登場時】可將這張角色卡放置在廢棄區，並將1張自己生命值區上面的卡片加入手牌：KO最多1張對手費用6以下的角色卡。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-101",
+    "variant_id": "OP15-101",
+    "name": "卡爾葛拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "加亞島",
+      "空島",
+      "香朵拉的戰士"
+    ],
+    "effect": "【登場時】可以廢棄1張自己的手牌：從自己的卡組上面查看5張卡片，公開合計最多2張「蒙布朗・諾蘭德」或擁有《香朵拉的戰士》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-102",
+    "variant_id": "OP15-102",
+    "name": "甘・福爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "若場上有自己力量值7000以上擁有《空島》特徵的角色卡時，手牌中這張卡片的費用-3。【登場時】將最多1張對手費用數值在對手的生命值卡張數以下的角色卡置為休息狀態。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-103",
+    "variant_id": "OP15-103",
+    "name": "捷寶",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "空島",
+      "香朵拉的戰士"
+    ],
+    "effect": "-",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-104",
+    "variant_id": "OP15-104",
+    "name": "柯妮絲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "【登場時】若自己的生命值卡張數比對手少時，抽2張卡片，並廢棄2張自己的手牌。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-105",
+    "variant_id": "OP15-105",
+    "name": "珠寶・波妮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "超新星",
+      "波妮海賊團"
+    ],
+    "effect": "自己原本力量值7000以下的角色卡因對手的效果即將離開場上時，可以替換成將1張自己生命值區上面的卡片加入手牌。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-106",
+    "variant_id": "OP15-106",
+    "name": "章魚熱氣球",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "動物",
+      "空島"
+    ],
+    "effect": "-",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-107",
+    "variant_id": "OP15-107",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "動物",
+      "空島",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-108",
+    "variant_id": "OP15-108",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "空島",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看3張卡片，公開最多1張擁有《空島》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-109",
+    "variant_id": "OP15-109",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "空島",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】可將1張自己生命值區上面的卡片加入手牌：若自己的領航卡擁有《草帽一行人》特徵時，將最多1張自己卡組上面的卡片加入生命值區上面。之後，使最多1張自己手牌中費用5以下擁有《空島》特徵的角色卡登場。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-109",
+    "variant_id": "OP15-109_p1",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "空島",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】可將1張自己生命值區上面的卡片加入手牌：若自己的領航卡擁有《草帽一行人》特徵時，將最多1張自己卡組上面的卡片加入生命值區上面。之後，使最多1張自己手牌中費用5以下擁有《空島》特徵的角色卡登場。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-110",
+    "variant_id": "OP15-110",
+    "name": "布拉哈姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "空島",
+      "香朵拉的戰士"
+    ],
+    "effect": "【KO時】若自己的領航卡擁有《香朵拉的戰士》特徵時，將最多1張自己卡組上面的卡片加入生命值區上面。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-111",
+    "variant_id": "OP15-111",
+    "name": "蒙布朗・諾蘭德",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "加亞島",
+      "植物學家"
+    ],
+    "effect": "【咚‼×1】【攻擊時】最多1張自己的「卡爾葛拉」，在這個回合，獲得【速攻】。(這張卡片在登場的回合即可攻擊)",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-112",
+    "variant_id": "OP15-112",
+    "name": "蘭奇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "空島",
+      "香朵拉的戰士"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】使最多1張自己手牌中費用3以下擁有《香朵拉的戰士》特徵的角色卡登場。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-113",
+    "variant_id": "OP15-113",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "空島",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】可以廢棄1張自己的手牌：將最多1張自己卡組上面的卡片加入生命值區上面。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-113",
+    "variant_id": "OP15-113_p1",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "空島",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】可以廢棄1張自己的手牌：將最多1張自己卡組上面的卡片加入生命值區上面。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-114",
+    "variant_id": "OP15-114",
+    "name": "瓦夷帕",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "空島",
+      "香朵拉的戰士"
+    ],
+    "effect": "【登場時】可將1張自己生命值區上面的卡片翻成正面朝上：對手的角色卡全數，在這個回合，力量值-2000。之後，KO全數對手力量值0以下的角色卡。【啟動主要】【每回合1次】附加最多1張休息狀態的咚‼卡在1張自己擁有《空島》特徵的領航卡或角色卡。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-114",
+    "variant_id": "OP15-114_p1",
+    "name": "瓦夷帕",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "空島",
+      "香朵拉的戰士"
+    ],
+    "effect": "【登場時】可將1張自己生命值區上面的卡片翻成正面朝上：對手的角色卡全數，在這個回合，力量值-2000。之後，KO全數對手力量值0以下的角色卡。【啟動主要】【每回合1次】附加最多1張休息狀態的咚‼卡在1張自己擁有《空島》特徵的領航卡或角色卡。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-115",
+    "variant_id": "OP15-115",
+    "name": "衝擊貝",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "空島",
+      "草帽一行人"
+    ],
+    "effect": "【主要】KO最多1張對手費用4以下的角色卡。之後，將1張自己生命值區上面的卡片加入手牌。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-116",
+    "variant_id": "OP15-116",
+    "name": "橡膠黃金螺旋彈",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "空島",
+      "草帽一行人"
+    ],
+    "effect": "【主要】若自己的領航卡擁有《草帽一行人》特徵時，將1張自己生命值區上面的卡片放置在廢棄區。之後，將最多1張自己卡組上面的卡片加入生命值區上面，並廢棄1張自己的手牌。【反擊】自己的領航卡，在這場對戰中，力量值+4000。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-116",
+    "variant_id": "OP15-116_p1",
+    "name": "橡膠黃金螺旋彈",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "空島",
+      "草帽一行人"
+    ],
+    "effect": "【主要】若自己的領航卡擁有《草帽一行人》特徵時，將1張自己生命值區上面的卡片放置在廢棄區。之後，將最多1張自己卡組上面的卡片加入生命值區上面，並廢棄1張自己的手牌。【反擊】自己的領航卡，在這場對戰中，力量值+4000。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-117",
+    "variant_id": "OP15-117",
+    "name": "肚臍!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "【主要】抽1張卡片。之後，附加最多1張休息狀態的咚‼卡在1張自己擁有《空島》特徵的領航卡或角色卡。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-119",
+    "variant_id": "OP15-119",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "空島",
+      "草帽一行人"
+    ],
+    "effect": "若自己場上的咚‼卡有6張以上時，這張角色卡獲得【速攻】。對手發動事件卡或【防禦】時，公開最多1張自己生命值區上面的卡片。公開的卡片每有費用1，這張角色卡，在這個回合，力量值+1000。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-119",
+    "variant_id": "OP15-119_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "空島",
+      "草帽一行人"
+    ],
+    "effect": "若自己場上的咚‼卡有6張以上時，這張角色卡獲得【速攻】。對手發動事件卡或【防禦】時，公開最多1張自己生命值區上面的卡片。公開的卡片每有費用1，這張角色卡，在這個回合，力量值+1000。",
+    "source": "神之島的冒險【OP-15】"
+  }
+]

@@ -1,0 +1,365 @@
+[
+  {
+    "card_id": "EB03-050",
+    "variant_id": "EB03-050",
+    "name": "柯妮絲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "空島"
+    ],
+    "effect": "登場時可使我方1張《空島》角色本回合獲得雙重攻擊。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-051",
+    "variant_id": "EB03-051",
+    "name": "夏洛特・斯姆吉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "登場時若我方有正面生命，可KO對手1張費用2以下角色，之後將我方所有生命翻為背面。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-052",
+    "variant_id": "EB03-052",
+    "name": "白星公主",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "主要階段可將此卡送入廢棄區；若領袖是白星公主，將牌組頂卡加入生命頂，並使我方所有《海王類》角色本回合+1000。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-053",
+    "variant_id": "EB03-053",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時將1張休息咚!!附加到我方領袖；若對手生命至少3張，可將其生命頂卡加入手牌。被KO時可將我方生命頂卡翻為正面，從手牌登場1張力量6000以下角色。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-053",
+    "variant_id": "EB03-053_p1",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時將1張休息咚!!附加到我方領袖；若對手生命至少3張，可將其生命頂卡加入手牌。被KO時可將我方生命頂卡翻為正面，從手牌登場1張力量6000以下角色。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-054",
+    "variant_id": "EB03-054",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時可將我方生命頂卡送入廢棄區，再將牌組頂卡放到生命頂。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-055",
+    "variant_id": "EB03-055",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時可將我方生命頂卡送入廢棄區；若領袖有《草帽一行人》特徵，將牌組頂2張加入生命頂。對手回合被KO時可對對手造成1點傷害。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-055",
+    "variant_id": "EB03-055_p1",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時可將我方生命頂卡送入廢棄區；若領袖有《草帽一行人》特徵，將牌組頂2張加入生命頂。對手回合被KO時可對對手造成1點傷害。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-056",
+    "variant_id": "EB03-056",
+    "name": "貝洛・蓓媞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "登場時可將我方1張生命卡翻為正面，KO對手1張原費用3以下角色。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-057",
+    "variant_id": "EB03-057",
+    "name": "大和",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "和之國"
+    ],
+    "effect": "登場時可將最多3張休息咚!!附加到我方《和之國》領袖；被KO時可將對手生命頂卡送入廢棄區。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-057",
+    "variant_id": "EB03-057_p1",
+    "name": "大和",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "和之國"
+    ],
+    "effect": "登場時可將最多3張休息咚!!附加到我方《和之國》領袖；被KO時可將對手生命頂卡送入廢棄區。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-058",
+    "variant_id": "EB03-058",
+    "name": "莉莉絲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "科學家"
+    ],
+    "effect": "我方回合登場時，若我方生命2張以下，抽1張。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-059",
+    "variant_id": "EB03-059",
+    "name": "S-蛇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "熾天使",
+      "蛋頭"
+    ],
+    "effect": "若領袖有《蛋頭》特徵且我方生命至少2張，登場時可將手牌1張有觸發器的角色正面朝上放到生命頂。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-060",
+    "variant_id": "EB03-060",
+    "name": "你要當我的僕人嗎？",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "主要階段若領袖是娜美，查看牌組頂4張，最多拿取1張費用2至8的卡，其餘依任意順序放回牌組底。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-062",
+    "variant_id": "EB03-062",
+    "name": "托拉法爾加・羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "哈特海賊團"
+    ],
+    "effect": "具有速攻；主要階段可棄1張手牌並將此卡送入廢棄區，將牌組頂卡加入生命頂，之後從手牌登場1張費用7以下的托拉法爾加・羅。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-062",
+    "variant_id": "EB03-062_p1",
+    "name": "托拉法爾加・羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "哈特海賊團"
+    ],
+    "effect": "具有速攻；主要階段可棄1張手牌並將此卡送入廢棄區，將牌組頂卡加入生命頂，之後從手牌登場1張費用7以下的托拉法爾加・羅。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-053",
+    "variant_id": "EB03-053_p2",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時將1張休息咚!!附加到我方領袖；若對手生命至少3張，可將其生命頂卡加入手牌。被KO時可將我方生命頂卡翻為正面，從手牌登場1張力量6000以下角色。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  },
+  {
+    "card_id": "EB03-055",
+    "variant_id": "EB03-055_p2",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時可將我方生命頂卡送入廢棄區；若領袖有《草帽一行人》特徵，將牌組頂2張加入生命頂。對手回合被KO時可對對手造成1點傷害。",
+    "source": "ONE PIECE Heroines Edition【EB-03】"
+  }
+]

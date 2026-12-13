@@ -1,0 +1,475 @@
+[
+  {
+    "card_id": "OP17-001",
+    "variant_id": "OP17-001",
+    "name": "艾德華・紐蓋特",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "四皇",
+      "白鬍子海賊團"
+    ],
+    "effect": "【對方攻擊時】【每回合1次】可以廢棄1張自己的手牌：最多1張自己的領航卡或角色卡，在這場對戰中，力量值+4000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-001",
+    "variant_id": "OP17-001_p1",
+    "name": "艾德華・紐蓋特",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "四皇",
+      "白鬍子海賊團"
+    ],
+    "effect": "【對方攻擊時】【每回合1次】可以廢棄1張自己的手牌：最多1張自己的領航卡或角色卡，在這場對戰中，力量值+4000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-002",
+    "variant_id": "OP17-002",
+    "name": "亞托摩斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【對方回合中】這張角色卡的力量值+3000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-003",
+    "variant_id": "OP17-003",
+    "name": "以藏",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "5",
+    "features": [
+      "和之國",
+      "白鬍子海賊團"
+    ],
+    "effect": "【速攻：角色】【登場時】若自己的領航卡是「艾德華・紐蓋特」或擁有《和之國》特徵時，最多1張對手休息狀態的角色卡，在這個回合，力量值-6000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-004",
+    "variant_id": "OP17-004",
+    "name": "犬嵐＆貓蝮蛇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "純毛族",
+      "和之國",
+      "白鬍子海賊團"
+    ],
+    "effect": "【登場時】最多1張自己擁有《和之國》特徵或包含『白鬍子海賊團』特徵的角色卡，在這個回合，獲得【速攻】。(這張卡片在登場的回合即可攻擊)",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-005",
+    "variant_id": "OP17-005",
+    "name": "艾德華・紐蓋特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "X",
+    "features": [
+      "四皇",
+      "白鬍子海賊團"
+    ],
+    "effect": "若場上有對手力量值10000以上的角色卡時，手牌中這張卡片的費用-4。【登場時】自己單色的領航卡，在下一個對手結束階段結束前，原本的力量值變更成8000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-005",
+    "variant_id": "OP17-005_p1",
+    "name": "艾德華・紐蓋特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "X",
+    "features": [
+      "四皇",
+      "白鬍子海賊團"
+    ],
+    "effect": "若場上有對手力量值10000以上的角色卡時，手牌中這張卡片的費用-4。【登場時】自己單色的領航卡，在下一個對手結束階段結束前，原本的力量值變更成8000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-005",
+    "variant_id": "OP17-005_p2",
+    "name": "艾德華・紐蓋特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "X",
+    "features": [
+      "四皇",
+      "白鬍子海賊團"
+    ],
+    "effect": "若場上有對手力量值10000以上的角色卡時，手牌中這張卡片的費用-4。【登場時】自己單色的領航卡，在下一個對手結束階段結束前，原本的力量值變更成8000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-006",
+    "variant_id": "OP17-006",
+    "name": "金格杜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "-",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-006",
+    "variant_id": "OP17-006_p1",
+    "name": "金格杜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "-",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-007",
+    "variant_id": "OP17-007",
+    "name": "光月御田",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "和之國",
+      "光月家",
+      "白鬍子海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡是「艾德華・紐蓋特」或擁有《和之國》特徵時，使最多1張自己手牌中力量值6000以下、擁有《和之國》特徵或包含『白鬍子海賊團』特徵的角色卡登場。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-008",
+    "variant_id": "OP17-008",
+    "name": "裘斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【登場時】自己的領航卡「艾德華・紐蓋特」，在下一個對手結束階段結束前，原本的力量值變更成8000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-009",
+    "variant_id": "OP17-009",
+    "name": "哈爾達",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【對方回合中】這張角色卡的力量值+3000。【登場時】KO最多1張對手原本力量值2000以下的角色卡。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-010",
+    "variant_id": "OP17-010",
+    "name": "佛薩",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "3000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】若場上有對手力量值10000以上的角色卡、場上沒有自己其他的「佛薩」時，這張角色卡，在下一個對手結束階段結束前，獲得【防禦】、力量值+2000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-011",
+    "variant_id": "OP17-011",
+    "name": "布朗明哥",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【咚‼×2】【攻擊時】最多1張對手的角色卡，在這個回合，力量值-4000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-012",
+    "variant_id": "OP17-012",
+    "name": "布雷海姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【KO時】使最多1張自己手牌中費用1擁有包含『白鬍子海賊團』特徵的卡片登場。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-013",
+    "variant_id": "OP17-013",
+    "name": "波特卡斯・D・艾斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "若場上有對手力量值10000以上的角色卡時，手牌中這張卡片的費用-2。【登場時】若自己的領航卡是「艾德華・紐蓋特」時，最多1張對手休息狀態的角色卡，在這個回合，力量值-6000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-014",
+    "variant_id": "OP17-014",
+    "name": "雪白之珮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團旗下"
+    ],
+    "effect": "【登場時】KO最多1張對手原本力量值2000以下的角色卡。【對方攻擊時】可將這張角色卡放置在廢棄區：自己的領航卡，在這場對戰中，力量值+1000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-015",
+    "variant_id": "OP17-015",
+    "name": "馬可",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "若自己的角色卡因對手的效果即將離開場上時，可以替換成KO這張角色卡。【KO時】可以廢棄1張自己手牌中擁有包含『白鬍子海賊團』特徵的卡片：使這張角色卡從廢棄區中登場。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-016",
+    "variant_id": "OP17-016",
+    "name": "落葉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【登場時】KO最多2張對手原本力量值2000以下的角色卡。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-017",
+    "variant_id": "OP17-017",
+    "name": "嗚啦啦啦啦啦啦!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "四皇",
+      "白鬍子海賊團"
+    ],
+    "effect": "【反擊】最多1張自己擁有包含『白鬍子海賊團』特徵的領航卡或角色卡，在這場對戰中，力量值+2000。之後，最多1張對手的領航卡或角色卡，在這個回合，力量值-2000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-018",
+    "variant_id": "OP17-018",
+    "name": "毀滅世界的力量",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "四皇",
+      "白鬍子海賊團"
+    ],
+    "effect": "【主要】可將2張自己的咚‼卡置為休息狀態：KO最多1張對手的舞台卡。【反擊】若場上有2張以上自己原本力量值8000以上的角色卡時，最多1張自己的領航卡或角色卡，在這場對戰中，力量值+4000。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  },
+  {
+    "card_id": "OP17-019",
+    "variant_id": "OP17-019",
+    "name": "我才不想跟乳臭未乾的小鬼說話，北七",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "四皇",
+      "白鬍子海賊團"
+    ],
+    "effect": "【主要】從自己的卡組上面查看5張卡片，公開最多1張擁有包含『白鬍子海賊團』特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "補充包 世界最強的戰士【OP-17】"
+  }
+]

@@ -1,0 +1,466 @@
+[
+  {
+    "card_id": "OP15-022",
+    "variant_id": "OP15-022",
+    "name": "布魯克",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "在規則上，即使自己的卡組0張卡片，也不會輸掉遊戲，而是在卡組剩下0張卡片的回合結束時，輸掉遊戲。【啟動主要】【每回合1次】將4張自己卡組上面的卡片放置在廢棄區。之後，若自己的卡組0張卡片時，將最多1張自己的角色卡置為活動狀態。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-022",
+    "variant_id": "OP15-022_p1",
+    "name": "布魯克",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "在規則上，即使自己的卡組0張卡片，也不會輸掉遊戲，而是在卡組剩下0張卡片的回合結束時，輸掉遊戲。【啟動主要】【每回合1次】將4張自己卡組上面的卡片放置在廢棄區。之後，若自己的卡組0張卡片時，將最多1張自己的角色卡置為活動狀態。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-079",
+    "variant_id": "OP15-079",
+    "name": "阿布薩羅姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "射",
+    "block": "4",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【KO時】將最多1張自己廢棄區中擁有《恐怖三桅帆船海賊團》特徵的卡片，加入手牌。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-080",
+    "variant_id": "OP15-080",
+    "name": "歐斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "巨人族",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "若自己場上有力量值10000以上的「月光・摩利亞」、沒有其他的「歐斯」時，這張角色卡的力量值+7000。【KO時】可將3張自己廢棄區中的卡片依任意順序放置在卡組下面：使這張角色卡從廢棄區中登場。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-081",
+    "variant_id": "OP15-081",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《草帽一行人》特徵時，將5張自己卡組上面的卡片放置在廢棄區。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-082",
+    "variant_id": "OP15-082",
+    "name": "夏洛特・羅拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "翻滾海賊團"
+    ],
+    "effect": "【登場時】將3張自己卡組上面的卡片放置在廢棄區。【KO時】將最多1張自己廢棄區中費用8以下的角色卡，加入手牌。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-083",
+    "variant_id": "OP15-083",
+    "name": "斯波伊魯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "被害者協會"
+    ],
+    "effect": "【登場時】將3張自己卡組上面的卡片放置在廢棄區。【起動メイン】可將這張角色卡放置在廢棄區：若自己廢棄區有15張以上卡片時，附加最多1張休息狀態的咚‼卡在1張自己的領航卡或角色卡。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-084",
+    "variant_id": "OP15-084",
+    "name": "赫古巴庫醫生",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《恐怖三桅帆船海賊團》特徵時，將5張自己卡組上面的卡片放置在廢棄區。【KO時】若自己的手牌在6張以下時，抽1張卡片。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-085",
+    "variant_id": "OP15-085",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "動物",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】將3張自己卡組上面的卡片放置在廢棄區。【啟動主要】可將這張角色卡放置在廢棄區：若自己的領航卡擁有《草帽一行人》特徵時，將最多1張自己廢棄區中除了「多尼多尼・喬巴」以外擁有《草帽一行人》特徵的角色卡，加入手牌。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-086",
+    "variant_id": "OP15-086",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《草帽一行人》特徵時，使最多1張自己廢棄區中費用7以下擁有《草帽一行人》特徵的角色卡登場。以此效果登場的角色卡，在這個回合，獲得【速攻】。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-086",
+    "variant_id": "OP15-086_p1",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《草帽一行人》特徵時，使最多1張自己廢棄區中費用7以下擁有《草帽一行人》特徵的角色卡登場。以此效果登場的角色卡，在這個回合，獲得【速攻】。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-087",
+    "variant_id": "OP15-087",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "若自己廢棄區有10張以上卡片時，這張角色卡獲得【防禦】。【登場時】抽2張卡片，並廢棄2張自己的手牌。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-088",
+    "variant_id": "OP15-088",
+    "name": "海賊六人合體",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "這張角色卡的費用+6。【登場時】可將3張自己卡組上面的卡片放置在廢棄區：使最多1張自己廢棄區中費用2以下擁有《草帽一行人》特徵的角色卡登場。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-089",
+    "variant_id": "OP15-089",
+    "name": "佛朗基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-090",
+    "variant_id": "OP15-090",
+    "name": "培羅娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "自己原本力量值7000以下的角色卡因對手的效果即將離開場上時，可以替換成廢棄1張自己的手牌。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-091",
+    "variant_id": "OP15-091",
+    "name": "馬爾卡莉塔",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "辛朵莉影子的主人"
+    ],
+    "effect": "【登場時】將最多1張對手廢棄區中的卡片放置在持有者的卡組下面。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-092",
+    "variant_id": "OP15-092",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "依照自己廢棄區中的卡片張數，適用下列效果。・若有10張以上時，這張角色卡原本的力量值變更成9000、費用+10。・若有20張以上時，在對方的回合，自己的領航卡原本的力量值變更成7000。・若有30張以上時，這張角色卡的力量值+1000。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-092",
+    "variant_id": "OP15-092_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "依照自己廢棄區中的卡片張數，適用下列效果。・若有10張以上時，這張角色卡原本的力量值變更成9000、費用+10。・若有20張以上時，在對方的回合，自己的領航卡原本的力量值變更成7000。・若有30張以上時，這張角色卡的力量值+1000。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-093",
+    "variant_id": "OP15-093",
+    "name": "松鼠基兄弟",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "翻滾海賊團"
+    ],
+    "effect": "【啟動主要】可將這張角色卡放置在廢棄區：若自己廢棄區有15張以上卡片時，最多1張自己的角色卡「蒙其・D・魯夫」，在這個回合，獲得【速攻：角色】和(斬)屬性。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-094",
+    "variant_id": "OP15-094",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "若除了這張角色卡以外自己擁有《草帽一行人》特徵的角色卡因對手的效果即將離開場上時，可以替換成將這張角色卡放置在廢棄區。【防禦】",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-095",
+    "variant_id": "OP15-095",
+    "name": "橡膠暴風雨",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【主要】可將1張自己的咚‼卡置為休息狀態：若自己廢棄區有15張以上卡片時，最多1張自己擁有《草帽一行人》特徵的領航卡或角色卡，在這個回合，力量值+3000。【反擊】若自己廢棄區有15張以上卡片時，最多1張自己的領航卡或角色卡，在這場對戰中，力量值+4000。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-096",
+    "variant_id": "OP15-096",
+    "name": "飛燕前跳",
+    "category": "EVENT",
+    "life": null,
+    "cost": "-",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【主要】可將1張自己的咚‼卡置為休息狀態：若自己的領航卡擁有《草帽一行人》特徵時，將5張自己卡組上面的卡片放置在廢棄區。【反擊】可以廢棄1張自己的手牌：最多1張自己的領航卡或角色卡，在這場對戰中，力量值+3000。",
+    "source": "神之島的冒險【OP-15】"
+  },
+  {
+    "card_id": "OP15-097",
+    "variant_id": "OP15-097",
+    "name": "身為一個人這太丟臉了",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【主要】若自己廢棄區有10張以上卡片時，最多1張對手原本費用5以下的角色卡，在下一個對手結束階段結束前，無法進行攻擊。",
+    "source": "神之島的冒險【OP-15】"
+  }
+]

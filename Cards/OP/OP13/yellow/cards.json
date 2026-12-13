@@ -1,0 +1,484 @@
+[
+  {
+    "card_id": "OP13-100",
+    "variant_id": "OP13-100",
+    "name": "珠寶・波妮",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "波妮海賊團"
+    ],
+    "effect": "【我方回合中】【每回合1次】自己持有【觸發器】的角色卡登場時，可以發動。附加最多2張休息狀態的咚‼卡在1張自己的領航卡或角色卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-100",
+    "variant_id": "OP13-100_p1",
+    "name": "珠寶・波妮",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "波妮海賊團"
+    ],
+    "effect": "【我方回合中】【每回合1次】自己持有【觸發器】的角色卡登場時，可以發動。附加最多2張休息狀態的咚‼卡在1張自己的領航卡或角色卡。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-101",
+    "variant_id": "OP13-101",
+    "name": "阿特拉斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "科學家"
+    ],
+    "effect": "-",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-102",
+    "variant_id": "OP13-102",
+    "name": "愛迪生",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "科學家"
+    ],
+    "effect": "【啟動主要】可將這張角色卡放置在廢棄區：若自己的生命值卡張數少於等於對手的生命值卡張數時，抽1張卡片。之後，將最多1張對手費用3以下的角色卡置為休息狀態。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-103",
+    "variant_id": "OP13-103",
+    "name": "犰犰",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "波妮海賊團"
+    ],
+    "effect": "-",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-104",
+    "variant_id": "OP13-104",
+    "name": "光月日和",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "和之國",
+      "光月家"
+    ],
+    "effect": "【防禦】【KO時】可以廢棄1張自己的手牌：若自己的領航卡有多種顏色時，將最多1張自己卡組上面的卡片加入生命值區上面。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-105",
+    "variant_id": "OP13-105",
+    "name": "光月桃之助",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "和之國",
+      "光月家"
+    ],
+    "effect": "【登場時】查看自己全數的生命值卡，並依任意順序放置。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-106",
+    "variant_id": "OP13-106",
+    "name": "珂妮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "波妮海賊團"
+    ],
+    "effect": "【對方回合中】發動【觸發器】時，這張角色卡，在這個回合，獲得【防禦】。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-107",
+    "variant_id": "OP13-107",
+    "name": "釋迦",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "科學家"
+    ],
+    "effect": "-",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-108",
+    "variant_id": "OP13-108",
+    "name": "珠寶・波妮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "波妮海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《蛋頭》特徵時，這張角色卡，在這個回合，獲得【速攻】。之後，對手將1張自身生命值區上面的卡片加入手牌。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-108",
+    "variant_id": "OP13-108_p1",
+    "name": "珠寶・波妮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "波妮海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《蛋頭》特徵時，這張角色卡，在這個回合，獲得【速攻】。之後，對手將1張自身生命值區上面的卡片加入手牌。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-109",
+    "variant_id": "OP13-109",
+    "name": "珠寶・波妮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "超新星",
+      "波妮海賊團"
+    ],
+    "effect": "若這張角色卡因對手的效果即將離開場上時，可以替換成將1張自己生命值區上面的卡片翻成正面朝上。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-110",
+    "variant_id": "OP13-110",
+    "name": "絲媞希",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "CP0"
+    ],
+    "effect": "【防禦】【登場時】若自己的領航卡擁有《蛋頭》特徵時，使最多1張自己手牌中費用5以下持有【觸發器】的角色卡登場。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-110",
+    "variant_id": "OP13-110_p1",
+    "name": "絲媞希",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "CP0"
+    ],
+    "effect": "【防禦】【登場時】若自己的領航卡擁有《蛋頭》特徵時，使最多1張自己手牌中費用5以下持有【觸發器】的角色卡登場。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-111",
+    "variant_id": "OP13-111",
+    "name": "畢達哥拉斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "科學家"
+    ],
+    "effect": "-",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-112",
+    "variant_id": "OP13-112",
+    "name": "貝卡帕庫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "科學家"
+    ],
+    "effect": "若自己已附加的咚‼卡合計2張以上時，這張角色卡獲得【防禦】。(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-113",
+    "variant_id": "OP13-113",
+    "name": "莉莉絲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "科學家"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看4張卡片，公開最多1張除了「莉莉絲」以外持有【觸發器】的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-113",
+    "variant_id": "OP13-113_p1",
+    "name": "莉莉絲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "科學家"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看4張卡片，公開最多1張除了「莉莉絲」以外持有【觸發器】的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-114",
+    "variant_id": "OP13-114",
+    "name": "S-蛇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "熾天使",
+      "蛋頭"
+    ],
+    "effect": "【登場時】/【攻擊時】可將1張自己生命值區上面的卡片翻成正面朝上：最多1張對手的角色卡，在這個回合，力量值-2000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-114",
+    "variant_id": "OP13-114_p1",
+    "name": "S-蛇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "4",
+    "features": [
+      "熾天使",
+      "蛋頭"
+    ],
+    "effect": "【登場時】/【攻擊時】可將1張自己生命值區上面的卡片翻成正面朝上：最多1張對手的角色卡，在這個回合，力量值-2000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-115",
+    "variant_id": "OP13-115",
+    "name": "「紙繪」「殘身」",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "CP0"
+    ],
+    "effect": "【反擊】最多1張自己的領航卡或角色卡，在這場對戰中，力量值+3000。之後，若對手的生命值卡在2張以下時，最多1張自己的領航卡或角色卡，在這個回合，力量值+1000。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-116",
+    "variant_id": "OP13-116",
+    "name": "在這片海上，最自由的人就是海賊王!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【主要】從自己的卡組上面查看5張卡片，公開最多1張擁有《超新星》特徵的角色卡，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "傳承的意志【OP-13】"
+  },
+  {
+    "card_id": "OP13-117",
+    "variant_id": "OP13-117",
+    "name": "橡膠純白圖章",
+    "category": "EVENT",
+    "life": null,
+    "cost": "5",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "蛋頭",
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "【主要】可將1張自己生命值區上面的卡片翻成正面朝上：KO最多1張對手原本費用6以下的角色卡。",
+    "source": "傳承的意志【OP-13】"
+  }
+]

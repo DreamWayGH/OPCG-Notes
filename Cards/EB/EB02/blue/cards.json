@@ -1,0 +1,356 @@
+[
+  {
+    "card_id": "EB01-021",
+    "variant_id": "EB01-021_p2",
+    "name": "般若拔",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "推進城"
+    ],
+    "effect": "我方回合結束時，可將我方1張費用2以上《推進城》角色返回手牌，追加1張活動咚!!。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-022",
+    "variant_id": "EB02-022",
+    "name": "騙人布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "東方藍",
+      "草帽一行人"
+    ],
+    "effect": "登場時若我方力量5000以上角色不多於2張，可從手牌登場1張力量6000以下且原本無效果的角色。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-022",
+    "variant_id": "EB02-022_p1",
+    "name": "騙人布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "東方藍",
+      "草帽一行人"
+    ],
+    "effect": "登場時若我方力量5000以上角色不多於2張，可從手牌登場1張力量6000以下且原本無效果的角色。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-023",
+    "variant_id": "EB02-023",
+    "name": "克洛克達爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "我方回合每回合一次，對手角色被我方效果返回手牌時，可查看牌組頂3張並任意排列回牌組頂或底。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-024",
+    "variant_id": "EB02-024",
+    "name": "狙擊王",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "狙擊島"
+    ],
+    "effect": "規則上名稱也視為騙人布；登場抽2張，將2張手牌放到牌組底，之後可將對手1張費用1以下角色返回手牌。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-025",
+    "variant_id": "EB02-025",
+    "name": "唐吉訶德・羅希南特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "主要階段可休息1張我方咚!!及此領袖；若領袖是唐吉訶德・羅希南特，查看牌組頂5張並以休息狀態登場1張費用2以下角色。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-026",
+    "variant_id": "EB02-026",
+    "name": "納菲魯塔利・薇薇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "若我方領袖為多色且手牌不多於5張，登場抽2張。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-026",
+    "variant_id": "EB02-026_p1",
+    "name": "納菲魯塔利・薇薇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "阿拉巴斯坦王國"
+    ],
+    "effect": "若我方領袖為多色且手牌不多於5張，登場抽2張。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-027",
+    "variant_id": "EB02-027",
+    "name": "比斯塔",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "登場將對手1張力量1000以下角色放到持有者牌組底。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-028",
+    "variant_id": "EB02-028",
+    "name": "波特卡斯・D・艾斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "阿拉巴斯坦王國",
+      "白鬍子海賊團"
+    ],
+    "effect": "若領袖有《白鬍子海賊團》特徵，登場查看牌組頂5張，最多拿取1張費用2角色，並可將手牌1張費用2角色以休息狀態登場。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-029",
+    "variant_id": "EB02-029",
+    "name": "龍爺",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "動物",
+      "東方藍"
+    ],
+    "effect": "無特殊效果（基礎能力不另列）。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-030",
+    "variant_id": "EB02-030",
+    "name": "就是夥伴的夢想被嘲笑的時候!!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "阿拉巴斯坦王國",
+      "草帽一行人"
+    ],
+    "effect": "反擊時，我方角色本回合若在戰鬥中即將被KO，可棄1張手牌代替。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "EB02-031",
+    "variant_id": "EB02-031",
+    "name": "Hope",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "音樂"
+    ],
+    "effect": "主要階段查看牌組頂4張，最多拿取1張費用4以上卡，其餘放回牌組底。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP05-022",
+    "variant_id": "OP05-022_p2",
+    "name": "唐吉訶德・羅希南特",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "海軍",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "具有防禦能力；我方回合結束時若手牌不多於6張，可將此領袖轉為活動。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP06-042",
+    "variant_id": "OP06-042_p2",
+    "name": "賓什莫克・麗珠",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "我方回合每回合一次，我方咚!!返回咚!!牌組時抽1張。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP07-038",
+    "variant_id": "OP07-038_p2",
+    "name": "波雅・漢考克",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "我方回合每回合一次，我方角色因自身效果離場時，若手牌不多於5張可抽1張。",
+    "source": "Anime 25th collection【EB-02】"
+  },
+  {
+    "card_id": "OP08-002",
+    "variant_id": "OP08-002_p2",
+    "name": "馬可",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "咚!!×1、每回合一次抽1張並將1張手牌放到牌組頂或底，之後使對手1張角色本回合-2000。",
+    "source": "Anime 25th collection【EB-02】"
+  }
+]

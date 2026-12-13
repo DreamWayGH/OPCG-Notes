@@ -1,0 +1,571 @@
+[
+  {
+    "card_id": "OP16-001",
+    "variant_id": "OP16-001",
+    "name": "波特卡斯・D・艾斯",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】最多1張自己力量值8000以上、擁有包含『白鬍子海賊團』特徵的角色卡或「蒙其・D・魯夫」，在這個回合，獲得【速攻】。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-001",
+    "variant_id": "OP16-001_p1",
+    "name": "波特卡斯・D・艾斯",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】最多1張自己力量值8000以上、擁有包含『白鬍子海賊團』特徵的角色卡或「蒙其・D・魯夫」，在這個回合，獲得【速攻】。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-002",
+    "variant_id": "OP16-002",
+    "name": "以藏",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "5",
+    "features": [
+      "和之國",
+      "白鬍子海賊團"
+    ],
+    "effect": "【登場時】可以公開1張自己手牌中力量值8000的角色卡：抽1張卡片。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-003",
+    "variant_id": "OP16-003",
+    "name": "艾德華・紐蓋特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "四皇",
+      "白鬍子海賊團"
+    ],
+    "effect": "【我方回合中】自己的領航卡獲得【雙重攻擊】、力量值+2000。【登場時】可以公開2張自己手牌中力量值8000的角色卡：最多1張對手的角色卡，在這個回合，力量值-6000。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-003",
+    "variant_id": "OP16-003_p1",
+    "name": "艾德華・紐蓋特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "四皇",
+      "白鬍子海賊團"
+    ],
+    "effect": "【我方回合中】自己的領航卡獲得【雙重攻擊】、力量值+2000。【登場時】可以公開2張自己手牌中力量值8000的角色卡：最多1張對手的角色卡，在這個回合，力量值-6000。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-004",
+    "variant_id": "OP16-004",
+    "name": "克利耶爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "-",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-005",
+    "variant_id": "OP16-005",
+    "name": "薩吉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "若場上有自己力量值8000以上擁有包含『白鬍子海賊團』特徵的角色卡時，手牌中這張卡片的費用-3。【防禦】",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-006",
+    "variant_id": "OP16-006",
+    "name": "傑克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "四皇",
+      "紅髮海賊團"
+    ],
+    "effect": "【登場時】可將2張自己的咚‼卡置為休息狀態：KO最多1張對手力量值4000以下的角色卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-007",
+    "variant_id": "OP16-007",
+    "name": "裘斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【防禦】【登場時】可以公開1張自己手牌中力量值8000的角色卡：最多1張對手的角色卡，在這個回合，力量值-1000。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-008",
+    "variant_id": "OP16-008",
+    "name": "史庫亞德",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團旗下"
+    ],
+    "effect": "【登場時】可將1張自己原本力量值10000的角色卡放置在廢棄區：KO最多1張對手力量值8000以下的角色卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-009",
+    "variant_id": "OP16-009",
+    "name": "史比托・吉爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【登場時】可以廢棄1張自己手牌中力量值8000的角色卡：這張角色卡，在下一個對手結束階段結束前，獲得【速攻】、力量值+2000。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-010",
+    "variant_id": "OP16-010",
+    "name": "納米爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "魚人族",
+      "白鬍子海賊團"
+    ],
+    "effect": "【登場時】可以公開1張自己手牌中力量值8000的角色卡：KO最多1張對手原本力量值2000以下的角色卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-011",
+    "variant_id": "OP16-011",
+    "name": "比斯塔",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【登場時】可以公開1張自己手牌中力量值8000的角色卡：抽1張卡片。【咚‼×1】【攻擊時】KO最多2張對手原本力量值2000以下的角色卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-012",
+    "variant_id": "OP16-012",
+    "name": "班・貝克曼",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "5",
+    "features": [
+      "紅髮海賊團"
+    ],
+    "effect": "【防禦】【登場時】可將1張自己的咚‼卡置為休息狀態：若自己的領航卡擁有《紅髮海賊團》特徵、自己的場上有10張咚‼卡時，使最多1張自己手牌中的「傑克」登場。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-013",
+    "variant_id": "OP16-013",
+    "name": "馬克凱",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團旗下"
+    ],
+    "effect": "【KO時】KO最多1張對手原本力量值8000以下的角色卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-014",
+    "variant_id": "OP16-014",
+    "name": "馬可",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "若自己的角色卡因對手的效果即將離開場上時，可以替換成KO這張角色卡。【KO時】可以廢棄1張自己手牌中力量值8000的角色卡：使這張角色卡從廢棄區中登場。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-014",
+    "variant_id": "OP16-014_p1",
+    "name": "馬可",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "若自己的角色卡因對手的效果即將離開場上時，可以替換成KO這張角色卡。【KO時】可以廢棄1張自己手牌中力量值8000的角色卡：使這張角色卡從廢棄區中登場。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-015",
+    "variant_id": "OP16-015",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "推進城",
+      "草帽一行人"
+    ],
+    "effect": "若自己的領航卡卡片名稱包含『艾斯』、自己場上的咚‼卡有6張以上時，手牌中這張卡片的費用-2。【對方攻擊時】可以廢棄1張自己手牌中力量值8000的角色卡：自己的領航卡和這張角色卡，在這個回合，原本的力量值變更成7000。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-015",
+    "variant_id": "OP16-015_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "推進城",
+      "草帽一行人"
+    ],
+    "effect": "若自己的領航卡卡片名稱包含『艾斯』、自己場上的咚‼卡有6張以上時，手牌中這張卡片的費用-2。【對方攻擊時】可以廢棄1張自己手牌中力量值8000的角色卡：自己的領航卡和這張角色卡，在這個回合，原本的力量值變更成7000。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-016",
+    "variant_id": "OP16-016",
+    "name": "蘭巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團旗下"
+    ],
+    "effect": "-",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-017",
+    "variant_id": "OP16-017",
+    "name": "小歐斯Jr.",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "巨人族",
+      "白鬍子海賊團旗下"
+    ],
+    "effect": "若場上沒有自己費用8以上擁有包含『白鬍子海賊團』特徵的角色卡時，這張角色卡的力量值-4000。【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-018",
+    "variant_id": "OP16-018",
+    "name": "洛克斯達",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "紅髮海賊團"
+    ],
+    "effect": "【每回合1次】若自己擁有《紅髮海賊團》特徵的角色卡即將遭到KO時，可以替換成廢棄1張自己手牌中力量值6000以上的角色卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-019",
+    "variant_id": "OP16-019",
+    "name": "讓他們看看我們的力量!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "9",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【主要】使最多2張自己手牌中力量值8000擁有包含『白鬍子海賊團』特徵的角色卡登場。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-020",
+    "variant_id": "OP16-020",
+    "name": "要跟隨我的人拋棄生命跟我來吧!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "-",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "四皇",
+      "白鬍子海賊團"
+    ],
+    "effect": "【主要】可將1張自己的咚‼卡置為休息狀態、並公開1張自己手牌中力量值8000的角色卡：抽1張卡片。【反擊】可以廢棄1張自己的手牌：最多1張自己的領航卡或角色卡，在這場對戰中，力量值+3000。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-021",
+    "variant_id": "OP16-021",
+    "name": "白鯨號",
+    "category": "STAGE",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《白鬍子海賊團》特徵時，從自己的卡組上面查看3張卡片，將最多1張卡片加入手牌。之後，將其餘卡片依任意順序放到卡組下面。【啟動主要】可將這張舞台卡放置在廢棄區：附加最多1張休息狀態的咚‼卡在1張自己的領航卡或角色卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-021",
+    "variant_id": "OP16-021_p1",
+    "name": "白鯨號",
+    "category": "STAGE",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《白鬍子海賊團》特徵時，從自己的卡組上面查看3張卡片，將最多1張卡片加入手牌。之後，將其餘卡片依任意順序放到卡組下面。【啟動主要】可將這張舞台卡放置在廢棄區：附加最多1張休息狀態的咚‼卡在1張自己的領航卡或角色卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-118",
+    "variant_id": "OP16-118",
+    "name": "波特卡斯・D・艾斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "自己手牌中力量值8000的角色卡全數，變更成反擊+2000。【登場時】/【KO時】從自己的卡組上面查看5張卡片，公開最多1張「蒙其・D・魯夫」或擁有包含『白鬍子海賊團』特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-118",
+    "variant_id": "OP16-118_p1",
+    "name": "波特卡斯・D・艾斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "自己手牌中力量值8000的角色卡全數，變更成反擊+2000。【登場時】/【KO時】從自己的卡組上面查看5張卡片，公開最多1張「蒙其・D・魯夫」或擁有包含『白鬍子海賊團』特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "決戰時刻【OP-16】"
+  }
+]

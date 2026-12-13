@@ -1,0 +1,574 @@
+[
+  {
+    "card_id": "OP12-061",
+    "variant_id": "OP12-061",
+    "name": "唐吉訶德・羅希南特",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【每回合1次】若自己的「托拉法爾加・羅」即將遭到KO時，可以替換成將1張自己生命值區上面的卡片加入手牌。【啟動主要】【每回合1次】咚‼-1：在這個回合，接下來使自己手牌中費用4以上的「托拉法爾加・羅」登場的支付費用減少2。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-061",
+    "variant_id": "OP12-061_p1",
+    "name": "唐吉訶德・羅希南特",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【每回合1次】若自己的「托拉法爾加・羅」即將遭到KO時，可以替換成將1張自己生命值區上面的卡片加入手牌。【啟動主要】【每回合1次】咚‼-1：在這個回合，接下來使自己手牌中費用4以上的「托拉法爾加・羅」登場的支付費用減少2。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-081",
+    "variant_id": "OP12-081",
+    "name": "可亞拉",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑",
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "這張領航卡攻擊對手的領航卡時，若場上有2張以上自己費用8以上的角色卡時，抽1張卡片。【每回合1次】對手使原本費用8以上的角色卡登場時、或對手因角色卡的效果使角色卡登場時，可以發動。對手將1張自身生命值區上面的卡片加入手牌。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-081",
+    "variant_id": "OP12-081_p1",
+    "name": "可亞拉",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑",
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "這張領航卡攻擊對手的領航卡時，若場上有2張以上自己費用8以上的角色卡時，抽1張卡片。【每回合1次】對手使原本費用8以上的角色卡登場時、或對手因角色卡的效果使角色卡登場時，可以發動。對手將1張自身生命值區上面的卡片加入手牌。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-099",
+    "variant_id": "OP12-099",
+    "name": "卡爾葛拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "加亞島",
+      "空島",
+      "香朵拉的戰士"
+    ],
+    "effect": "【我方回合中】生命值卡離開時，抽1張卡片。之後，在這個回合，自己無法以自己的效果抽取卡片。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-100",
+    "variant_id": "OP12-100",
+    "name": "薩波",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "若自己的生命值卡在3張以下時，這張角色卡獲得【防禦】、費用+3。【登場時】可將1張自己生命值區上面的卡片加入手牌：抽2張卡片，並廢棄1張自己的手牌。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-101",
+    "variant_id": "OP12-101",
+    "name": "珠寶・波妮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "超新星",
+      "波妮海賊團"
+    ],
+    "effect": "【啟動主要】可將這張角色卡置為休息狀態：自己擁有《超新星》特徵的領航卡，在下一個對手回合結束前，力量值+1000。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-102",
+    "variant_id": "OP12-102",
+    "name": "白星公主",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "自己原本費用6以下的角色卡因對手的效果即將離開場上時，可以替換成將1張自己生命值區上面的卡片翻成正面朝上。【對方回合中】若場上沒有自己其他原本費用2的「白星公主」時，自己擁有《海王類》特徵的角色卡全數力量值+2000。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-102",
+    "variant_id": "OP12-102_p1",
+    "name": "白星公主",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "人魚族",
+      "魚人島"
+    ],
+    "effect": "自己原本費用6以下的角色卡因對手的效果即將離開場上時，可以替換成將1張自己生命值區上面的卡片翻成正面朝上。【對方回合中】若場上沒有自己其他原本費用2的「白星公主」時，自己擁有《海王類》特徵的角色卡全數力量值+2000。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-103",
+    "variant_id": "OP12-103",
+    "name": "賽特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "加亞島",
+      "空島",
+      "香朵拉的戰士"
+    ],
+    "effect": "-",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-104",
+    "variant_id": "OP12-104",
+    "name": "戰桃丸",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "蛋頭",
+      "海軍"
+    ],
+    "effect": "-",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-105",
+    "variant_id": "OP12-105",
+    "name": "托拉法爾加・菈米",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "福連伯斯"
+    ],
+    "effect": "【我方回合中】【登場時】最多1張自己的「托拉法爾加・羅」，在這個回合，力量值+2000。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-106",
+    "variant_id": "OP12-106",
+    "name": "托拉法爾加・羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "多雷斯羅薩",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-107",
+    "variant_id": "OP12-107",
+    "name": "唐吉訶德・多佛朗明哥",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "王下七武海",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "自己的生命值卡在2張以下時，這張角色卡獲得【速攻】。(這張卡片在登場的回合即可攻擊)【對方回合中】【KO時】將最多1張自己卡組上面的卡片加入生命值區上面。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-108",
+    "variant_id": "OP12-108",
+    "name": "唐吉訶德・羅希南特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張「托拉法爾加・羅」，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-108",
+    "variant_id": "OP12-108_p1",
+    "name": "唐吉訶德・羅希南特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【登場時】從自己的卡組上面查看5張卡片，公開最多1張「托拉法爾加・羅」，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-109",
+    "variant_id": "OP12-109",
+    "name": "和平主義者",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "生物兵器",
+      "蛋頭",
+      "海軍"
+    ],
+    "effect": "-",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-110",
+    "variant_id": "OP12-110",
+    "name": "水牛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "-",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-111",
+    "variant_id": "OP12-111",
+    "name": "BABY5",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "-",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-112",
+    "variant_id": "OP12-112",
+    "name": "BABY5",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "-",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-113",
+    "variant_id": "OP12-113",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【KO時】若自己的領航卡擁有《超新星》特徵時，使最多1張自己手牌中費用4以下擁有《超新星》特徵的角色卡，以休息狀態登場。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-114",
+    "variant_id": "OP12-114",
+    "name": "瓦夷帕",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "空島",
+      "香朵拉的戰士"
+    ],
+    "effect": "-",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-115",
+    "variant_id": "OP12-115",
+    "name": "我愛你喲!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "海軍",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "【反擊】最多1張自己的領航卡或角色卡，在這場對戰中，力量值+2000。之後，自己的生命值卡在2張以下時，將最多1張自己廢棄區中的「托拉法爾加・羅」，加入手牌。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-116",
+    "variant_id": "OP12-116",
+    "name": "我會敲響鐘聲等著你!!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "加亞島",
+      "空島",
+      "香朵拉的戰士"
+    ],
+    "effect": "【主要】從自己的卡組上面查看5張卡片，公開合計最多2張擁有《香朵拉的戰士》特徵的角色卡或「蒙布朗・諾蘭德」，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-117",
+    "variant_id": "OP12-117",
+    "name": "破壞弦",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "3",
+    "features": [
+      "超新星",
+      "基德海賊團"
+    ],
+    "effect": "【主要】可將5張自己的咚‼卡置為休息狀態：若自己的領航卡擁有《超新星》特徵時，將最多1張費用9以下的角色卡，以背面朝上加入持有者的生命值區上面或下面。【反擊】自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-119",
+    "variant_id": "OP12-119",
+    "name": "巴索羅繆・大熊",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "王下七武海",
+      "革命軍"
+    ],
+    "effect": "【登場時】可以廢棄1張自己的手牌：將最多1張自己卡組上面的卡片加入生命值區上面。之後，這張角色卡，在下一個對手結束階段結束前，費用+2。【對方回合中】【KO時】將最多1張自己卡組上面的卡片加入生命值區上面。",
+    "source": "師徒的情義【OP-12】"
+  },
+  {
+    "card_id": "OP12-119",
+    "variant_id": "OP12-119_p1",
+    "name": "巴索羅繆・大熊",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "王下七武海",
+      "革命軍"
+    ],
+    "effect": "【登場時】可以廢棄1張自己的手牌：將最多1張自己卡組上面的卡片加入生命值區上面。之後，這張角色卡，在下一個對手結束階段結束前，費用+2。【對方回合中】【KO時】將最多1張自己卡組上面的卡片加入生命值區上面。",
+    "source": "師徒的情義【OP-12】"
+  }
+]

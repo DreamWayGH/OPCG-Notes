@@ -1,0 +1,580 @@
+[
+  {
+    "card_id": "OP16-079",
+    "variant_id": "OP16-079",
+    "name": "大和",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "自己廢棄區中擁有《和之國》特徵的角色卡登場時，該張角色卡，在這個回合，獲得【速攻】。(這張卡片在登場的回合即可攻擊)",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-079",
+    "variant_id": "OP16-079_p1",
+    "name": "大和",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "自己廢棄區中擁有《和之國》特徵的角色卡登場時，該張角色卡，在這個回合，獲得【速攻】。(這張卡片在登場的回合即可攻擊)",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-080",
+    "variant_id": "OP16-080",
+    "name": "馬歇爾・D・汀奇",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "黑鬍子海賊團"
+    ],
+    "effect": "【對方回合中】自己的角色卡全數費用+1。【對方攻擊時】【每回合1次】可以廢棄1張自己手牌中持有【觸發器】的卡片：將該攻擊的對象換成這張領航卡或自己擁有《黑鬍子海賊團》特徵的角色卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-080",
+    "variant_id": "OP16-080_p1",
+    "name": "馬歇爾・D・汀奇",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑",
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "黑鬍子海賊團"
+    ],
+    "effect": "【對方回合中】自己的角色卡全數費用+1。【對方攻擊時】【每回合1次】可以廢棄1張自己手牌中持有【觸發器】的卡片：將該攻擊的對象換成這張領航卡或自己擁有《黑鬍子海賊團》特徵的角色卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-081",
+    "variant_id": "OP16-081",
+    "name": "玉兒",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "【啟動主要】可將這張角色卡置為休息狀態：若場上有費用8以上的角色卡，最多1張對手的角色卡，在這個回合，力量值-2000。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-082",
+    "variant_id": "OP16-082",
+    "name": "錦右衛門",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "和之國",
+      "紅鞘九人眾"
+    ],
+    "effect": "這張角色卡的費用+3。【登場時】若自己的領航卡擁有《和之國》特徵時，從自己的卡組上面查看5張卡片，公開最多1張擁有《和之國》特徵的卡片，並加入手牌。之後，將其餘卡片放到廢棄區。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-082",
+    "variant_id": "OP16-082_p1",
+    "name": "錦右衛門",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "和之國",
+      "紅鞘九人眾"
+    ],
+    "effect": "這張角色卡的費用+3。【登場時】若自己的領航卡擁有《和之國》特徵時，從自己的卡組上面查看5張卡片，公開最多1張擁有《和之國》特徵的卡片，並加入手牌。之後，將其餘卡片放到廢棄區。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-083",
+    "variant_id": "OP16-083",
+    "name": "光月御田",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "和之國",
+      "光月家"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)【登場時】可以廢棄1張自己手牌中費用8以上的角色卡：抽2張卡片。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-084",
+    "variant_id": "OP16-084",
+    "name": "光月桃之助",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "和之國",
+      "光月家"
+    ],
+    "effect": "【啟動主要】可將費用20以上的這張角色卡放置在廢棄區：若自己的場上有9張以上咚‼卡時，使最多1張自己廢棄區中費用9的「光月桃之助」登場。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-085",
+    "variant_id": "OP16-085",
+    "name": "光月桃之助",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "和之國",
+      "光月家"
+    ],
+    "effect": "【防禦】【登場時】使最多1張自己廢棄區中除了「光月桃之助」以外費用6以下擁有《和之國》特徵的角色卡登場。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-085",
+    "variant_id": "OP16-085_p1",
+    "name": "光月桃之助",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "和之國",
+      "光月家"
+    ],
+    "effect": "【防禦】【登場時】使最多1張自己廢棄區中除了「光月桃之助」以外費用6以下擁有《和之國》特徵的角色卡登場。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-086",
+    "variant_id": "OP16-086",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "和之國",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-087",
+    "variant_id": "OP16-087",
+    "name": "忍",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "1000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "【登場時】可將這張角色卡放置在廢棄區：若自己的領航卡擁有《和之國》特徵時，抽1張卡片，最多1張自己的「光月桃之助」，在這個回合，費用+20。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-088",
+    "variant_id": "OP16-088",
+    "name": "霜月牛丸",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-089",
+    "variant_id": "OP16-089",
+    "name": "喬拉可爾・密佛格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "王下七武海"
+    ],
+    "effect": "【速攻：角色】 (這張卡片在登場的回合即可攻擊角色卡)【登場時】抽2張卡片，並廢棄2張自己的手牌。之後，最多1張對手的角色卡，在這個回合，費用-4。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-090",
+    "variant_id": "OP16-090",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "動物",
+      "和之國",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】抽2張卡片，並廢棄2張自己的手牌。之後，KO最多1張對手費用1以下的角色卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-091",
+    "variant_id": "OP16-091",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "和之國",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有《和之國》特徵時，從自己的卡組上面查看4張卡片，公開最多1張除了「娜美」以外擁有《和之國》特徵的卡片，並加入手牌。之後，將其餘卡片放到廢棄區。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-092",
+    "variant_id": "OP16-092",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "和之國",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】可以廢棄1張自己手牌中費用8以上的角色卡：抽2張卡片。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-093",
+    "variant_id": "OP16-093",
+    "name": "巴索羅繆・大熊",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "革命軍"
+    ],
+    "effect": "【登場時】抽2張卡片，並廢棄2張自己的手牌。之後，附加最多1張休息狀態的咚‼卡在1張自己的領航卡或角色卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-094",
+    "variant_id": "OP16-094",
+    "name": "波特卡斯・D・艾斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "和之國",
+      "黑桃海賊團"
+    ],
+    "effect": "【KO時】對手廢棄2張自身的手牌。【啟動主要】【每回合1次】附加最多1張休息狀態的咚‼卡在1張自己擁有《和之國》特徵的領航卡或角色卡。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-095",
+    "variant_id": "OP16-095",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "和之國",
+      "草帽一行人"
+    ],
+    "effect": "【登場時】最多1張自己黑色擁有《和之國》特徵的角色卡，在這個回合，獲得【防禦不可】。(這張卡片不會遭到防禦)",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-096",
+    "variant_id": "OP16-096",
+    "name": "大和",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "【防禦不可】(這張卡片不會遭到防禦)【KO時】使最多1張自己廢棄區中費用6以下的「大和」登場。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-097",
+    "variant_id": "OP16-097",
+    "name": "大和",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "【登場時】將最多1張自己廢棄區中費用6以下擁有《和之國》特徵的角色卡，加入手牌。之後，使最多1張自己手牌中費用2以下的角色卡登場。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-098",
+    "variant_id": "OP16-098",
+    "name": "大和",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "【登場時】抽1張卡片，並廢棄1張自己的手牌。【啟動主要】可將這張角色卡放置在廢棄區：使最多1張自己廢棄區中費用8黑色的「大和」登場。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-098",
+    "variant_id": "OP16-098_p1",
+    "name": "大和",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "【登場時】抽1張卡片，並廢棄1張自己的手牌。【啟動主要】可將這張角色卡放置在廢棄區：使最多1張自己廢棄區中費用8黑色的「大和」登場。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-099",
+    "variant_id": "OP16-099",
+    "name": "我是來切斷那份“親緣”的!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "【主要】可將6張自己的咚‼卡置為休息狀態：將5張自己卡組上面的卡片放置在廢棄區。之後，使最多1張自己廢棄區中費用6以下擁有《和之國》特徵的角色卡登場。【反擊】自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-100",
+    "variant_id": "OP16-100",
+    "name": "冰諸斬",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "【主要】可將2張自己的咚‼卡置為休息狀態：在這個回合，若對手的角色卡遭到KO時，將自己的領航卡「大和」置為活動狀態。【反擊】自己的領航卡，在這場對戰中，力量值+3000。",
+    "source": "決戰時刻【OP-16】"
+  },
+  {
+    "card_id": "OP16-101",
+    "variant_id": "OP16-101",
+    "name": "馬幻刃",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "和之國"
+    ],
+    "effect": "【主要】最多1張自己的領航卡或角色卡，在這個回合，力量值+3000。之後，若自己廢棄區有10張以上卡片時，KO最多1張對手費用2以下的角色卡。",
+    "source": "決戰時刻【OP-16】"
+  }
+]
