@@ -1,0 +1,556 @@
+[
+  {
+    "card_id": "OP09-042",
+    "variant_id": "OP09-042",
+    "name": "巴其",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "四皇",
+      "十字公會"
+    ],
+    "effect": "啟動主要：可將5張我方咚‼卡置為休息狀態，並廢棄1張我方手牌：使最多1張自己手牌中擁有《十字公會》特徵的角色卡登場。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-042",
+    "variant_id": "OP09-042_p1",
+    "name": "巴其",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "四皇",
+      "十字公會"
+    ],
+    "effect": "啟動主要：可將5張我方咚‼卡置為休息狀態，並廢棄1張我方手牌：使最多1張自己手牌中擁有《十字公會》特徵的角色卡登場。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-043",
+    "variant_id": "OP09-043",
+    "name": "亞爾麗塔",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "十字公會"
+    ],
+    "effect": "KO時：若我方領航卡擁有《十字公會》特徵，使最多1張自己手牌中除了「亞爾麗塔」以外費用5以下的角色卡登場。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-044",
+    "variant_id": "OP09-044",
+    "name": "以藏",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "和之國",
+      "白鬍子海賊團"
+    ],
+    "effect": "攻擊時：從我方卡組上面查看5張卡片，公開最多1張擁有《和之國》特徵或包含『白鬍子海賊團』特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面，並廢棄1張我方手牌。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-045",
+    "variant_id": "OP09-045",
+    "name": "卡巴吉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "十字公會"
+    ],
+    "effect": "若場上有我方角色卡「巴其」或「摩奇」時，這張角色卡在對戰中不會遭到KO。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-046",
+    "variant_id": "OP09-046",
+    "name": "克洛克達爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "十字公會",
+      "前B・W"
+    ],
+    "effect": "登場時：使最多1張自己手牌中費用5以下、擁有《十字公會》特徵或包含『B・W』特徵的角色卡登場。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-046",
+    "variant_id": "OP09-046_p1",
+    "name": "克洛克達爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "十字公會",
+      "前B・W"
+    ],
+    "effect": "登場時：使最多1張自己手牌中費用5以下、擁有《十字公會》特徵或包含『B・W』特徵的角色卡登場。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-047",
+    "variant_id": "OP09-047",
+    "name": "光月御田",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "和之國",
+      "白鬍子海賊團"
+    ],
+    "effect": "雙重攻擊：(這張卡片造成的傷害為2)KO時：抽2張卡片，並廢棄1張我方手牌。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-048",
+    "variant_id": "OP09-048",
+    "name": "喬拉可爾・密佛格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "十字公會"
+    ],
+    "effect": "防禦：(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)登場時：抽2張卡片，並廢棄1張我方手牌。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-048",
+    "variant_id": "OP09-048_p1",
+    "name": "喬拉可爾・密佛格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "十字公會"
+    ],
+    "effect": "防禦：(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)登場時：抽2張卡片，並廢棄1張我方手牌。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-049",
+    "variant_id": "OP09-049",
+    "name": "裘斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "-",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-050",
+    "variant_id": "OP09-050",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "東方藍"
+    ],
+    "effect": "攻擊時：從我方卡組上面查看5張卡片，公開最多1張藍色的事件卡，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-050",
+    "variant_id": "OP09-050_p1",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "東方藍"
+    ],
+    "effect": "攻擊時：從我方卡組上面查看5張卡片，公開最多1張藍色的事件卡，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-051",
+    "variant_id": "OP09-051",
+    "name": "巴其",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "四皇",
+      "十字公會"
+    ],
+    "effect": "登場時：將最多1張對方角色卡放置在持有者的卡組下面。之後，若場上沒有5張以上自己費用5以上的角色卡時，將這張角色卡放置在持有者的卡組下面。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-051",
+    "variant_id": "OP09-051_p1",
+    "name": "巴其",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "四皇",
+      "十字公會"
+    ],
+    "effect": "登場時：將最多1張對方角色卡放置在持有者的卡組下面。之後，若場上沒有5張以上自己費用5以上的角色卡時，將這張角色卡放置在持有者的卡組下面。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-051",
+    "variant_id": "OP09-051_p2",
+    "name": "巴其",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "四皇",
+      "十字公會"
+    ],
+    "effect": "登場時：將最多1張對方角色卡放置在持有者的卡組下面。之後，若場上沒有5張以上自己費用5以上的角色卡時，將這張角色卡放置在持有者的卡組下面。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-052",
+    "variant_id": "OP09-052",
+    "name": "馬可",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "對方回合中：可以廢棄1張我方手牌：這張角色卡因對方效果遭到KO時，使廢棄區中的這張角色卡，以休息狀態登場。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-053",
+    "variant_id": "OP09-053",
+    "name": "摩奇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "十字公會"
+    ],
+    "effect": "登場時：從我方卡組上面查看5張卡片，公開最多1張「利基」，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面，並使最多1張自己手牌中的「利基」登場。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-054",
+    "variant_id": "OP09-054",
+    "name": "利基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "動物",
+      "十字公會"
+    ],
+    "effect": "防禦：(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-055",
+    "variant_id": "OP09-055",
+    "name": "Mr.1(達茲・波涅士)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "十字公會",
+      "前B・W"
+    ],
+    "effect": "-",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-056",
+    "variant_id": "OP09-056",
+    "name": "Mr.3(賈爾迪諾)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "十字公會",
+      "前B・W"
+    ],
+    "effect": "登場時：從我方卡組上面查看4張卡片，公開最多1張除了「Mr.3(賈爾迪諾)」以外、擁有《十字公會》特徵或包含『B・W』特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-057",
+    "variant_id": "OP09-057",
+    "name": "十字公會",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": null,
+    "counter": null,
+    "colors": [
+      "藍"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "十字公會"
+    ],
+    "effect": "主要：從我方卡組上面查看4張卡片，公開最多1張擁有《十字公會》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-058",
+    "variant_id": "OP09-058",
+    "name": "特製馬其砲彈",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": null,
+    "counter": null,
+    "colors": [
+      "藍"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "巴其海賊團"
+    ],
+    "effect": "主要：對手將1張自身費用6以下的角色卡放回持有者的手牌。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-059",
+    "variant_id": "OP09-059",
+    "name": "蒸氣殺人事件",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": null,
+    "counter": null,
+    "colors": [
+      "藍"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "巴其海賊團"
+    ],
+    "effect": "反擊：最多1張我方領航卡或角色卡，在這場對戰中，力量值+3000。之後，廢棄最多2張我方手牌。將自己卡組上面、和廢棄卡片相同張數的卡片放置在廢棄區。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-060",
+    "variant_id": "OP09-060",
+    "name": "卡萊巴利島",
+    "category": "STAGE",
+    "life": null,
+    "cost": null,
+    "power": null,
+    "counter": null,
+    "colors": [
+      "藍"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "十字公會"
+    ],
+    "effect": "啟動主要：可將2張我方手牌依任意順序放置在卡組下面、將這張舞台卡置為休息狀態：若我方領航卡擁有《十字公會》特徵，抽2張卡片。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP07-051",
+    "variant_id": "OP07-051_p3",
+    "name": "波雅・漢考克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "登場時：最多1張對手除了「蒙其・D・魯夫」以外的角色卡，在下一個對手回合結束前，無法進行攻擊。之後，將最多1張費用1以下的角色卡放置在持有者的卡組下面。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-051",
+    "variant_id": "OP09-051_p3",
+    "name": "巴其",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "四皇",
+      "十字公會"
+    ],
+    "effect": "登場時：將最多1張對方角色卡放置在持有者的卡組下面。之後，若場上沒有5張以上自己費用5以上的角色卡時，將這張角色卡放置在持有者的卡組下面。",
+    "source": "新世界的皇帝【OP-09】"
+  }
+]

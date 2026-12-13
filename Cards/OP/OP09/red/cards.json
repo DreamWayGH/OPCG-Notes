@@ -1,0 +1,633 @@
+[
+  {
+    "card_id": "OP09-001",
+    "variant_id": "OP09-001",
+    "name": "傑克",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "四皇",
+      "紅髮海賊團"
+    ],
+    "effect": "每回合1次：對手攻擊時，可以發動。最多1張對方領航卡或角色卡，在這個回合，力量值-1000。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-001",
+    "variant_id": "OP09-001_p1",
+    "name": "傑克",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "四皇",
+      "紅髮海賊團"
+    ],
+    "effect": "每回合1次：對手攻擊時，可以發動。最多1張對方領航卡或角色卡，在這個回合，力量值-1000。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-002",
+    "variant_id": "OP09-002",
+    "name": "美音",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "FILM"
+    ],
+    "effect": "登場時：從我方卡組上面查看5張卡片，公開最多1張擁有《紅髮海賊團》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-002",
+    "variant_id": "OP09-002_p1",
+    "name": "美音",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "FILM"
+    ],
+    "effect": "登場時：從我方卡組上面查看5張卡片，公開最多1張擁有《紅髮海賊團》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-003",
+    "variant_id": "OP09-003",
+    "name": "夏奇＆企鵝",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "哈特海賊團"
+    ],
+    "effect": "攻擊時：最多1張對方角色卡，在這個回合，力量值-2000。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-004",
+    "variant_id": "OP09-004",
+    "name": "傑克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "四皇",
+      "紅髮海賊團"
+    ],
+    "effect": "對方角色卡全數力量值-1000。速攻：(這張卡片在登場的回合即可攻擊)",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-004",
+    "variant_id": "OP09-004_p1",
+    "name": "傑克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "四皇",
+      "紅髮海賊團"
+    ],
+    "effect": "對方角色卡全數力量值-1000。速攻：(這張卡片在登場的回合即可攻擊)",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-004",
+    "variant_id": "OP09-004_p2",
+    "name": "傑克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "四皇",
+      "紅髮海賊團"
+    ],
+    "effect": "對方角色卡全數力量值-1000。速攻：(這張卡片在登場的回合即可攻擊)",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-005",
+    "variant_id": "OP09-005",
+    "name": "席爾巴斯・雷利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "羅傑海賊團"
+    ],
+    "effect": "防禦：(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)登場時：若場上有2張以上對手原本力量值5000以上的角色卡時，抽2張卡片，並廢棄1張我方手牌。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-006",
+    "variant_id": "OP09-006",
+    "name": "華林格葛布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "紅髮海賊團"
+    ],
+    "effect": "-",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-007",
+    "variant_id": "OP09-007",
+    "name": "希特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "基德海賊團"
+    ],
+    "effect": "防禦：(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)登場時：最多1張自己力量值4000以下的領航卡，在這個回合，力量值+1000。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-008",
+    "variant_id": "OP09-008",
+    "name": "比爾丁格・史涅克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "紅髮海賊團"
+    ],
+    "effect": "啟動主要：可將這張角色卡放置在持有者的卡組下面：最多1張對方角色卡，在這個回合，力量值-3000。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-009",
+    "variant_id": "OP09-009",
+    "name": "班・貝克曼",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "紅髮海賊團"
+    ],
+    "effect": "登場時：將最多1張對手力量值6000以下的角色卡放置到廢棄區。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-009",
+    "variant_id": "OP09-009_p1",
+    "name": "班・貝克曼",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "紅髮海賊團"
+    ],
+    "effect": "登場時：將最多1張對手力量值6000以下的角色卡放置到廢棄區。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-010",
+    "variant_id": "OP09-010",
+    "name": "彭克・潘奇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "紅髮海賊團"
+    ],
+    "effect": "登場時：使最多1張自己手牌中的「蒙斯塔」登場。咚‼×1：攻擊時：這張角色卡，在這個回合，力量值+2000。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-011",
+    "variant_id": "OP09-011",
+    "name": "北鄉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "紅髮海賊團"
+    ],
+    "effect": "啟動主要：可將這張角色卡置為休息狀態：若我方領航卡擁有《紅髮海賊團》特徵時，最多1張對方角色卡，在這個回合，力量值-2000。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-012",
+    "variant_id": "OP09-012",
+    "name": "蒙斯塔",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "動物",
+      "紅髮海賊團"
+    ],
+    "effect": "若我方角色卡「彭克・潘奇」因效果即將遭到KO時，可以替換成將這張角色卡放置在廢棄區。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-013",
+    "variant_id": "OP09-013",
+    "name": "耶穌布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "紅髮海賊團"
+    ],
+    "effect": "登場時：最多1張我方領航卡，在下一個對手回合結束前，力量值+1000。咚‼×1：攻擊時：最多1張對方角色卡，在這個回合，力量值-1000。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-014",
+    "variant_id": "OP09-014",
+    "name": "萊姆吉斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "紅髮海賊團"
+    ],
+    "effect": "登場時：最多1張對手力量值4000以下的角色卡，在這個回合，無法發動防禦：。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-015",
+    "variant_id": "OP09-015",
+    "name": "拉奇・魯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "紅髮海賊團"
+    ],
+    "effect": "防禦：(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)KO時：若我方領航卡擁有《紅髮海賊團》特徵時，KO最多1張對手原本力量值6000以下的角色卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-016",
+    "variant_id": "OP09-016",
+    "name": "洛克斯達",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "紅髮海賊團"
+    ],
+    "effect": "-",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-017",
+    "variant_id": "OP09-017",
+    "name": "瓦耶",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "基德海賊團"
+    ],
+    "effect": "咚‼×1：若我方領航卡力量值7000以上並且擁有《基德海賊團》特徵時，這張角色卡獲得速攻：。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-018",
+    "variant_id": "OP09-018",
+    "name": "給我滾",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": null,
+    "counter": null,
+    "colors": [
+      "紅"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "紅髮海賊團"
+    ],
+    "effect": "主要：KO最多2張對手力量值合計在4000以下的角色卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-019",
+    "variant_id": "OP09-019",
+    "name": "我不會放過任何傷害我朋友的人!!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": null,
+    "counter": null,
+    "colors": [
+      "紅"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "紅髮海賊團"
+    ],
+    "effect": "主要：若我方領航卡擁有《紅髮海賊團》特徵時，最多1張對方角色卡，在這個回合，力量值-3000。之後，若場上有對手力量值5000以上的角色卡時，抽1張卡片。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-020",
+    "variant_id": "OP09-020",
+    "name": "來吧…!!!就由我們來當對手!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": null,
+    "counter": null,
+    "colors": [
+      "紅"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "四皇",
+      "紅髮海賊團"
+    ],
+    "effect": "主要：從我方卡組上面查看5張卡片，公開最多1張除了「來吧…!!!就由我們來當對手!!!」以外擁有《紅髮海賊團》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-021",
+    "variant_id": "OP09-021",
+    "name": "紅色勢力號",
+    "category": "STAGE",
+    "life": null,
+    "cost": null,
+    "power": null,
+    "counter": null,
+    "colors": [
+      "紅"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "紅髮海賊團"
+    ],
+    "effect": "啟動主要：可將這張舞台卡置為休息狀態：若我方領航卡擁有《紅髮海賊團》特徵時，最多1張對方角色卡，在這個回合，力量值-1000。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-118",
+    "variant_id": "OP09-118",
+    "name": "哥爾・D・羅傑",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "13000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "海賊王",
+      "羅傑海賊團"
+    ],
+    "effect": "速攻：(這張卡片在登場的回合即可攻擊) 對手發動防禦：時，若自己或對方生命值卡為0張時，自己將遊戲獲勝。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-118",
+    "variant_id": "OP09-118_p1",
+    "name": "哥爾・D・羅傑",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "13000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "海賊王",
+      "羅傑海賊團"
+    ],
+    "effect": "速攻：(這張卡片在登場的回合即可攻擊) 對手發動防禦：時，若自己或對方生命值卡為0張時，自己將遊戲獲勝。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-118",
+    "variant_id": "OP09-118_p2",
+    "name": "哥爾・D・羅傑",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "13000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "海賊王",
+      "羅傑海賊團"
+    ],
+    "effect": "速攻：(這張卡片在登場的回合即可攻擊) 對手發動防禦：時，若自己或對方生命值卡為0張時，自己將遊戲獲勝。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP07-015",
+    "variant_id": "OP07-015_p2",
+    "name": "蒙其・D・多拉格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "速攻：(這張卡片在登場的回合即可攻擊)登場時：附加最多2張休息狀態的咚‼卡在1張我方領航卡或角色卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-004",
+    "variant_id": "OP09-004_p3",
+    "name": "傑克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "四皇",
+      "紅髮海賊團"
+    ],
+    "effect": "對方角色卡全數力量值-1000。速攻：(這張卡片在登場的回合即可攻擊)",
+    "source": "新世界的皇帝【OP-09】"
+  }
+]

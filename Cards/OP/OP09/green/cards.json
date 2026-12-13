@@ -1,0 +1,531 @@
+[
+  {
+    "card_id": "OP09-022",
+    "variant_id": "OP09-022",
+    "name": "莉姆",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "ODYSSEY"
+    ],
+    "effect": "我方角色卡以休息狀態登場。啟動主要：每回合1次：可將3張我方咚‼卡置為休息狀態：從咚‼卡組追加最多1張休息狀態的咚‼卡，並使最多1張自己手牌中費用5以下擁有《ODYSSEY》特徵的角色卡登場。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-022",
+    "variant_id": "OP09-022_p1",
+    "name": "莉姆",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "ODYSSEY"
+    ],
+    "effect": "我方角色卡以休息狀態登場。啟動主要：每回合1次：可將3張我方咚‼卡置為休息狀態：從咚‼卡組追加最多1張休息狀態的咚‼卡，並使最多1張自己手牌中費用5以下擁有《ODYSSEY》特徵的角色卡登場。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-023",
+    "variant_id": "OP09-023",
+    "name": "艾狄歐",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "ODYSSEY"
+    ],
+    "effect": "登場時：若我方領航卡擁有《ODYSSEY》特徵時，將最多3張我方咚‼卡置為活動狀態。對方攻擊時：每回合1次：可將1張我方咚‼卡置為休息狀態：最多1張我方領航卡或角色卡，在這場對戰中，力量值+2000。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-023",
+    "variant_id": "OP09-023_p1",
+    "name": "艾狄歐",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "ODYSSEY"
+    ],
+    "effect": "登場時：若我方領航卡擁有《ODYSSEY》特徵時，將最多3張我方咚‼卡置為活動狀態。對方攻擊時：每回合1次：可將1張我方咚‼卡置為休息狀態：最多1張我方領航卡或角色卡，在這場對戰中，力量值+2000。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-024",
+    "variant_id": "OP09-024",
+    "name": "騙人布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "草帽一行人"
+    ],
+    "effect": "登場時：若場上有2張以上自己休息狀態的角色卡時，抽2張卡片，並廢棄2張我方手牌。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-025",
+    "variant_id": "OP09-025",
+    "name": "克洛克達爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "若我方領航卡擁有《ODYSSEY》特徵時，這張角色卡在和領航卡對戰中，不會遭到KO。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-026",
+    "variant_id": "OP09-026",
+    "name": "盃",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "海軍"
+    ],
+    "effect": "登場時：若場上有2張以上自己休息狀態的角色卡時，KO最多1張對手費用5以下的角色卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-027",
+    "variant_id": "OP09-027",
+    "name": "薩波",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "革命軍"
+    ],
+    "effect": "攻擊時：每回合1次：若場上有3張以上自己休息狀態的角色卡時，抽1張卡片。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-028",
+    "variant_id": "OP09-028",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "草帽一行人"
+    ],
+    "effect": "KO時：可將1張自己生命值區上面或下面的卡片加入手牌：使最多1張自己廢棄區中費用4以下、擁有《ODYSSEY》或《草帽一行人》特徵的角色卡，以休息狀態登場。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-029",
+    "variant_id": "OP09-029",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "動物",
+      "草帽一行人"
+    ],
+    "effect": "我方回合結束時：將最多1張費用4以下擁有《ODYSSEY》特徵的角色卡置為活動狀態。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-030",
+    "variant_id": "OP09-030",
+    "name": "托拉法爾加・羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "超新星",
+      "哈特海賊團"
+    ],
+    "effect": "登場時：可將1張我方角色卡放回持有者的手牌：使最多1張自己手牌中除了「托拉法爾加・羅」以外費用3以下擁有《ODYSSEY》特徵的角色卡登場。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-031",
+    "variant_id": "OP09-031",
+    "name": "唐吉訶德・多佛朗明哥",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "王下七武海",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "防禦：(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)我方回合結束時：若場上有2張以上自己休息狀態的角色卡時，將這張角色卡置為活動狀態。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-032",
+    "variant_id": "OP09-032",
+    "name": "唐吉訶德・羅希南特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "海軍",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "防禦：(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)對方攻擊時：每回合1次：將這張角色卡置為活動狀態。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-033",
+    "variant_id": "OP09-033",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "草帽一行人"
+    ],
+    "effect": "登場時：若場上有2張以上自己休息狀態的角色卡時，在下一個對手回合結束前，自己擁有《ODYSSEY》或《草帽一行人》特徵的角色卡全數不會因效果而遭到KO。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-034",
+    "variant_id": "OP09-034",
+    "name": "培羅娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "西凱阿爾王國",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "登場時：從我方卡組上面查看5張卡片，公開最多1張擁有《恐怖三桅帆船海賊團》特徵的卡片或「喬拉可爾・密佛格」，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面，並廢棄1張我方手牌。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-034",
+    "variant_id": "OP09-034_p1",
+    "name": "培羅娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "西凱阿爾王國",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "登場時：從我方卡組上面查看5張卡片，公開最多1張擁有《恐怖三桅帆船海賊團》特徵的卡片或「喬拉可爾・密佛格」，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面，並廢棄1張我方手牌。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-035",
+    "variant_id": "OP09-035",
+    "name": "波特卡斯・D・艾斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "白鬍子海賊團"
+    ],
+    "effect": "登場時：若場上有2張以上自己休息狀態的角色卡時，將最多1張對手費用5以下的角色卡置為休息狀態。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-036",
+    "variant_id": "OP09-036",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "登場時：若場上有2張以上自己休息狀態的角色卡時，將最多1張對手費用6以下的角色卡或最多1張咚‼卡置為休息狀態。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-037",
+    "variant_id": "OP09-037",
+    "name": "莉姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "ODYSSEY"
+    ],
+    "effect": "登場時：從我方卡組上面查看5張卡片，公開最多1張除了「莉姆」以外擁有《ODYSSEY》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。我方回合結束時：若場上有3張以上自己休息狀態的角色卡時，將這張角色卡置為活動狀態。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-037",
+    "variant_id": "OP09-037_p1",
+    "name": "莉姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "ODYSSEY"
+    ],
+    "effect": "登場時：從我方卡組上面查看5張卡片，公開最多1張除了「莉姆」以外擁有《ODYSSEY》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。我方回合結束時：若場上有3張以上自己休息狀態的角色卡時，將這張角色卡置為活動狀態。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-038",
+    "variant_id": "OP09-038",
+    "name": "羅布・路基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "CP9"
+    ],
+    "effect": "-",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-039",
+    "variant_id": "OP09-039",
+    "name": "橡膠「四棵樹」JET十字架衝擊火箭砲",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": null,
+    "counter": null,
+    "colors": [
+      "綠"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "反擊：若我方領航卡擁有《ODYSSEY》特徵、場上有2張以上自己休息狀態的角色卡時，最多1張我方領航卡或角色卡，在這個回合，力量值+2000。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-040",
+    "variant_id": "OP09-040",
+    "name": "雷光槍後空翻煩惱鳳SHOT",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": null,
+    "counter": null,
+    "colors": [
+      "綠"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "主要：若場上有2張以上自己休息狀態的角色卡時，KO最多1張對手費用4以下的角色卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-041",
+    "variant_id": "OP09-041",
+    "name": "魂之佛朗基風速計BOXING喪劍",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": null,
+    "counter": null,
+    "colors": [
+      "綠"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "ODYSSEY",
+      "草帽一行人"
+    ],
+    "effect": "反擊：最多1張我方領航卡或角色卡，在這場對戰中，力量值+2000。之後，若我方領航卡擁有《ODYSSEY》特徵、場上有2張以上自己休息狀態的角色卡時，將最多2張我方角色卡置為活動狀態。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP04-119",
+    "variant_id": "OP04-119_p2",
+    "name": "唐吉訶德・羅希南特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "1",
+    "features": [
+      "海軍",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "對方回合中：若這張角色卡在休息狀態時，自己活動狀態原本費用5的角色卡，不會因效果而遭到KO。登場時：可將這張角色卡置為休息狀態：使最多1張自己手牌中費用5綠色的角色卡登場。",
+    "source": "新世界的皇帝【OP-09】"
+  }
+]

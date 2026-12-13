@@ -1,0 +1,534 @@
+[
+  {
+    "card_id": "OP09-061",
+    "variant_id": "OP09-061",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫",
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "咚‼×1：我方角色卡全數費用+1。我方回合中：每回合1次：自己場上2張以上的咚‼卡被放回咚‼卡組時，從咚‼卡組追加最多1張活動狀態的咚‼卡，並再追加最多1張休息狀態的咚‼卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-061",
+    "variant_id": "OP09-061_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫",
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "咚‼×1：我方角色卡全數費用+1。我方回合中：每回合1次：自己場上2張以上的咚‼卡被放回咚‼卡組時，從咚‼卡組追加最多1張活動狀態的咚‼卡，並再追加最多1張休息狀態的咚‼卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-081",
+    "variant_id": "OP09-081",
+    "name": "馬歇爾・D・汀奇",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "四皇",
+      "黑鬍子海賊團"
+    ],
+    "effect": "我方登場時：效果無效。啟動主要：可以廢棄1張我方手牌：在下一個對手回合結束前，對方登場時：效果無效。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-081",
+    "variant_id": "OP09-081_p1",
+    "name": "馬歇爾・D・汀奇",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "四皇",
+      "黑鬍子海賊團"
+    ],
+    "effect": "我方登場時：效果無效。啟動主要：可以廢棄1張我方手牌：在下一個對手回合結束前，對方登場時：效果無效。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-082",
+    "variant_id": "OP09-082",
+    "name": "亞帕羅・比薩羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "黑鬍子海賊團"
+    ],
+    "effect": "-",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-083",
+    "variant_id": "OP09-083",
+    "name": "范・歐葛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "黑鬍子海賊團"
+    ],
+    "effect": "啟動主要：可將這張角色卡置為休息狀態：若我方領航卡擁有《黑鬍子海賊團》特徵時，最多1張對方角色卡，在這個回合，費用-3。KO時：抽1張卡片。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-084",
+    "variant_id": "OP09-084",
+    "name": "卡達莉納・戴彭",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "黑鬍子海賊團"
+    ],
+    "effect": "啟動主要：每回合1次：若我方領航卡擁有《黑鬍子海賊團》特徵時，這張角色卡在下一個對手回合結束前，獲得雙重攻擊：或消失：或防禦：。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-085",
+    "variant_id": "OP09-085",
+    "name": "月光・摩利亞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "登場時：使最多1張自己廢棄區中費用2以下擁有《恐怖三桅帆船海賊團》特徵的角色卡，以休息狀態登場。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-086",
+    "variant_id": "OP09-086",
+    "name": "吉札士・伯吉斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "黑鬍子海賊團"
+    ],
+    "effect": "這張角色卡不會因對方效果而遭到KO。 若我方領航卡擁有《黑鬍子海賊團》特徵時，自己廢棄區中每有4張卡片，這張角色卡，力量值+1000。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-087",
+    "variant_id": "OP09-087",
+    "name": "夏洛特・普琳",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "登場時：若對方手牌有5張以上時，對手廢棄1張自身的手牌。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-088",
+    "variant_id": "OP09-088",
+    "name": "矢龍",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "黑鬍子海賊團"
+    ],
+    "effect": "咚‼×1：攻擊時：可以廢棄2張我方手牌：抽2張卡片。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-089",
+    "variant_id": "OP09-089",
+    "name": "壯馬",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "動物",
+      "黑鬍子海賊團"
+    ],
+    "effect": "啟動主要：可以廢棄1張我方手牌、將這張角色卡放置在廢棄區：若我方領航卡擁有《黑鬍子海賊團》特徵時，抽1張卡片。之後，最多1張對方角色卡，在這個回合，費用-2。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-090",
+    "variant_id": "OP09-090",
+    "name": "Q醫生",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "黑鬍子海賊團"
+    ],
+    "effect": "啟動主要：可將這張角色卡置為休息狀態：若我方領航卡擁有《黑鬍子海賊團》特徵時，KO最多1張對手費用1以下的角色卡。KO時：抽1張卡片。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-091",
+    "variant_id": "OP09-091",
+    "name": "巴斯可・簫特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "黑鬍子海賊團"
+    ],
+    "effect": "防禦：(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-092",
+    "variant_id": "OP09-092",
+    "name": "馬歇爾・D・汀奇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "啟動主要：可將這張角色卡置為休息狀態：若我方手牌比對手少3張以上時，抽2張卡片，並廢棄1張我方手牌。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-093",
+    "variant_id": "OP09-093",
+    "name": "馬歇爾・D・汀奇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "四皇",
+      "黑鬍子海賊團"
+    ],
+    "effect": "防禦：啟動主要：每回合1次：若我方領航卡擁有《黑鬍子海賊團》特徵、而且是這張角色卡登場的回合時，最多1張對方領航卡，在這個回合，效果無效。之後，最多1張對方角色卡，在下一個對手回合結束前，效果無效、而且該張角色卡無法進行攻擊。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-093",
+    "variant_id": "OP09-093_p1",
+    "name": "馬歇爾・D・汀奇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "四皇",
+      "黑鬍子海賊團"
+    ],
+    "effect": "防禦：啟動主要：每回合1次：若我方領航卡擁有《黑鬍子海賊團》特徵、而且是這張角色卡登場的回合時，最多1張對方領航卡，在這個回合，效果無效。之後，最多1張對方角色卡，在下一個對手回合結束前，效果無效、而且該張角色卡無法進行攻擊。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-093",
+    "variant_id": "OP09-093_p2",
+    "name": "馬歇爾・D・汀奇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "四皇",
+      "黑鬍子海賊團"
+    ],
+    "effect": "防禦：啟動主要：每回合1次：若我方領航卡擁有《黑鬍子海賊團》特徵、而且是這張角色卡登場的回合時，最多1張對方領航卡，在這個回合，效果無效。之後，最多1張對方角色卡，在下一個對手回合結束前，效果無效、而且該張角色卡無法進行攻擊。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-094",
+    "variant_id": "OP09-094",
+    "name": "桃鬍子",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "桃鬍子海賊團",
+      "黑鬍子海賊團傘下"
+    ],
+    "effect": "-",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-095",
+    "variant_id": "OP09-095",
+    "name": "拉菲特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "黑鬍子海賊團"
+    ],
+    "effect": "啟動主要：可將1張我方咚‼卡和這張角色卡置為休息狀態：從我方卡組上面查看5張卡片，公開最多1張擁有《黑鬍子海賊團》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-096",
+    "variant_id": "OP09-096",
+    "name": "是我的時代啦!!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": null,
+    "counter": null,
+    "colors": [
+      "黑"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "黑鬍子海賊團"
+    ],
+    "effect": "主要：從我方卡組上面查看3張卡片，公開最多1張除了「是我的時代啦!!!!」以外擁有《黑鬍子海賊團》特徵的卡片，並加入手牌。之後，將其餘卡片放到廢棄區。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-097",
+    "variant_id": "OP09-097",
+    "name": "闇水",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": null,
+    "counter": null,
+    "colors": [
+      "黑"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "黑鬍子海賊團"
+    ],
+    "effect": "反擊：最多1張對方領航卡或角色卡，在這個回合，效果無效、力量值-4000。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-098",
+    "variant_id": "OP09-098",
+    "name": "黑暗地道",
+    "category": "EVENT",
+    "life": null,
+    "cost": "4",
+    "power": null,
+    "counter": null,
+    "colors": [
+      "黑"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "黑鬍子海賊團"
+    ],
+    "effect": "主要：若我方領航卡擁有《黑鬍子海賊團》特徵時，最多1張對方角色卡，在這個回合，效果無效。之後，若該張角色卡的費用在4以下時，即KO該張角色卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-099",
+    "variant_id": "OP09-099",
+    "name": "蜂巢",
+    "category": "STAGE",
+    "life": null,
+    "cost": null,
+    "power": null,
+    "counter": null,
+    "colors": [
+      "黑"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "黑鬍子海賊團"
+    ],
+    "effect": "啟動主要：可以廢棄1張我方手牌、將這張舞台卡置為休息狀態：從我方卡組上面查看3張卡片，公開最多1張擁有《黑鬍子海賊團》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP05-093",
+    "variant_id": "OP05-093_p2",
+    "name": "羅布・路基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "登場時：可將3張自己廢棄區中的卡片依任意順序放到卡組下面：KO最多1張對手費用2以下的角色卡和最多1張對手費用1以下的角色卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-093",
+    "variant_id": "OP09-093_p3",
+    "name": "馬歇爾・D・汀奇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "四皇",
+      "黑鬍子海賊團"
+    ],
+    "effect": "防禦：啟動主要：每回合1次：若我方領航卡擁有《黑鬍子海賊團》特徵、而且是這張角色卡登場的回合時，最多1張對方領航卡，在這個回合，效果無效。之後，最多1張對方角色卡，在下一個對手回合結束前，效果無效、而且該張角色卡無法進行攻擊。",
+    "source": "新世界的皇帝【OP-09】"
+  }
+]

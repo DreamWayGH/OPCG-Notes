@@ -1,0 +1,657 @@
+[
+  {
+    "card_id": "OP09-022",
+    "variant_id": "OP09-022",
+    "name": "莉姆",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "ODYSSEY"
+    ],
+    "effect": "我方角色卡以休息狀態登場。啟動主要：每回合1次：可將3張我方咚‼卡置為休息狀態：從咚‼卡組追加最多1張休息狀態的咚‼卡，並使最多1張自己手牌中費用5以下擁有《ODYSSEY》特徵的角色卡登場。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-022",
+    "variant_id": "OP09-022_p1",
+    "name": "莉姆",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "ODYSSEY"
+    ],
+    "effect": "我方角色卡以休息狀態登場。啟動主要：每回合1次：可將3張我方咚‼卡置為休息狀態：從咚‼卡組追加最多1張休息狀態的咚‼卡，並使最多1張自己手牌中費用5以下擁有《ODYSSEY》特徵的角色卡登場。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-061",
+    "variant_id": "OP09-061",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫",
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "咚‼×1：我方角色卡全數費用+1。我方回合中：每回合1次：自己場上2張以上的咚‼卡被放回咚‼卡組時，從咚‼卡組追加最多1張活動狀態的咚‼卡，並再追加最多1張休息狀態的咚‼卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-061",
+    "variant_id": "OP09-061_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫",
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "咚‼×1：我方角色卡全數費用+1。我方回合中：每回合1次：自己場上2張以上的咚‼卡被放回咚‼卡組時，從咚‼卡組追加最多1張活動狀態的咚‼卡，並再追加最多1張休息狀態的咚‼卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-062",
+    "variant_id": "OP09-062",
+    "name": "妮可・羅賓",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫",
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "消失：(若這張卡片造成傷害時，觸發器不會發動且該張卡片即放置到廢棄區)攻擊時：可以廢棄1張自己手牌中持有觸發器：的卡片：從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-062",
+    "variant_id": "OP09-062_p1",
+    "name": "妮可・羅賓",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫",
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "消失：(若這張卡片造成傷害時，觸發器不會發動且該張卡片即放置到廢棄區)攻擊時：可以廢棄1張自己手牌中持有觸發器：的卡片：從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-063",
+    "variant_id": "OP09-063",
+    "name": "騙人布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-064",
+    "variant_id": "OP09-064",
+    "name": "奇拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "基德海賊團"
+    ],
+    "effect": "登場時：咚‼-1(可將自己場上的咚‼卡依指定的數量放回咚‼卡組)：將最多1張自己擁有《基德海賊團》特徵的領航卡置為活動狀態。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-065",
+    "variant_id": "OP09-065",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時：可將1張以上自己場上的咚‼卡放回咚‼卡組：這張角色卡，在這個回合，獲得速攻：。之後，將最多1張對手費用6以下的角色卡置為休息狀態。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-065",
+    "variant_id": "OP09-065_p1",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時：可將1張以上自己場上的咚‼卡放回咚‼卡組：這張角色卡，在這個回合，獲得速攻：。之後，將最多1張對手費用6以下的角色卡置為休息狀態。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-066",
+    "variant_id": "OP09-066",
+    "name": "強帕爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "哈特海賊團"
+    ],
+    "effect": "登場時：若對手場上的咚‼卡比自己場上的咚‼卡多時，KO最多1張對手費用3以下的角色卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-067",
+    "variant_id": "OP09-067",
+    "name": "吉貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "魚人族",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-068",
+    "variant_id": "OP09-068",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "動物",
+      "草帽一行人"
+    ],
+    "effect": "我方回合結束時：可將1張以上自己場上的咚‼卡放回咚‼卡組：將這張角色卡置為活動狀態。之後，這張角色卡，在下一個對手回合結束前，獲得防禦：。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-069",
+    "variant_id": "OP09-069",
+    "name": "托拉法爾加・羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "哈特海賊團"
+    ],
+    "effect": "登場時：從我方卡組上面查看4張卡片，公開最多1張費用2以上、擁有《草帽一行人》或《哈特海賊團》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-069",
+    "variant_id": "OP09-069_p1",
+    "name": "托拉法爾加・羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "哈特海賊團"
+    ],
+    "effect": "登場時：從我方卡組上面查看4張卡片，公開最多1張費用2以上、擁有《草帽一行人》或《哈特海賊團》特徵的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-070",
+    "variant_id": "OP09-070",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時：可將1張以上自己場上的咚‼卡放回咚‼卡組：附加最多2張休息狀態的咚‼卡在1張我方領航卡或角色卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-071",
+    "variant_id": "OP09-071",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "防禦：(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-072",
+    "variant_id": "OP09-072",
+    "name": "佛朗基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "防禦：(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)登場時：咚‼-2,可以廢棄1張我方手牌：抽2張卡片。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-072",
+    "variant_id": "OP09-072_p1",
+    "name": "佛朗基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "防禦：(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)登場時：咚‼-2,可以廢棄1張我方手牌：抽2張卡片。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-073",
+    "variant_id": "OP09-073",
+    "name": "布魯克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "攻擊時：可將1張以上自己場上的咚‼卡放回咚‼卡組：最多2張對方角色卡，在這個回合，力量值-2000。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-074",
+    "variant_id": "OP09-074",
+    "name": "培波",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "純毛族",
+      "哈特海賊團"
+    ],
+    "effect": "我方回合中：每回合1次：自己場上的咚‼卡被放回咚‼卡組時，最多1張我方領航卡或角色卡，在這個回合，力量值+1000。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-075",
+    "variant_id": "OP09-075",
+    "name": "尤斯塔斯・基德",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "基德海賊團"
+    ],
+    "effect": "登場時：可將1張自己生命值區上面的卡片加入手牌：若我方領航卡擁有《基德海賊團》特徵時，從咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-076",
+    "variant_id": "OP09-076",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時：可將1張以上自己場上的咚‼卡放回咚‼卡組：從咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-077",
+    "variant_id": "OP09-077",
+    "name": "橡膠雷電",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": null,
+    "counter": null,
+    "colors": [
+      "紫"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "主要：咚‼-2(可將自己場上的咚‼卡依指定的數量放回咚‼卡組)：KO最多1張對手力量值6000以下的角色卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-078",
+    "variant_id": "OP09-078",
+    "name": "橡膠巨人",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": null,
+    "counter": null,
+    "colors": [
+      "紫"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "反擊：咚‼-2,可以廢棄1張我方手牌：若我方領航卡擁有《草帽一行人》特徵時，最多1張我方領航卡或角色卡，在這場對戰中，力量值+4000。之後，抽2張卡片。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-079",
+    "variant_id": "OP09-079",
+    "name": "橡膠跳繩",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": null,
+    "counter": null,
+    "colors": [
+      "紫"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "主要：咚‼-2(可將自己場上的咚‼卡依指定的數量放回咚‼卡組)：將最多1張對手費用5以下的角色卡置為休息狀態。之後，抽1張卡片。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-080",
+    "variant_id": "OP09-080",
+    "name": "千陽號",
+    "category": "STAGE",
+    "life": null,
+    "cost": null,
+    "power": null,
+    "counter": null,
+    "colors": [
+      "紫"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "對方回合中：可將這張舞台卡置為休息狀態：若自己擁有《草帽一行人》特徵的角色卡因對方效果離開場上時，從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-119",
+    "variant_id": "OP09-119",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時：可將1張以上自己場上的咚‼卡放回咚‼卡組：抽1張卡片，這張角色卡，在這個回合，獲得速攻：。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-119",
+    "variant_id": "OP09-119_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時：可將1張以上自己場上的咚‼卡放回咚‼卡組：抽1張卡片，這張角色卡，在這個回合，獲得速攻：。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-119",
+    "variant_id": "OP09-119_p2",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時：可將1張以上自己場上的咚‼卡放回咚‼卡組：抽1張卡片，這張角色卡，在這個回合，獲得速攻：。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP05-067",
+    "variant_id": "OP05-067_p4",
+    "name": "索隆十郎",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "攻擊時：若我方生命值卡在3張以下時，從咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP05-119",
+    "variant_id": "OP05-119_p5",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "登場時：咚‼-10：將除了這張角色卡以外我方角色卡全數依任意順序放置在卡組下面。之後，在這個回合之後獲得追加我方回合。啟動主要：每回合1次：可將1張我方咚‼卡置為休息狀態：從咚‼卡組追加最多1張活動狀態的咚‼卡。",
+    "source": "新世界的皇帝【OP-09】"
+  }
+]

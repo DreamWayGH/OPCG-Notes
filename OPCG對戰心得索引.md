@@ -31,6 +31,7 @@
 - [OP-12 師徒的情義](./Cards/OP/OP12/cards.json) · [顏色分類](./Cards/OP/OP12/)
 - [OP-11 神速之拳](./Cards/OP/OP11/cards.json) · [顏色分類](./Cards/OP/OP11/)
 - [OP-10 王族血脈](./Cards/OP/OP10/cards.json) · [顏色分類](./Cards/OP/OP10/)
+- [OP-09 新世界的皇帝](./Cards/OP/OP09/cards.json) · [顏色分類](./Cards/OP/OP09/)
 
 全包資料保留卡片版本；顏色資料位於各系列資料夾，雙色卡會列入兩色。
 
@@ -43,6 +44,12 @@
 - [EB-01](./Cards/EB/EB01/cards.json) · [顏色分類](./Cards/EB/EB01/)
 
 EB 資料包含簡短效果摘要及官方卡表查詢連結；摘要不取代完整卡片文本。
+
+### ST 系列
+
+- [ST-25 藍 巴其](./Cards/ST/ST25/cards.json) · [顏色分類](./Cards/ST/ST25/)
+
+ST 卡表依官方起始牌組系列收錄；再錄卡保留原始卡號並以不同版本代號區分。
 
 ## 單場對戰紀錄
 

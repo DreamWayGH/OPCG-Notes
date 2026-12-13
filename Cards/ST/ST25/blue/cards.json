@@ -1,0 +1,310 @@
+[
+  {
+    "card_id": "OP09-042",
+    "variant_id": "OP09-042_p2",
+    "name": "巴其",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "四皇",
+      "十字公會"
+    ],
+    "effect": "【啟動主要】休息5張咚‼並廢棄1張手牌：登場手牌中最多1張《十字公會》角色。",
+    "source": "藍 巴其【ST-25】"
+  },
+  {
+    "card_id": "OP09-043",
+    "variant_id": "OP09-043_r1",
+    "name": "亞爾麗塔",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "十字公會"
+    ],
+    "effect": "【KO時】自己的領袖擁有《十字公會》特徵時，可登場手牌中最多1張費用5以下且名稱不是「亞爾麗塔」的角色。",
+    "source": "藍 巴其【ST-25】"
+  },
+  {
+    "card_id": "OP09-045",
+    "variant_id": "OP09-045_r1",
+    "name": "卡巴吉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "十字公會"
+    ],
+    "effect": "場上有自己的「巴其」或「摩奇」時，戰鬥中不會因效果而被KO。",
+    "source": "藍 巴其【ST-25】"
+  },
+  {
+    "card_id": "OP09-051",
+    "variant_id": "OP09-051_r1",
+    "name": "巴其",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "四皇",
+      "十字公會"
+    ],
+    "effect": "【登場時】將對手最多1張角色置於其持有者牌組底。之後，若場上沒有5張自己費用5以上的角色，將這張角色置於持有者牌組底。",
+    "source": "藍 巴其【ST-25】"
+  },
+  {
+    "card_id": "OP09-053",
+    "variant_id": "OP09-053_r1",
+    "name": "摩奇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "十字公會"
+    ],
+    "effect": "【登場時】查看牌組頂5張，公開最多1張「利基」加入手牌，將其餘任意順序置於牌組底；再登場手牌中最多1張「利基」。",
+    "source": "藍 巴其【ST-25】"
+  },
+  {
+    "card_id": "OP09-054",
+    "variant_id": "OP09-054_r1",
+    "name": "利基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "動物",
+      "十字公會"
+    ],
+    "effect": "【防禦】（對手攻擊後，可將這張角色休息，使攻擊對象改為這張角色。）",
+    "source": "藍 巴其【ST-25】"
+  },
+  {
+    "card_id": "OP09-055",
+    "variant_id": "OP09-055_r1",
+    "name": "Mr.1(達茲・波涅士)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "十字公會",
+      "前B・W"
+    ],
+    "effect": "-",
+    "source": "藍 巴其【ST-25】"
+  },
+  {
+    "card_id": "OP09-056",
+    "variant_id": "OP09-056_r1",
+    "name": "Mr.3(賈爾迪諾)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "十字公會",
+      "前B・W"
+    ],
+    "effect": "【登場時】查看牌組頂4張，公開最多1張非「Mr.3（賈爾迪諾）」且擁有《十字公會》特徵或包含「B・W」特徵的卡加入手牌，其餘任意順序置於牌組底。",
+    "source": "藍 巴其【ST-25】"
+  },
+  {
+    "card_id": "OP09-057",
+    "variant_id": "OP09-057_p1",
+    "name": "十字公會",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "-",
+    "block": "3",
+    "features": [
+      "十字公會"
+    ],
+    "effect": "【主要】查看牌組頂4張，公開最多1張《十字公會》角色加入手牌，其餘任意順序置於牌組底。",
+    "source": "藍 巴其【ST-25】"
+  },
+  {
+    "card_id": "P-084",
+    "variant_id": "P-084_r1",
+    "name": "巴其",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "四皇",
+      "十字公會"
+    ],
+    "effect": "這張角色無法攻擊。若自己的領袖是「巴其」，費用3或4的角色全數無法攻擊。【登場時】登場手牌中最多1張費用6以下且擁有《十字公會》特徵的角色。",
+    "source": "藍 巴其【ST-25】"
+  },
+  {
+    "card_id": "ST25-001",
+    "variant_id": "ST25-001",
+    "name": "亞爾麗塔",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "十字公會"
+    ],
+    "effect": "場上有2張以上自己原本費用5以上的角色時，這張角色費用+1。【登場時】領袖是「巴其」時，抽3張，廢棄2張手牌。",
+    "source": "藍 巴其【ST-25】"
+  },
+  {
+    "card_id": "ST25-002",
+    "variant_id": "ST25-002",
+    "name": "卡巴吉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "1000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "十字公會"
+    ],
+    "effect": "場上有2張以上自己原本費用5以上的角色時，這張角色獲得【防禦】、費用+1。【對方回合中】力量+5000。",
+    "source": "藍 巴其【ST-25】"
+  },
+  {
+    "card_id": "ST25-003",
+    "variant_id": "ST25-003",
+    "name": "克洛克達爾＆密佛格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬/特",
+    "block": "3",
+    "features": [
+      "十字公會",
+      "前B・W"
+    ],
+    "effect": "【登場時】抽2張，廢棄1張手牌；再登場手牌中最多1張費用4以下且擁有《十字公會》特徵的角色。【每回合1次】自己的《十字公會》角色因對手效果即將離場時，可改為廢棄1張手牌。",
+    "source": "藍 巴其【ST-25】"
+  },
+  {
+    "card_id": "ST25-004",
+    "variant_id": "ST25-004",
+    "name": "巴其",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "四皇",
+      "十字公會"
+    ],
+    "effect": "【啟動主要】廢棄1張手牌並將這張角色置入廢棄區：領袖是「巴其」時，登場手牌中最多1張費用6以下且擁有《十字公會》特徵的角色。",
+    "source": "藍 巴其【ST-25】"
+  },
+  {
+    "card_id": "ST25-005",
+    "variant_id": "ST25-005",
+    "name": "摩奇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "1000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "十字公會"
+    ],
+    "effect": "場上有2張以上自己原本費用5以上的角色時，這張角色獲得【防禦】、費用+1。【KO時】領袖是「巴其」且手牌至多3張時，抽1張。",
+    "source": "藍 巴其【ST-25】"
+  }
+]

@@ -1,0 +1,473 @@
+[
+  {
+    "card_id": "OP09-062",
+    "variant_id": "OP09-062",
+    "name": "妮可・羅賓",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫",
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "消失：(若這張卡片造成傷害時，觸發器不會發動且該張卡片即放置到廢棄區)攻擊時：可以廢棄1張自己手牌中持有觸發器：的卡片：從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-062",
+    "variant_id": "OP09-062_p1",
+    "name": "妮可・羅賓",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫",
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "消失：(若這張卡片造成傷害時，觸發器不會發動且該張卡片即放置到廢棄區)攻擊時：可以廢棄1張自己手牌中持有觸發器：的卡片：從咚‼卡組追加最多1張休息狀態的咚‼卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-100",
+    "variant_id": "OP09-100",
+    "name": "卡拉司",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "防禦：(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-101",
+    "variant_id": "OP09-101",
+    "name": "庫山",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "登場時：將1張對手費用3以下的角色卡，以正面朝上放置在對方生命值區上面或下面：對手廢棄1張自身的手牌。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-102",
+    "variant_id": "OP09-102",
+    "name": "克洛巴博士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "歐哈拉"
+    ],
+    "effect": "登場時：若我方領航卡是「妮可・羅賓」時，從我方卡組上面查看3張卡片，公開最多1張持有觸發器：的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-103",
+    "variant_id": "OP09-103",
+    "name": "可亞拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "防禦：登場時：可將1張自己生命值區上面或下面的卡片加入手牌：使最多1張自己手牌中費用4以下擁有《革命軍》特徵的角色卡登場。若登場時，抽1張卡片。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-103",
+    "variant_id": "OP09-103_p1",
+    "name": "可亞拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "防禦：登場時：可將1張自己生命值區上面或下面的卡片加入手牌：使最多1張自己手牌中費用4以下擁有《革命軍》特徵的角色卡登場。若登場時，抽1張卡片。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-104",
+    "variant_id": "OP09-104",
+    "name": "薩波",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "登場時：將最多1張自己手牌中擁有《革命軍》特徵的角色卡，以正面朝上加入生命值區上面。之後，若我方生命值卡在2張以上時，將1張自己生命值區上面或下面的卡片加入手牌。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-105",
+    "variant_id": "OP09-105",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-106",
+    "variant_id": "OP09-106",
+    "name": "妮可・歐爾比雅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "3",
+    "features": [
+      "歐哈拉"
+    ],
+    "effect": "登場時：最多1張我方領航卡「妮可・羅賓」，在這個回合，力量值+3000。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-107",
+    "variant_id": "OP09-107",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時：若對方生命值卡在3張以上時，將最多1張對手生命值區上面的卡片放置在廢棄區。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-107",
+    "variant_id": "OP09-107_p1",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時：若對方生命值卡在3張以上時，將最多1張對手生命值區上面的卡片放置在廢棄區。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-108",
+    "variant_id": "OP09-108",
+    "name": "巴索羅繆・大熊",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "王下七武海",
+      "革命軍"
+    ],
+    "effect": "-",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-109",
+    "variant_id": "OP09-109",
+    "name": "哈古瓦爾・D・薩烏羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "歐哈拉",
+      "巨人族",
+      "海軍"
+    ],
+    "effect": "防禦：(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-110",
+    "variant_id": "OP09-110",
+    "name": "皮耶爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "動物",
+      "空島"
+    ],
+    "effect": "登場時：抽2張卡片，並廢棄2張我方手牌。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-111",
+    "variant_id": "OP09-111",
+    "name": "布魯克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "3",
+    "features": [
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-112",
+    "variant_id": "OP09-112",
+    "name": "貝洛・蓓媞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "登場時：若我方生命值卡在2張以下時，抽1張卡片。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-113",
+    "variant_id": "OP09-113",
+    "name": "摩利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "巨人族",
+      "革命軍"
+    ],
+    "effect": "-",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-114",
+    "variant_id": "OP09-114",
+    "name": "林德伯格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "純毛族",
+      "革命軍"
+    ],
+    "effect": "登場時：若雙方的生命值卡合計張數在5張以下時，KO最多1張對手力量值2000以下的角色卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-115",
+    "variant_id": "OP09-115",
+    "name": "冰塊「兩棘矛」",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": null,
+    "counter": null,
+    "colors": [
+      "黃"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "海軍"
+    ],
+    "effect": "主要：KO最多1張對手費用3以下持有觸發器：的角色卡。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-116",
+    "variant_id": "OP09-116",
+    "name": "別小看「奇蹟」!!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": null,
+    "counter": null,
+    "colors": [
+      "黃"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "反擊：最多1張我方領航卡或角色卡，在這場對戰中，力量值+2000。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP09-117",
+    "variant_id": "OP09-117",
+    "name": "跌雷嘻!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": null,
+    "counter": null,
+    "colors": [
+      "黃"
+    ],
+    "attribute": null,
+    "block": "3",
+    "features": [
+      "歐哈拉"
+    ],
+    "effect": "主要：從我方卡組上面查看5張卡片，公開最多2張除了「跌雷嘻!!」以外持有觸發器：的卡片，並加入手牌。之後，將其餘卡片依任意順序放到卡組下面。",
+    "source": "新世界的皇帝【OP-09】"
+  },
+  {
+    "card_id": "OP08-106",
+    "variant_id": "OP08-106_p4",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "登場時：可以廢棄1張自己手牌中持有觸發器：的卡片：KO最多1張對手費用5以下的角色卡。之後，若我方手牌在3張以下時，抽1張卡片。",
+    "source": "新世界的皇帝【OP-09】"
+  }
+]
