@@ -19,6 +19,7 @@
       "光月家"
     ],
     "effect": "規則上，我方《和之國》角色都獲得反擊+1000；咚!!×1攻擊時，若我方有費用5以上《和之國》角色，此領袖到下個我方回合開始前+1000。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -40,6 +41,7 @@
       "推進城"
     ],
     "effect": "我方回合結束時，可將我方1張費用2以上《推進城》角色返回手牌，追加1張活動咚!!。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -61,6 +63,7 @@
       "多雷斯羅薩"
     ],
     "effect": "每回合一次可將生命頂卡翻為正面，KO對手1張費用0角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -82,6 +85,7 @@
       "阿拉巴斯坦王國"
     ],
     "effect": "無特殊效果（基礎能力不另列）。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -103,6 +107,7 @@
       "革命軍"
     ],
     "effect": "主要階段可休息此卡，使我方1張不同名《革命軍》角色本回合+2000。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -125,6 +130,7 @@
       "草帽一行人"
     ],
     "effect": "咚!!×2時對手回合+2000；若領袖有《草帽一行人》特徵，登場將1張休息咚!!附加到我方領袖或角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -147,6 +153,7 @@
       "草帽一行人"
     ],
     "effect": "咚!!×2時對手回合+2000；若領袖有《草帽一行人》特徵，登場將1張休息咚!!附加到我方領袖或角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -167,6 +174,7 @@
       "阿奇諾家族"
     ],
     "effect": "無特殊效果（基礎能力不另列）。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -187,6 +195,7 @@
       "冒牌草帽一行人"
     ],
     "effect": "我方回合+2000、對手回合-2000。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -207,6 +216,7 @@
       "和之國"
     ],
     "effect": "每回合一次，若領袖有《和之國》特徵或為波特卡斯・D・艾斯，可將1張休息咚!!附加到領袖，並使此卡本回合獲得速攻。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -227,6 +237,7 @@
       "和之國"
     ],
     "effect": "每回合一次，若領袖有《和之國》特徵或為波特卡斯・D・艾斯，可將1張休息咚!!附加到領袖，並使此卡本回合獲得速攻。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -249,6 +260,7 @@
       "草帽一行人"
     ],
     "effect": "主要階段使合計最多3張我方領袖或角色本回合+1000，之後KO對手1張力量3000以下角色。",
+    "trigger": "【觸發器】KO最多1張對手力量值4000以下的角色卡。",
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -269,6 +281,7 @@
       "音樂"
     ],
     "effect": "主要階段查看牌組頂4張，最多拿取1張費用4以上卡，其餘放回牌組底。",
+    "trigger": "【觸發器】發動這張卡片的【主要】效果。",
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -289,6 +302,7 @@
       "草帽一行人"
     ],
     "effect": "主要階段可休息此舞台，將1張附加在我方其他卡上的咚!!轉附到《草帽一行人》角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -310,6 +324,7 @@
       "草帽一行人"
     ],
     "effect": "每回合一次支付咚!!-2；若我方所有角色都有《草帽一行人》特徵，可將最多2張咚!!轉為活動，並使此領袖至下一個對手回合結束前+1000。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -331,6 +346,7 @@
       "草帽一行人"
     ],
     "effect": "每回合一次支付咚!!-2；若我方所有角色都有《草帽一行人》特徵，可將最多2張咚!!轉為活動，並使此領袖至下一個對手回合結束前+1000。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -353,6 +369,7 @@
       "惡龍海賊團"
     ],
     "effect": "若領袖有《魚人族》或《東方藍》特徵，登場可將1張休息咚!!附加到領袖，並使對手1張費用5以下角色至下一個對手回合結束前不能休息。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -375,6 +392,7 @@
       "惡龍海賊團"
     ],
     "effect": "若領袖有《魚人族》或《東方藍》特徵，登場可將1張休息咚!!附加到領袖，並使對手1張費用5以下角色至下一個對手回合結束前不能休息。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -395,6 +413,7 @@
       "東方藍"
     ],
     "effect": "若我方場上有薩芬庫魯，此卡獲得防禦能力。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -415,6 +434,7 @@
       "純毛族"
     ],
     "effect": "登場時若我方至少3張咚!!，查看牌組頂7張，最多拿取1張佐烏，再可從手牌登場1張佐烏。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -435,6 +455,7 @@
       "東方藍"
     ],
     "effect": "登場時可從手牌登場1張卡蒙。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -456,6 +477,7 @@
       "波妮海賊團"
     ],
     "effect": "登場使對手1張休息角色下個重整階段不能活動；本回合結束時可將1張我方咚!!轉為活動。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -477,6 +499,7 @@
       "波妮海賊團"
     ],
     "effect": "登場使對手1張休息角色下個重整階段不能活動；本回合結束時可將1張我方咚!!轉為活動。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -498,6 +521,7 @@
       "草帽一行人"
     ],
     "effect": "規則上名稱也視為多尼多尼・喬巴；登場可從手牌登場1張費用3以下《動物》角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -519,6 +543,7 @@
       "草帽一行人"
     ],
     "effect": "登場查看牌組頂5張，最多拿取1張不同名《草帽一行人》卡，其餘放回牌組底。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -540,6 +565,7 @@
       "草帽一行人"
     ],
     "effect": "登場查看牌組頂5張，最多拿取1張不同名《草帽一行人》卡，其餘放回牌組底。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -561,6 +587,7 @@
       "巴其海賊團"
     ],
     "effect": "登場時若我方沒有其他巴其，可使我方領袖本回合獲得雙重攻擊。",
+    "trigger": "【觸發器】將最多1張對手費用4以下的角色卡置為休息狀態。",
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -582,6 +609,7 @@
       "草帽一行人"
     ],
     "effect": "若對手有至少2張角色，此卡登場回合可攻擊角色；若領袖有《草帽一行人》特徵，登場使對手1張費用4以下角色休息。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -602,6 +630,7 @@
       "音樂"
     ],
     "effect": "主要階段查看牌組頂4張，最多拿取1張費用4以上卡，其餘放回牌組底。",
+    "trigger": "【觸發器】發動這張卡片的【主要】效果。",
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -623,6 +652,7 @@
       "草帽一行人"
     ],
     "effect": "主要階段使我方1張《草帽一行人》角色本回合+6000；該角色下個我方重整階段不能活動。",
+    "trigger": "【觸發器】將最多1張對手費用4以下的角色卡置為休息狀態。",
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -644,6 +674,7 @@
       "草帽一行人"
     ],
     "effect": "登場時若我方力量5000以上角色不多於2張，可從手牌登場1張力量6000以下且原本無效果的角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -665,6 +696,7 @@
       "草帽一行人"
     ],
     "effect": "登場時若我方力量5000以上角色不多於2張，可從手牌登場1張力量6000以下且原本無效果的角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -686,6 +718,7 @@
       "B・W"
     ],
     "effect": "我方回合每回合一次，對手角色被我方效果返回手牌時，可查看牌組頂3張並任意排列回牌組頂或底。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -706,6 +739,7 @@
       "狙擊島"
     ],
     "effect": "規則上名稱也視為騙人布；登場抽2張，將2張手牌放到牌組底，之後可將對手1張費用1以下角色返回手牌。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -727,6 +761,7 @@
       "唐吉訶德海賊團"
     ],
     "effect": "主要階段可休息1張我方咚!!及此領袖；若領袖是唐吉訶德・羅希南特，查看牌組頂5張並以休息狀態登場1張費用2以下角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -747,6 +782,7 @@
       "阿拉巴斯坦王國"
     ],
     "effect": "若我方領袖為多色且手牌不多於5張，登場抽2張。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -767,6 +803,7 @@
       "阿拉巴斯坦王國"
     ],
     "effect": "若我方領袖為多色且手牌不多於5張，登場抽2張。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -787,6 +824,7 @@
       "白鬍子海賊團"
     ],
     "effect": "登場將對手1張力量1000以下角色放到持有者牌組底。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -808,6 +846,7 @@
       "白鬍子海賊團"
     ],
     "effect": "若領袖有《白鬍子海賊團》特徵，登場查看牌組頂5張，最多拿取1張費用2角色，並可將手牌1張費用2角色以休息狀態登場。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -829,6 +868,7 @@
       "東方藍"
     ],
     "effect": "無特殊效果（基礎能力不另列）。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -850,6 +890,7 @@
       "草帽一行人"
     ],
     "effect": "反擊時，我方角色本回合若在戰鬥中即將被KO，可棄1張手牌代替。",
+    "trigger": "【觸發器】抽1張卡片。",
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -870,6 +911,7 @@
       "音樂"
     ],
     "effect": "主要階段查看牌組頂4張，最多拿取1張費用4以上卡，其餘放回牌組底。",
+    "trigger": "【觸發器】發動這張卡片的【主要】效果。",
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -891,6 +933,7 @@
       "GC"
     ],
     "effect": "登場時若我方至少3張咚!!，查看牌組頂7張，最多拿取1張卡雷拉公司，並可從手牌登場1張卡雷拉公司。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -911,6 +954,7 @@
       "妖精"
     ],
     "effect": "若我方場上有前進梅利號，此卡獲得防禦能力。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -932,6 +976,7 @@
       "弗克西海賊團"
     ],
     "effect": "無特殊效果（基礎能力不另列）。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -953,6 +998,7 @@
       "草帽一行人"
     ],
     "effect": "我方回合每回合一次，若至少2張我方咚!!因自身效果返回咚!!牌組，追加1張活動咚!!；登場時若我方咚!!不多於對手，抽1張。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -974,6 +1020,7 @@
       "草帽一行人"
     ],
     "effect": "我方回合每回合一次，若至少2張我方咚!!因自身效果返回咚!!牌組，追加1張活動咚!!；登場時若我方咚!!不多於對手，抽1張。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -994,6 +1041,7 @@
       "草帽一行人"
     ],
     "effect": "具有防禦能力；被KO時支付咚!!-1，查看牌組頂3張，最多拿取1張《草帽一行人》卡，其餘放回牌組底。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1014,6 +1062,7 @@
       "草帽一行人"
     ],
     "effect": "具有防禦能力；被KO時支付咚!!-1，查看牌組頂3張，最多拿取1張《草帽一行人》卡，其餘放回牌組底。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1035,6 +1084,7 @@
       "草帽一行人"
     ],
     "effect": "登場時或攻擊時，若領袖有《草帽一行人》特徵且我方咚!!不多於對手，追加1張休息咚!!。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1055,6 +1105,7 @@
       "推進城"
     ],
     "effect": "登場時可從手牌登場1張費用2以下《推進城》角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1076,6 +1127,7 @@
       "杰爾馬66"
     ],
     "effect": "主要階段可棄1張力量4000以下《杰爾馬66》角色；若我方咚!!不多於對手，從廢棄區登場1張力量5000至7000且同名角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1096,6 +1148,7 @@
       "音樂"
     ],
     "effect": "主要階段查看牌組頂4張，最多拿取1張費用4以上卡，其餘放回牌組底。",
+    "trigger": "【觸發器】發動這張卡片的【主要】效果。",
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1116,6 +1169,7 @@
       "草帽一行人"
     ],
     "effect": "若領袖有《草帽一行人》特徵，登場抽1張；主要階段休息此舞台，若我方咚!!不多於對手，使我方1張《草帽一行人》角色至下個對手回合結束前費用+2。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1136,6 +1190,7 @@
       "海軍"
     ],
     "effect": "無特殊效果（基礎能力不另列）。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1156,6 +1211,7 @@
       "海軍"
     ],
     "effect": "無特殊效果（基礎能力不另列）。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1176,6 +1232,7 @@
       "海軍"
     ],
     "effect": "具有防禦能力；登場可從廢棄區以休息狀態登場1張費用4以下黑色《海軍》角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1196,6 +1253,7 @@
       "海軍"
     ],
     "effect": "具有防禦能力；登場可從廢棄區以休息狀態登場1張費用4以下黑色《海軍》角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1218,6 +1276,7 @@
       "哈特海賊團"
     ],
     "effect": "具有防禦能力；登場可將廢棄區2張卡放回牌組底，選擇抽1張，或若對手手牌至少5張則令其棄1張。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1240,6 +1299,7 @@
       "哈特海賊團"
     ],
     "effect": "具有防禦能力；登場可將廢棄區2張卡放回牌組底，選擇抽1張，或若對手手牌至少5張則令其棄1張。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1260,6 +1320,7 @@
       "恐怖三桅帆船海賊團"
     ],
     "effect": "登場時將牌組頂2張送入廢棄區，使對手1張角色本回合費用-1。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1280,6 +1341,7 @@
       "CP9"
     ],
     "effect": "主要階段可棄1張手牌並犧牲此卡，從廢棄區登場1張不同名、費用5以下含《CP》特徵角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1300,6 +1362,7 @@
       "草帽一行人"
     ],
     "effect": "登場時將廢棄區1張拉布加入手牌；被KO時可從手牌登場1張費用4以下拉布。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1320,6 +1383,7 @@
       "草帽一行人"
     ],
     "effect": "登場時將廢棄區1張拉布加入手牌；被KO時可從手牌登場1張費用4以下拉布。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1340,6 +1404,7 @@
       "海軍"
     ],
     "effect": "登場可將最多2張休息咚!!附加到我方領袖；主要階段可休息此卡，若領袖是蒙其・D・卡普，KO對手1張費用1以下角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1360,6 +1425,7 @@
       "音樂"
     ],
     "effect": "主要階段查看牌組頂4張，最多拿取1張費用4以上卡，其餘放回牌組底。",
+    "trigger": "【觸發器】發動這張卡片的【主要】效果。",
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1380,6 +1446,7 @@
       "前倫巴海賊團"
     ],
     "effect": "主要階段選擇KO對手1張費用2以下角色，或使對手1張角色本回合費用-4。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1400,6 +1467,7 @@
       "空島"
     ],
     "effect": "若領袖有《空島》特徵，此卡獲得速攻；攻擊時可棄1張手牌，若我方生命不多於1張，將牌組頂卡加入生命頂並使此卡本回合+1000。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1420,6 +1488,7 @@
       "空島"
     ],
     "effect": "若領袖有《空島》特徵，此卡獲得速攻；攻擊時可棄1張手牌，若我方生命不多於1張，將牌組頂卡加入生命頂並使此卡本回合+1000。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1440,6 +1509,7 @@
       "阿爾凱米"
     ],
     "effect": "登場時或被KO時查看我方或對手生命頂卡，並將其放到該生命區頂或底。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1461,6 +1531,7 @@
       "草帽一行人"
     ],
     "effect": "具有防禦能力；登場時若我方生命不多於2張，抽2張再棄1張手牌。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1482,6 +1553,7 @@
       "草帽一行人"
     ],
     "effect": "具有防禦能力；登場時若我方生命不多於2張，抽2張再棄1張手牌。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1503,6 +1575,7 @@
       "草帽一行人"
     ],
     "effect": "無特殊效果（基礎能力不另列）。",
+    "trigger": "【觸發器】若自己的領航卡擁有《魚人族》或《人魚族》特徵、自己的生命值卡在2張以下時，使這張卡片登場。",
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1524,6 +1597,7 @@
       "蛋頭"
     ],
     "effect": "具有防禦能力；登場查看牌組頂5張，最多登場1張不同名、費用5以下《科學家》角色，其餘放回牌組底；若對手角色不多於2張，棄1張手牌。",
+    "trigger": "【觸發器】抽1張卡片。",
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1545,6 +1619,7 @@
       "蛋頭"
     ],
     "effect": "具有防禦能力；登場查看牌組頂5張，最多登場1張不同名、費用5以下《科學家》角色，其餘放回牌組底；若對手角色不多於2張，棄1張手牌。",
+    "trigger": "【觸發器】抽1張卡片。",
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1565,6 +1640,7 @@
       "托雷傑海賊團"
     ],
     "effect": "攻擊時可將我方生命頂卡或底卡加入手牌，將對手1張費用3以下角色正面朝上放到其生命頂或底。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1585,6 +1661,7 @@
       "音樂"
     ],
     "effect": "主要階段查看牌組頂4張，最多拿取1張費用4以上卡，其餘放回牌組底。",
+    "trigger": "【觸發器】發動這張卡片的【主要】效果。",
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1605,6 +1682,7 @@
       "草帽一行人"
     ],
     "effect": "反擊時我方領袖或角色永久+1000；若我方生命不多於1張，可從手牌登場1張費用5以下黃色《草帽一行人》角色或香吉士。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1625,6 +1703,7 @@
       "草帽一行人"
     ],
     "effect": "主要階段可休息此舞台並將我方生命頂卡翻為正面，使我方1張《草帽一行人》角色至下個對手回合結束前+1000。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1646,6 +1725,7 @@
       "草帽一行人"
     ],
     "effect": "若領袖為多色且對手至少5張咚!!，此卡獲得速攻；每回合一次攻擊時可將2張活動咚!!放回咚!!牌組，使此卡轉為活動並將我方生命頂卡加入手牌。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1667,6 +1747,7 @@
       "草帽一行人"
     ],
     "effect": "若領袖為多色且對手至少5張咚!!，此卡獲得速攻；每回合一次攻擊時可將2張活動咚!!放回咚!!牌組，使此卡轉為活動並將我方生命頂卡加入手牌。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1688,6 +1769,7 @@
       "草帽一行人"
     ],
     "effect": "若領袖為多色且對手至少5張咚!!，此卡獲得速攻；每回合一次攻擊時可將2張活動咚!!放回咚!!牌組，使此卡轉為活動並將我方生命頂卡加入手牌。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1709,6 +1791,7 @@
       "革命軍"
     ],
     "effect": "咚!!×1、對手回合每回合一次，我方力量5000以上角色即將被KO時，可改為使其本回合-1000力量。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1730,6 +1813,7 @@
       "革命軍"
     ],
     "effect": "每回合一次可棄1張《革命軍》手牌，使最多3張我方《革命軍》或有觸發器的角色本回合+3000。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1752,6 +1836,7 @@
       "唐吉訶德海賊團"
     ],
     "effect": "具有防禦能力；我方回合結束時若手牌不多於6張，可將此領袖轉為活動。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1772,6 +1857,7 @@
       "草帽一行人"
     ],
     "effect": "每回合一次可將生命頂卡加入手牌；若我方咚!!為0張或至少3張，追加1張活動咚!!。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1792,6 +1878,7 @@
       "空島"
     ],
     "effect": "對手回合每回合一次，我方生命變為0張時，將牌組頂卡加入生命頂，然後棄1張手牌。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1813,6 +1900,7 @@
       "FILM"
     ],
     "effect": "攻擊時可棄1張《FILM》手牌，使對手1張角色本回合-2000，之後追加1張休息咚!!。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1834,6 +1922,7 @@
       "新魚人海賊團"
     ],
     "effect": "主要階段可休息此領袖，使對手1張費用3以下角色或咚!!休息；本回合不能以我方效果將生命加入手牌。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1855,6 +1944,7 @@
       "恐怖三桅帆船海賊團"
     ],
     "effect": "每回合一次選擇使對手1張費用4以下角色休息，或使1張對手角色本回合費用-1。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1876,6 +1966,7 @@
       "和之國"
     ],
     "effect": "具有雙重攻擊；每回合一次，若對手生命不多於3張，可將最多2張休息咚!!附加到我方1張角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1898,6 +1989,7 @@
       "杰爾馬66"
     ],
     "effect": "我方回合每回合一次，我方咚!!返回咚!!牌組時抽1張。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1919,6 +2011,7 @@
       "恐怖三桅帆船海賊團"
     ],
     "effect": "咚!!×1攻擊時可支付2咚並棄1張手牌，將牌組頂2張送入廢棄區，再從廢棄區登場1張費用4以下《恐怖三桅帆船海賊團》角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1939,6 +2032,7 @@
       "革命軍"
     ],
     "effect": "每回合一次可將最多2張附加在我方其他卡上的咚!!轉附到1張角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1960,6 +2054,7 @@
       "波妮海賊團"
     ],
     "effect": "每回合一次於對手攻擊時可支付1咚，使對手1張領袖或角色休息。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -1981,6 +2076,7 @@
       "九蛇海賊團"
     ],
     "effect": "我方回合每回合一次，我方角色因自身效果離場時，若手牌不多於5張可抽1張。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -2001,6 +2097,7 @@
       "弗克西海賊團"
     ],
     "effect": "攻擊時支付咚!!-3；若我方至少3張《弗克西海賊團》角色，使對手領袖及最多1張休息角色下個重整階段不能活動。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -2021,6 +2118,7 @@
       "CP0"
     ],
     "effect": "攻擊時可將牌組頂2張送入廢棄區，使對手1張角色本回合費用-1。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -2042,6 +2140,7 @@
       "蛋頭"
     ],
     "effect": "此領袖不能攻擊；每回合一次支付1咚，將手牌1張費用5以下《蛋頭》卡正面朝上放入生命頂，或使其登場。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -2065,6 +2164,7 @@
       "草帽一行人"
     ],
     "effect": "每回合一次可將最多各1張休息咚!!附加到最多3張我方《動物》或《磁鼓王國》角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -2086,6 +2186,7 @@
       "白鬍子海賊團"
     ],
     "effect": "咚!!×1、每回合一次抽1張並將1張手牌放到牌組頂或底，之後使對手1張角色本回合-2000。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -2106,6 +2207,7 @@
       "純毛族"
     ],
     "effect": "每回合一次，若我方有《純毛族》角色，使對手1張費用5以下角色休息。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -2127,6 +2229,7 @@
       "百獸海賊團"
     ],
     "effect": "每回合一次支付咚!!-2，若手牌不多於5張可抽1張，或使對手1張角色本回合費用-2。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -2148,6 +2251,7 @@
       "BIG MOM海賊團"
     ],
     "effect": "攻擊時可將我方生命頂2張翻為正面，追加1張休息咚!!。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -2170,6 +2274,7 @@
       "香朵拉的戰士"
     ],
     "effect": "咚!!×1攻擊時可從手牌登場1張費用不高於我方咚!!數量的《香朵拉的戰士》角色；若有登場，將生命頂卡加入手牌。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   }
 ]

@@ -17,6 +17,7 @@
       "多雷斯羅薩"
     ],
     "effect": "無特殊效果（基礎能力不另列）。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -38,6 +39,7 @@
       "杰爾馬66"
     ],
     "effect": "我方回合登場時支付咚!!-1；若領袖是香吉士，發動我方廢棄區1張費用7以下事件的主要效果。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -59,6 +61,7 @@
       "杰爾馬66"
     ],
     "effect": "我方回合登場時支付咚!!-1；若領袖是香吉士，發動我方廢棄區1張費用7以下事件的主要效果。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -79,6 +82,7 @@
       "BIG MOM海賊團"
     ],
     "effect": "我方回合登場時，使我方1張夏洛特・卡塔克利本回合+2000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -99,6 +103,7 @@
       "BIG MOM海賊團"
     ],
     "effect": "對手回合每回合一次，我方咚!!因自身效果返回咚!!牌組時，若領袖有《BIG MOM海賊團》特徵，追加1張休息咚!!。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -119,6 +124,7 @@
       "洛克斯海賊團"
     ],
     "effect": "登場抽1張並將1張手牌放到牌組頂，之後追加1張活動咚!!；被KO時支付咚!!-1，將牌組頂卡加入生命區頂。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -139,6 +145,7 @@
       "洛克斯海賊團"
     ],
     "effect": "登場抽1張並將1張手牌放到牌組頂，之後追加1張活動咚!!；被KO時支付咚!!-1，將牌組頂卡加入生命區頂。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -159,6 +166,7 @@
       "BIG MOM海賊團"
     ],
     "effect": "具有防禦能力；登場時若我方咚!!不多於對手，追加1張休息咚!!。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -179,6 +187,7 @@
       "唐吉訶德海賊團"
     ],
     "effect": "登場時支付咚!!-1，KO對手最多2張原費用3以下角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -199,6 +208,7 @@
       "ODYSSEY"
     ],
     "effect": "登場時若我方至少7張咚!!，使我方所有《ODYSSEY》領袖與角色至下一個對手回合結束前+1000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -220,6 +230,7 @@
       "杰爾馬66"
     ],
     "effect": "主要階段可休息1張咚!!；若我方咚!!不多於對手且我方角色均有《杰爾馬》特徵，追加最多2張休息咚!!。反擊時我方領袖永久+3000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -241,6 +252,7 @@
       "杰爾馬66"
     ],
     "effect": "我方回合登場時支付咚!!-1；若領袖是香吉士，發動我方廢棄區1張費用7以下事件的主要效果。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   }
 ]

@@ -17,6 +17,7 @@
       "百獸海賊團"
     ],
     "effect": "若領袖有《百獸海賊團》特徵，登場抽1張、棄1張，之後可從廢棄區登場1張力量6000以下且原本無效果的角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -37,6 +38,7 @@
       "CP9"
     ],
     "effect": "無特殊效果（基礎能力不另列）。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -58,6 +60,7 @@
       "SWORD"
     ],
     "effect": "對手回合中我方所有費用6以下《SWORD》角色+2000；登場時可棄1張《海軍》手牌抽2張。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -79,6 +82,7 @@
       "SWORD"
     ],
     "effect": "對手回合中我方所有費用6以下《SWORD》角色+2000；登場時可棄1張《海軍》手牌抽2張。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -100,6 +104,7 @@
       "革命軍"
     ],
     "effect": "若領袖有《革命軍》特徵，此卡費用+4；對手回合被KO時，可從手牌或廢棄區登場1張不同名、費用6以下的《革命軍》角色或妮可・羅賓。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -121,6 +126,7 @@
       "革命軍"
     ],
     "effect": "若領袖有《革命軍》特徵，此卡費用+4；對手回合被KO時，可從手牌或廢棄區登場1張不同名、費用6以下的《革命軍》角色或妮可・羅賓。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -141,6 +147,7 @@
       "CP0"
     ],
     "effect": "具有防禦能力；登場時可將廢棄區2張含《CP》特徵的卡放回牌組底，KO對手1張費用4以下角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -161,6 +168,7 @@
       "百獸海賊團"
     ],
     "effect": "若我方領袖為多色，此卡獲得防禦能力；登場查看牌組頂5張，最多拿取「鬼島」，其餘放回牌組底，之後可從手牌登場1張「鬼島」。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -182,6 +190,7 @@
       "恐怖三桅帆船海賊團"
     ],
     "effect": "具有防禦能力；登場可將1張休息咚!!附加到我方領袖或角色。若我方廢棄區至少10張，可從廢棄區以休息狀態登場1張費用2以下《恐怖三桅帆船海賊團》角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -203,6 +212,7 @@
       "恐怖三桅帆船海賊團"
     ],
     "effect": "具有防禦能力；登場可將1張休息咚!!附加到我方領袖或角色。若我方廢棄區至少10張，可從廢棄區以休息狀態登場1張費用2以下《恐怖三桅帆船海賊團》角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -223,6 +233,7 @@
       "B・W"
     ],
     "effect": "登場時若場上有費用0或費用8以上角色，抽1張；被KO時將牌組頂2張送入廢棄區。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -243,6 +254,7 @@
       "B・W"
     ],
     "effect": "登場時將牌組頂3張送入廢棄區；被KO時抽1張。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -263,6 +275,7 @@
       "多雷斯羅薩"
     ],
     "effect": "具有防禦能力；登場查看牌組頂5張，最多拿取1張《多雷斯羅薩》舞台，其餘放回牌組底，之後可從手牌登場1張費用1的同特徵舞台。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -283,6 +296,7 @@
       "恐怖三桅帆船海賊團"
     ],
     "effect": "主要階段可休息我方7張咚!!；若領袖是培羅娜，從手牌或廢棄區登場最多各1張《恐怖三桅帆船海賊團》費用6以下及費用4以下角色。反擊時培羅娜永久+3000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -304,6 +318,7 @@
       "革命軍"
     ],
     "effect": "若領袖有《革命軍》特徵，此卡費用+4；對手回合被KO時，可從手牌或廢棄區登場1張不同名、費用6以下的《革命軍》角色或妮可・羅賓。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -325,6 +340,7 @@
       "恐怖三桅帆船海賊團"
     ],
     "effect": "具有防禦能力；登場可將1張休息咚!!附加到我方領袖或角色。若我方廢棄區至少10張，可從廢棄區以休息狀態登場1張費用2以下《恐怖三桅帆船海賊團》角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   }
 ]

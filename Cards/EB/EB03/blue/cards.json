@@ -18,6 +18,7 @@
       "阿拉巴斯坦王國"
     ],
     "effect": "每回合一次，我方原費用4以上角色即將被KO時可棄1張手牌代替；休息此領袖可使對手1張角色本回合-2000，並讓我方1張沒有攻擊時效果的角色本回合獲得速攻。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -39,6 +40,7 @@
       "阿拉巴斯坦王國"
     ],
     "effect": "每回合一次，我方原費用4以上角色即將被KO時可棄1張手牌代替；休息此領袖可使對手1張角色本回合-2000，並讓我方1張沒有攻擊時效果的角色本回合獲得速攻。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -59,6 +61,7 @@
       "十字公會"
     ],
     "effect": "登場時可棄1張手牌，將對手最多1張原力量4000以下角色及最多1張原費用3以下角色放回持有者牌組底。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -79,6 +82,7 @@
       "海軍"
     ],
     "effect": "具有防禦能力；登場時將對手1張費用4以下角色放回持有者牌組底。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -99,6 +103,7 @@
       "東方藍"
     ],
     "effect": "登場查看牌組頂5張，並任意排列後放回牌組頂或底。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -119,6 +124,7 @@
       "阿拉巴斯坦王國"
     ],
     "effect": "具有防禦能力；登場時可從手牌登場1張費用5以下《阿拉巴斯坦王國》或《草帽一行人》角色；之後本回合不能再登場角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -139,6 +145,7 @@
       "阿拉巴斯坦王國"
     ],
     "effect": "具有防禦能力；登場時可從手牌登場1張費用5以下《阿拉巴斯坦王國》或《草帽一行人》角色；之後本回合不能再登場角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -159,6 +166,7 @@
       "海軍"
     ],
     "effect": "登場時可棄1張手牌，將1張原力量6000的角色放回持有者手牌。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -179,6 +187,7 @@
       "海軍"
     ],
     "effect": "登場時可棄1張手牌，將1張原力量6000的角色放回持有者手牌。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -200,6 +209,7 @@
       "九蛇海賊團"
     ],
     "effect": "登場時若對手至少5張手牌，令對手選1張手牌放到牌組底；每回合一次可將我方1張角色放回牌組，將各1張休息咚!!附加到我方領袖與1張角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -221,6 +231,7 @@
       "九蛇海賊團"
     ],
     "effect": "登場時若對手至少5張手牌，令對手選1張手牌放到牌組底；每回合一次可將我方1張角色放回牌組，將各1張休息咚!!附加到我方領袖與1張角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -241,6 +252,7 @@
       "亞馬遜百合"
     ],
     "effect": "登場時將對手1張原力量7000的角色放回持有者手牌。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -261,6 +273,7 @@
       "東方藍"
     ],
     "effect": "登場時棄1張手牌；主要階段可將此卡送入廢棄區，若手牌不多於4張則抽2張。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -282,6 +295,7 @@
       "九蛇海賊團"
     ],
     "effect": "主要階段可休息我方4張咚!!；若領袖是波雅・漢考克，從手牌登場1張費用6以下《亞馬遜百合》或《九蛇海賊團》角色。反擊時漢考克永久+3000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -302,6 +316,7 @@
       "阿拉巴斯坦王國"
     ],
     "effect": "具有防禦能力；登場時可從手牌登場1張費用5以下《阿拉巴斯坦王國》或《草帽一行人》角色；之後本回合不能再登場角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -323,6 +338,7 @@
       "九蛇海賊團"
     ],
     "effect": "登場時若對手至少5張手牌，令對手選1張手牌放到牌組底；每回合一次可將我方1張角色放回牌組，將各1張休息咚!!附加到我方領袖與1張角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   }
 ]

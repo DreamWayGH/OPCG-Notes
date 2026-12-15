@@ -18,6 +18,7 @@
       "阿拉巴斯坦王國"
     ],
     "effect": "每回合一次，我方原費用4以上角色即將被KO時可棄1張手牌代替；休息此領袖可使對手1張角色本回合-2000，並讓我方1張沒有攻擊時效果的角色本回合獲得速攻。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -39,6 +40,7 @@
       "阿拉巴斯坦王國"
     ],
     "effect": "每回合一次，我方原費用4以上角色即將被KO時可棄1張手牌代替；休息此領袖可使對手1張角色本回合-2000，並讓我方1張沒有攻擊時效果的角色本回合獲得速攻。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -60,6 +62,7 @@
       "新海軍"
     ],
     "effect": "無特殊效果（基礎能力不另列）。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -80,6 +83,7 @@
       "FILM"
     ],
     "effect": "若領袖是美音，登場抽2張，之後可從手牌登場1張力量6000以下且原本無效果的角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -100,6 +104,7 @@
       "FILM"
     ],
     "effect": "若領袖是美音，登場抽2張，之後可從手牌登場1張力量6000以下且原本無效果的角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -121,6 +126,7 @@
       "GRAN TESORO"
     ],
     "effect": "具有防禦能力；對手回合若我方領袖為多色且場上沒有原力量6000以上角色，此卡+4000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -141,6 +147,7 @@
       "唐吉訶德海賊團"
     ],
     "effect": "若領袖是砂糖，登場時可從手牌以休息狀態登場1張力量6000以下《唐吉訶德海賊團》角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -162,6 +169,7 @@
       "草帽一行人"
     ],
     "effect": "登場時可使我方活動領袖本回合原力量-5000來抽1張；每回合一次，若領袖有《阿拉巴斯坦王國》特徵，可使對手1張角色本回合-1000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -183,6 +191,7 @@
       "GRAN TESORO"
     ],
     "effect": "具有防禦能力；被KO時可從手牌登場1張力量6000以下且原本無效果的角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -204,6 +213,7 @@
       "SWORD"
     ],
     "effect": "登場時或攻擊時，可使我方1張《SWORD》領袖或角色本回合可以攻擊活動角色；每回合一次可使對手1張角色本回合-1000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -225,6 +235,7 @@
       "SWORD"
     ],
     "effect": "登場時或攻擊時，可使我方1張《SWORD》領袖或角色本回合可以攻擊活動角色；每回合一次可使對手1張角色本回合-1000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -245,6 +256,7 @@
       "佛夏村"
     ],
     "effect": "主要階段可將此卡轉為休息，使我方1張原本無效果的角色本回合+2000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -266,6 +278,7 @@
       "唐吉訶德海賊團"
     ],
     "effect": "具有防禦能力；登場查看牌組頂5張，最多拿取1張力量1000以下角色或事件，其餘依任意順序放回牌組底。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -286,6 +299,7 @@
       "阿拉巴斯坦王國"
     ],
     "effect": "反擊時若領袖是薇薇，使我方1張領袖或角色永久+4000。",
+    "trigger": "【觸發器】最多1張對手的角色卡，在這個回合，力量值-2000。",
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -306,6 +320,7 @@
       "和之國"
     ],
     "effect": "主要階段可將此卡轉為休息，使對手1張費用3以下《動物》或《SMILE》角色，或1張咚!!轉為休息。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -326,6 +341,7 @@
       "純毛族"
     ],
     "effect": "登場回合每回合一次，可KO對手1張休息且費用5以下角色；之後可從手牌登場1張「佐烏」。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -346,6 +362,7 @@
       "純毛族"
     ],
     "effect": "登場回合每回合一次，可KO對手1張休息且費用5以下角色；之後可從手牌登場1張「佐烏」。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -367,6 +384,7 @@
       "西摩志基村"
     ],
     "effect": "主要階段可將此卡轉為休息，將最多2張休息咚!!附加到我方斬屬性領袖。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -388,6 +406,7 @@
       "魚人島"
     ],
     "effect": "主要階段可將此卡轉為休息，將1張休息咚!!附加到我方《魚人族》或《人魚族》領袖／角色，之後使對手1張費用2以下角色休息。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -409,6 +428,7 @@
       "光月家"
     ],
     "effect": "若領袖是光月御田，登場抽1張；主要階段可將此卡送入廢棄區，將1張休息咚!!附加到我方《和之國》領袖。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -430,6 +450,7 @@
       "波妮海賊團"
     ],
     "effect": "若領袖有《超新星》特徵，登場時可將我方1張咚!!轉為活動；之後使對手1張費用8以下角色直到下一個對手回合結束前不能休息。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -450,6 +471,7 @@
       "海軍"
     ],
     "effect": "對手回合中不會被對手效果KO，並具有防禦能力；我方回合結束時可休息1張咚!!並棄1張手牌，將此卡轉為活動。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -470,6 +492,7 @@
       "海軍"
     ],
     "effect": "對手回合中不會被對手效果KO，並具有防禦能力；我方回合結束時可休息1張咚!!並棄1張手牌，將此卡轉為活動。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -490,6 +513,7 @@
       "純毛族"
     ],
     "effect": "具有防禦能力。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -510,6 +534,7 @@
       "FILM"
     ],
     "effect": "反擊時我方1張領袖或角色永久+2000；若場上有至少2張《FILM》角色，該卡再永久+2000。",
+    "trigger": "【觸發器】將最多1張自己的角色卡置為活動狀態。",
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -530,6 +555,7 @@
       "十字公會"
     ],
     "effect": "登場時可棄1張手牌，將對手最多1張原力量4000以下角色及最多1張原費用3以下角色放回持有者牌組底。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -550,6 +576,7 @@
       "海軍"
     ],
     "effect": "具有防禦能力；登場時將對手1張費用4以下角色放回持有者牌組底。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -570,6 +597,7 @@
       "東方藍"
     ],
     "effect": "登場查看牌組頂5張，並任意排列後放回牌組頂或底。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -590,6 +618,7 @@
       "阿拉巴斯坦王國"
     ],
     "effect": "具有防禦能力；登場時可從手牌登場1張費用5以下《阿拉巴斯坦王國》或《草帽一行人》角色；之後本回合不能再登場角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -610,6 +639,7 @@
       "阿拉巴斯坦王國"
     ],
     "effect": "具有防禦能力；登場時可從手牌登場1張費用5以下《阿拉巴斯坦王國》或《草帽一行人》角色；之後本回合不能再登場角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -630,6 +660,7 @@
       "海軍"
     ],
     "effect": "登場時可棄1張手牌，將1張原力量6000的角色放回持有者手牌。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -650,6 +681,7 @@
       "海軍"
     ],
     "effect": "登場時可棄1張手牌，將1張原力量6000的角色放回持有者手牌。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -671,6 +703,7 @@
       "九蛇海賊團"
     ],
     "effect": "登場時若對手至少5張手牌，令對手選1張手牌放到牌組底；每回合一次可將我方1張角色放回牌組，將各1張休息咚!!附加到我方領袖與1張角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -692,6 +725,7 @@
       "九蛇海賊團"
     ],
     "effect": "登場時若對手至少5張手牌，令對手選1張手牌放到牌組底；每回合一次可將我方1張角色放回牌組，將各1張休息咚!!附加到我方領袖與1張角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -712,6 +746,7 @@
       "亞馬遜百合"
     ],
     "effect": "登場時將對手1張原力量7000的角色放回持有者手牌。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -732,6 +767,7 @@
       "東方藍"
     ],
     "effect": "登場時棄1張手牌；主要階段可將此卡送入廢棄區，若手牌不多於4張則抽2張。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -753,6 +789,7 @@
       "九蛇海賊團"
     ],
     "effect": "主要階段可休息我方4張咚!!；若領袖是波雅・漢考克，從手牌登場1張費用6以下《亞馬遜百合》或《九蛇海賊團》角色。反擊時漢考克永久+3000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -773,6 +810,7 @@
       "多雷斯羅薩"
     ],
     "effect": "無特殊效果（基礎能力不另列）。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -794,6 +832,7 @@
       "杰爾馬66"
     ],
     "effect": "我方回合登場時支付咚!!-1；若領袖是香吉士，發動我方廢棄區1張費用7以下事件的主要效果。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -815,6 +854,7 @@
       "杰爾馬66"
     ],
     "effect": "我方回合登場時支付咚!!-1；若領袖是香吉士，發動我方廢棄區1張費用7以下事件的主要效果。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -835,6 +875,7 @@
       "BIG MOM海賊團"
     ],
     "effect": "我方回合登場時，使我方1張夏洛特・卡塔克利本回合+2000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -855,6 +896,7 @@
       "BIG MOM海賊團"
     ],
     "effect": "對手回合每回合一次，我方咚!!因自身效果返回咚!!牌組時，若領袖有《BIG MOM海賊團》特徵，追加1張休息咚!!。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -875,6 +917,7 @@
       "洛克斯海賊團"
     ],
     "effect": "登場抽1張並將1張手牌放到牌組頂，之後追加1張活動咚!!；被KO時支付咚!!-1，將牌組頂卡加入生命區頂。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -895,6 +938,7 @@
       "洛克斯海賊團"
     ],
     "effect": "登場抽1張並將1張手牌放到牌組頂，之後追加1張活動咚!!；被KO時支付咚!!-1，將牌組頂卡加入生命區頂。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -915,6 +959,7 @@
       "BIG MOM海賊團"
     ],
     "effect": "具有防禦能力；登場時若我方咚!!不多於對手，追加1張休息咚!!。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -935,6 +980,7 @@
       "唐吉訶德海賊團"
     ],
     "effect": "登場時支付咚!!-1，KO對手最多2張原費用3以下角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -955,6 +1001,7 @@
       "ODYSSEY"
     ],
     "effect": "登場時若我方至少7張咚!!，使我方所有《ODYSSEY》領袖與角色至下一個對手回合結束前+1000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -976,6 +1023,7 @@
       "杰爾馬66"
     ],
     "effect": "主要階段可休息1張咚!!；若我方咚!!不多於對手且我方角色均有《杰爾馬》特徵，追加最多2張休息咚!!。反擊時我方領袖永久+3000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -996,6 +1044,7 @@
       "百獸海賊團"
     ],
     "effect": "若領袖有《百獸海賊團》特徵，登場抽1張、棄1張，之後可從廢棄區登場1張力量6000以下且原本無效果的角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1016,6 +1065,7 @@
       "CP9"
     ],
     "effect": "無特殊效果（基礎能力不另列）。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1037,6 +1087,7 @@
       "SWORD"
     ],
     "effect": "對手回合中我方所有費用6以下《SWORD》角色+2000；登場時可棄1張《海軍》手牌抽2張。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1058,6 +1109,7 @@
       "SWORD"
     ],
     "effect": "對手回合中我方所有費用6以下《SWORD》角色+2000；登場時可棄1張《海軍》手牌抽2張。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1079,6 +1131,7 @@
       "革命軍"
     ],
     "effect": "若領袖有《革命軍》特徵，此卡費用+4；對手回合被KO時，可從手牌或廢棄區登場1張不同名、費用6以下的《革命軍》角色或妮可・羅賓。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1100,6 +1153,7 @@
       "革命軍"
     ],
     "effect": "若領袖有《革命軍》特徵，此卡費用+4；對手回合被KO時，可從手牌或廢棄區登場1張不同名、費用6以下的《革命軍》角色或妮可・羅賓。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1120,6 +1174,7 @@
       "CP0"
     ],
     "effect": "具有防禦能力；登場時可將廢棄區2張含《CP》特徵的卡放回牌組底，KO對手1張費用4以下角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1140,6 +1195,7 @@
       "百獸海賊團"
     ],
     "effect": "若我方領袖為多色，此卡獲得防禦能力；登場查看牌組頂5張，最多拿取「鬼島」，其餘放回牌組底，之後可從手牌登場1張「鬼島」。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1161,6 +1217,7 @@
       "恐怖三桅帆船海賊團"
     ],
     "effect": "具有防禦能力；登場可將1張休息咚!!附加到我方領袖或角色。若我方廢棄區至少10張，可從廢棄區以休息狀態登場1張費用2以下《恐怖三桅帆船海賊團》角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1182,6 +1239,7 @@
       "恐怖三桅帆船海賊團"
     ],
     "effect": "具有防禦能力；登場可將1張休息咚!!附加到我方領袖或角色。若我方廢棄區至少10張，可從廢棄區以休息狀態登場1張費用2以下《恐怖三桅帆船海賊團》角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1202,6 +1260,7 @@
       "B・W"
     ],
     "effect": "登場時若場上有費用0或費用8以上角色，抽1張；被KO時將牌組頂2張送入廢棄區。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1222,6 +1281,7 @@
       "B・W"
     ],
     "effect": "登場時將牌組頂3張送入廢棄區；被KO時抽1張。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1242,6 +1302,7 @@
       "多雷斯羅薩"
     ],
     "effect": "具有防禦能力；登場查看牌組頂5張，最多拿取1張《多雷斯羅薩》舞台，其餘放回牌組底，之後可從手牌登場1張費用1的同特徵舞台。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1262,6 +1323,7 @@
       "恐怖三桅帆船海賊團"
     ],
     "effect": "主要階段可休息我方7張咚!!；若領袖是培羅娜，從手牌或廢棄區登場最多各1張《恐怖三桅帆船海賊團》費用6以下及費用4以下角色。反擊時培羅娜永久+3000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1282,6 +1344,7 @@
       "空島"
     ],
     "effect": "登場時可使我方1張《空島》角色本回合獲得雙重攻擊。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1302,6 +1365,7 @@
       "BIG MOM海賊團"
     ],
     "effect": "登場時若我方有正面生命，可KO對手1張費用2以下角色，之後將我方所有生命翻為背面。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1323,6 +1387,7 @@
       "魚人島"
     ],
     "effect": "主要階段可將此卡送入廢棄區；若領袖是白星公主，將牌組頂卡加入生命頂，並使我方所有《海王類》角色本回合+1000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1343,6 +1408,7 @@
       "草帽一行人"
     ],
     "effect": "登場時將1張休息咚!!附加到我方領袖；若對手生命至少3張，可將其生命頂卡加入手牌。被KO時可將我方生命頂卡翻為正面，從手牌登場1張力量6000以下角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1363,6 +1429,7 @@
       "草帽一行人"
     ],
     "effect": "登場時將1張休息咚!!附加到我方領袖；若對手生命至少3張，可將其生命頂卡加入手牌。被KO時可將我方生命頂卡翻為正面，從手牌登場1張力量6000以下角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1383,6 +1450,7 @@
       "草帽一行人"
     ],
     "effect": "登場時可將我方生命頂卡送入廢棄區，再將牌組頂卡放到生命頂。",
+    "trigger": "【觸發器】可以廢棄1張自己的手牌：使這張卡片登場。",
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1403,6 +1471,7 @@
       "草帽一行人"
     ],
     "effect": "登場時可將我方生命頂卡送入廢棄區；若領袖有《草帽一行人》特徵，將牌組頂2張加入生命頂。對手回合被KO時可對對手造成1點傷害。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1423,6 +1492,7 @@
       "草帽一行人"
     ],
     "effect": "登場時可將我方生命頂卡送入廢棄區；若領袖有《草帽一行人》特徵，將牌組頂2張加入生命頂。對手回合被KO時可對對手造成1點傷害。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1443,6 +1513,7 @@
       "革命軍"
     ],
     "effect": "登場時可將我方1張生命卡翻為正面，KO對手1張原費用3以下角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1463,6 +1534,7 @@
       "和之國"
     ],
     "effect": "登場時可將最多3張休息咚!!附加到我方《和之國》領袖；被KO時可將對手生命頂卡送入廢棄區。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1483,6 +1555,7 @@
       "和之國"
     ],
     "effect": "登場時可將最多3張休息咚!!附加到我方《和之國》領袖；被KO時可將對手生命頂卡送入廢棄區。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1504,6 +1577,7 @@
       "科學家"
     ],
     "effect": "我方回合登場時，若我方生命2張以下，抽1張。",
+    "trigger": "【觸發器】若自己的領航卡是「貝卡帕庫」時，使這張卡片登場。",
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1525,6 +1599,7 @@
       "蛋頭"
     ],
     "effect": "若領袖有《蛋頭》特徵且我方生命至少2張，登場時可將手牌1張有觸發器的角色正面朝上放到生命頂。",
+    "trigger": "【觸發器】最多1張對手除了「蒙其・D・魯夫」以外費用6以下的角色卡，在這個回合，無法進行攻擊。",
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1545,6 +1620,7 @@
       "草帽一行人"
     ],
     "effect": "主要階段若領袖是娜美，查看牌組頂4張，最多拿取1張費用2至8的卡，其餘依任意順序放回牌組底。",
+    "trigger": "【觸發器】發動這張卡片的【主要】效果。",
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1565,6 +1641,7 @@
       "FILM"
     ],
     "effect": "每回合一次，我方咚!!可轉為活動，之後使對手1張費用4以下角色或咚!!休息；我方回合結束時可休息1張咚!!，將我方1張《FILM》角色轉為活動。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1585,6 +1662,7 @@
       "FILM"
     ],
     "effect": "每回合一次，我方咚!!可轉為活動，之後使對手1張費用4以下角色或咚!!休息；我方回合結束時可休息1張咚!!，將我方1張《FILM》角色轉為活動。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1605,6 +1683,7 @@
       "FILM"
     ],
     "effect": "每回合一次，我方咚!!可轉為活動，之後使對手1張費用4以下角色或咚!!休息；我方回合結束時可休息1張咚!!，將我方1張《FILM》角色轉為活動。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1625,6 +1704,7 @@
       "哈特海賊團"
     ],
     "effect": "具有速攻；主要階段可棄1張手牌並將此卡送入廢棄區，將牌組頂卡加入生命頂，之後從手牌登場1張費用7以下的托拉法爾加・羅。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1645,6 +1725,7 @@
       "哈特海賊團"
     ],
     "effect": "具有速攻；主要階段可棄1張手牌並將此卡送入廢棄區，將牌組頂卡加入生命頂，之後從手牌登場1張費用7以下的托拉法爾加・羅。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1665,6 +1746,7 @@
       "FILM"
     ],
     "effect": "若領袖是美音，登場抽2張，之後可從手牌登場1張力量6000以下且原本無效果的角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1685,6 +1767,7 @@
       "海軍"
     ],
     "effect": "對手回合中不會被對手效果KO，並具有防禦能力；我方回合結束時可休息1張咚!!並棄1張手牌，將此卡轉為活動。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1705,6 +1788,7 @@
       "阿拉巴斯坦王國"
     ],
     "effect": "具有防禦能力；登場時可從手牌登場1張費用5以下《阿拉巴斯坦王國》或《草帽一行人》角色；之後本回合不能再登場角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1726,6 +1810,7 @@
       "九蛇海賊團"
     ],
     "effect": "登場時若對手至少5張手牌，令對手選1張手牌放到牌組底；每回合一次可將我方1張角色放回牌組，將各1張休息咚!!附加到我方領袖與1張角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1747,6 +1832,7 @@
       "杰爾馬66"
     ],
     "effect": "我方回合登場時支付咚!!-1；若領袖是香吉士，發動我方廢棄區1張費用7以下事件的主要效果。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1768,6 +1854,7 @@
       "革命軍"
     ],
     "effect": "若領袖有《革命軍》特徵，此卡費用+4；對手回合被KO時，可從手牌或廢棄區登場1張不同名、費用6以下的《革命軍》角色或妮可・羅賓。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1789,6 +1876,7 @@
       "恐怖三桅帆船海賊團"
     ],
     "effect": "具有防禦能力；登場可將1張休息咚!!附加到我方領袖或角色。若我方廢棄區至少10張，可從廢棄區以休息狀態登場1張費用2以下《恐怖三桅帆船海賊團》角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1809,6 +1897,7 @@
       "草帽一行人"
     ],
     "effect": "登場時將1張休息咚!!附加到我方領袖；若對手生命至少3張，可將其生命頂卡加入手牌。被KO時可將我方生命頂卡翻為正面，從手牌登場1張力量6000以下角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -1829,6 +1918,7 @@
       "草帽一行人"
     ],
     "effect": "登場時可將我方生命頂卡送入廢棄區；若領袖有《草帽一行人》特徵，將牌組頂2張加入生命頂。對手回合被KO時可對對手造成1點傷害。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   }
 ]

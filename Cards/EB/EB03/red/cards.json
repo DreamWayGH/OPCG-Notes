@@ -18,6 +18,7 @@
       "阿拉巴斯坦王國"
     ],
     "effect": "每回合一次，我方原費用4以上角色即將被KO時可棄1張手牌代替；休息此領袖可使對手1張角色本回合-2000，並讓我方1張沒有攻擊時效果的角色本回合獲得速攻。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -39,6 +40,7 @@
       "阿拉巴斯坦王國"
     ],
     "effect": "每回合一次，我方原費用4以上角色即將被KO時可棄1張手牌代替；休息此領袖可使對手1張角色本回合-2000，並讓我方1張沒有攻擊時效果的角色本回合獲得速攻。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -60,6 +62,7 @@
       "新海軍"
     ],
     "effect": "無特殊效果（基礎能力不另列）。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -80,6 +83,7 @@
       "FILM"
     ],
     "effect": "若領袖是美音，登場抽2張，之後可從手牌登場1張力量6000以下且原本無效果的角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -100,6 +104,7 @@
       "FILM"
     ],
     "effect": "若領袖是美音，登場抽2張，之後可從手牌登場1張力量6000以下且原本無效果的角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -121,6 +126,7 @@
       "GRAN TESORO"
     ],
     "effect": "具有防禦能力；對手回合若我方領袖為多色且場上沒有原力量6000以上角色，此卡+4000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -141,6 +147,7 @@
       "唐吉訶德海賊團"
     ],
     "effect": "若領袖是砂糖，登場時可從手牌以休息狀態登場1張力量6000以下《唐吉訶德海賊團》角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -162,6 +169,7 @@
       "草帽一行人"
     ],
     "effect": "登場時可使我方活動領袖本回合原力量-5000來抽1張；每回合一次，若領袖有《阿拉巴斯坦王國》特徵，可使對手1張角色本回合-1000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -183,6 +191,7 @@
       "GRAN TESORO"
     ],
     "effect": "具有防禦能力；被KO時可從手牌登場1張力量6000以下且原本無效果的角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -204,6 +213,7 @@
       "SWORD"
     ],
     "effect": "登場時或攻擊時，可使我方1張《SWORD》領袖或角色本回合可以攻擊活動角色；每回合一次可使對手1張角色本回合-1000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -225,6 +235,7 @@
       "SWORD"
     ],
     "effect": "登場時或攻擊時，可使我方1張《SWORD》領袖或角色本回合可以攻擊活動角色；每回合一次可使對手1張角色本回合-1000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -245,6 +256,7 @@
       "佛夏村"
     ],
     "effect": "主要階段可將此卡轉為休息，使我方1張原本無效果的角色本回合+2000。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -266,6 +278,7 @@
       "唐吉訶德海賊團"
     ],
     "effect": "具有防禦能力；登場查看牌組頂5張，最多拿取1張力量1000以下角色或事件，其餘依任意順序放回牌組底。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -286,6 +299,7 @@
       "阿拉巴斯坦王國"
     ],
     "effect": "反擊時若領袖是薇薇，使我方1張領袖或角色永久+4000。",
+    "trigger": "【觸發器】最多1張對手的角色卡，在這個回合，力量值-2000。",
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -306,6 +320,7 @@
       "FILM"
     ],
     "effect": "若領袖是美音，登場抽2張，之後可從手牌登場1張力量6000以下且原本無效果的角色。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   }
 ]

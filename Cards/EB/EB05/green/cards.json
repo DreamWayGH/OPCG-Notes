@@ -18,6 +18,7 @@
       "草帽一行人"
     ],
     "effect": "每回合一次，沒有防禦能力的我方知屬性角色被KO時，可將牌組頂卡加入生命頂；每回合一次可將我方1張力量6000以下知屬性角色轉為活動。",
+    "trigger": null,
     "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
   },
   {
@@ -39,6 +40,7 @@
       "草帽一行人"
     ],
     "effect": "每回合一次，沒有防禦能力的我方知屬性角色被KO時，可將牌組頂卡加入生命頂；每回合一次可將我方1張力量6000以下知屬性角色轉為活動。",
+    "trigger": null,
     "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
   },
   {
@@ -60,6 +62,7 @@
       "草帽一行人"
     ],
     "effect": "每回合一次，沒有防禦能力的我方知屬性角色被KO時，可將牌組頂卡加入生命頂；每回合一次可將我方1張力量6000以下知屬性角色轉為活動。",
+    "trigger": null,
     "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
   },
   {
@@ -81,6 +84,7 @@
       "魚人島"
     ],
     "effect": "若領袖是白星公主，可將生命區1張卡翻為背面，令對手1張費用5以下角色休息。",
+    "trigger": null,
     "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
   },
   {
@@ -102,6 +106,7 @@
       "魚人島"
     ],
     "effect": "登場時可令對手1張費用6以下角色休息。",
+    "trigger": null,
     "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
   },
   {
@@ -123,6 +128,7 @@
       "魚人島"
     ],
     "effect": "每回合一次於對手攻擊時可將1張咚!!轉為休息，使我方《魚人族》或《人魚族》領袖永久+2000。",
+    "trigger": null,
     "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
   },
   {
@@ -144,6 +150,7 @@
       "魚人島"
     ],
     "effect": "登場查看牌組頂5張，最多拿取合計2張「梅卡洛」或《海王類》卡，其餘送入廢棄區；休息此卡可使我方1張力量6000以下《海王類》角色本回合獲得速攻。",
+    "trigger": null,
     "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
   },
   {
@@ -165,6 +172,7 @@
       "魚人島"
     ],
     "effect": "登場查看牌組頂5張，最多拿取合計2張「梅卡洛」或《海王類》卡，其餘送入廢棄區；休息此卡可使我方1張力量6000以下《海王類》角色本回合獲得速攻。",
+    "trigger": null,
     "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
   },
   {
@@ -186,6 +194,7 @@
       "魚人島"
     ],
     "effect": "登場查看牌組頂5張，最多拿取合計2張「梅卡洛」或《海王類》卡，其餘送入廢棄區；休息此卡可使我方1張力量6000以下《海王類》角色本回合獲得速攻。",
+    "trigger": null,
     "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
   },
   {
@@ -207,6 +216,7 @@
       "海軍"
     ],
     "effect": "無特殊效果（基礎能力不另列）。",
+    "trigger": null,
     "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
   },
   {
@@ -227,6 +237,7 @@
       "草帽一行人"
     ],
     "effect": "我方回合登場時，可從手牌登場1張費用5以下的知屬性角色。",
+    "trigger": "【觸發器】將最多1張對手費用6以下的角色卡置為休息狀態。",
     "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
   },
   {
@@ -247,6 +258,7 @@
       "草帽一行人"
     ],
     "effect": "我方回合登場時，可從手牌登場1張費用5以下的知屬性角色。",
+    "trigger": "【觸發器】將最多1張對手費用6以下的角色卡置為休息狀態。",
     "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
   },
   {
@@ -268,6 +280,7 @@
       "魚人島"
     ],
     "effect": "對手攻擊時可將1張咚!!轉為休息並犧牲此卡，使我方《魚人族》或《人魚族》領袖永久+4000。",
+    "trigger": null,
     "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
   },
   {
@@ -288,6 +301,7 @@
       "多雷斯羅薩"
     ],
     "effect": "登場時可使對手1張休息且費用6以下的角色，在下一個對手重整階段不能轉為活動。",
+    "trigger": null,
     "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
   },
   {
@@ -308,6 +322,7 @@
       "多雷斯羅薩"
     ],
     "effect": "登場時可使對手1張休息且費用6以下的角色，在下一個對手重整階段不能轉為活動。",
+    "trigger": null,
     "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
   },
   {
@@ -328,6 +343,7 @@
       "和之國"
     ],
     "effect": "反擊時可將我方1張卡轉為休息，使我方1張《和之國》領袖或角色永久+4000。",
+    "trigger": "【觸發器】若對手的生命值卡在3張以下時，使最多1張擁自己手牌中力量值6000以下擁有《和之國》特徵的角色卡登場。",
     "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
   },
   {
@@ -349,6 +365,7 @@
       "魚人島"
     ],
     "effect": "若我方領袖是白星公主，可將其轉為休息來抽2張。",
+    "trigger": null,
     "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
   },
   {
@@ -371,6 +388,7 @@
       "魚人島"
     ],
     "effect": "此領袖不能攻擊；每回合一次可休息1張咚!!並將生命頂卡翻為正面，從手牌登場費用不高於我方咚!!數量的《海王類》角色或「梅卡洛」。",
+    "trigger": null,
     "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
   },
   {
@@ -391,6 +409,7 @@
       "草帽一行人"
     ],
     "effect": "我方回合登場時，可從手牌登場1張費用5以下的知屬性角色。",
+    "trigger": "【觸發器】將最多1張對手費用6以下的角色卡置為休息狀態。",
     "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
   },
   {
@@ -412,6 +431,7 @@
       "恐怖三桅帆船海賊團"
     ],
     "effect": "登場時可使對手最多2張費用5以下角色直到下一個對手回合結束前不能休息；被KO時可休息我方1張卡，從手牌登場1張費用5以下綠色角色。",
+    "trigger": null,
     "source": "特殊補充包 ONE PIECE Heroines Edition【EB-05】"
   }
 ]

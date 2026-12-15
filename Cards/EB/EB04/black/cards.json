@@ -17,6 +17,7 @@
       "CP8"
     ],
     "effect": "登場時可將牌組頂3張送入廢棄區，使對手1張角色本回合費用-1。",
+    "trigger": null,
     "source": "EGGHEAD CRISIS【EB-04】"
   },
   {
@@ -38,6 +39,7 @@
       "CP0"
     ],
     "effect": "每回合一次，我方原費用5以下黑色角色即將被對手效果KO時，可將廢棄區3張卡放回牌組底代替；登場時將牌組頂2張送入廢棄區。",
+    "trigger": null,
     "source": "EGGHEAD CRISIS【EB-04】"
   },
   {
@@ -59,6 +61,7 @@
       "CP0"
     ],
     "effect": "每回合一次，我方原費用5以下黑色角色即將被對手效果KO時，可將廢棄區3張卡放回牌組底代替；登場時將牌組頂2張送入廢棄區。",
+    "trigger": null,
     "source": "EGGHEAD CRISIS【EB-04】"
   },
   {
@@ -80,6 +83,7 @@
       "SWORD"
     ],
     "effect": "每回合一次，若領袖有《海軍》特徵，此卡即將離場時可棄1張手牌代替；我方回合每回合一次，對手角色被KO時抽1張。",
+    "trigger": null,
     "source": "EGGHEAD CRISIS【EB-04】"
   },
   {
@@ -101,6 +105,7 @@
       "SWORD"
     ],
     "effect": "每回合一次，若領袖有《海軍》特徵，此卡即將離場時可棄1張手牌代替；我方回合每回合一次，對手角色被KO時抽1張。",
+    "trigger": null,
     "source": "EGGHEAD CRISIS【EB-04】"
   },
   {
@@ -122,6 +127,7 @@
       "SWORD"
     ],
     "effect": "每回合一次，若領袖有《海軍》特徵，此卡即將離場時可棄1張手牌代替；我方回合每回合一次，對手角色被KO時抽1張。",
+    "trigger": null,
     "source": "EGGHEAD CRISIS【EB-04】"
   },
   {
@@ -142,6 +148,7 @@
       "革命軍"
     ],
     "effect": "主要階段可休息此卡；若場上至少有2張費用8以上角色，使我方1張《革命軍》領袖或角色本回合+1000。",
+    "trigger": null,
     "source": "EGGHEAD CRISIS【EB-04】"
   },
   {
@@ -163,6 +170,7 @@
       "海軍"
     ],
     "effect": "具有防禦能力；對手回合我方所有《海軍》角色費用+2。",
+    "trigger": null,
     "source": "EGGHEAD CRISIS【EB-04】"
   },
   {
@@ -184,6 +192,7 @@
       "SWORD"
     ],
     "effect": "主要階段可將此卡送入廢棄區，從手牌或廢棄區登場1張不同名、費用3以下《SWORD》角色。",
+    "trigger": null,
     "source": "EGGHEAD CRISIS【EB-04】"
   },
   {
@@ -205,6 +214,7 @@
       "CP0"
     ],
     "effect": "若領袖有《CP》特徵，廢棄區每有5張卡，此卡+1000力量及+2費用；登場時可將我方1張角色送入廢棄區來抽1張。",
+    "trigger": null,
     "source": "EGGHEAD CRISIS【EB-04】"
   },
   {
@@ -226,6 +236,7 @@
       "CP0"
     ],
     "effect": "若領袖有《CP》特徵，廢棄區每有5張卡，此卡+1000力量及+2費用；登場時可將我方1張角色送入廢棄區來抽1張。",
+    "trigger": null,
     "source": "EGGHEAD CRISIS【EB-04】"
   },
   {
@@ -246,6 +257,7 @@
       "CP9"
     ],
     "effect": "主要階段可將牌組頂2張送入廢棄區，KO對手1張原費用5以下角色。",
+    "trigger": "【觸發器】發動這張卡片的【主要】效果。",
     "source": "EGGHEAD CRISIS【EB-04】"
   },
   {
@@ -267,6 +279,7 @@
       "SWORD"
     ],
     "effect": "主要階段使我方1張《SWORD》領袖或角色本回合可以攻擊活動角色；反擊時我方領袖永久+3000。",
+    "trigger": null,
     "source": "EGGHEAD CRISIS【EB-04】"
   },
   {
@@ -288,6 +301,7 @@
       "革命軍"
     ],
     "effect": "我方廢棄區至少15張時，此卡在手牌中費用-3；具有防禦能力。",
+    "trigger": null,
     "source": "EGGHEAD CRISIS【EB-04】"
   }
 ]

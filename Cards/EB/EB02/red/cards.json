@@ -19,6 +19,7 @@
       "光月家"
     ],
     "effect": "規則上，我方《和之國》角色都獲得反擊+1000；咚!!×1攻擊時，若我方有費用5以上《和之國》角色，此領袖到下個我方回合開始前+1000。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -40,6 +41,7 @@
       "阿拉巴斯坦王國"
     ],
     "effect": "無特殊效果（基礎能力不另列）。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -61,6 +63,7 @@
       "革命軍"
     ],
     "effect": "主要階段可休息此卡，使我方1張不同名《革命軍》角色本回合+2000。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -83,6 +86,7 @@
       "草帽一行人"
     ],
     "effect": "咚!!×2時對手回合+2000；若領袖有《草帽一行人》特徵，登場將1張休息咚!!附加到我方領袖或角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -105,6 +109,7 @@
       "草帽一行人"
     ],
     "effect": "咚!!×2時對手回合+2000；若領袖有《草帽一行人》特徵，登場將1張休息咚!!附加到我方領袖或角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -125,6 +130,7 @@
       "阿奇諾家族"
     ],
     "effect": "無特殊效果（基礎能力不另列）。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -145,6 +151,7 @@
       "冒牌草帽一行人"
     ],
     "effect": "我方回合+2000、對手回合-2000。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -165,6 +172,7 @@
       "和之國"
     ],
     "effect": "每回合一次，若領袖有《和之國》特徵或為波特卡斯・D・艾斯，可將1張休息咚!!附加到領袖，並使此卡本回合獲得速攻。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -185,6 +193,7 @@
       "和之國"
     ],
     "effect": "每回合一次，若領袖有《和之國》特徵或為波特卡斯・D・艾斯，可將1張休息咚!!附加到領袖，並使此卡本回合獲得速攻。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -207,6 +216,7 @@
       "草帽一行人"
     ],
     "effect": "主要階段使合計最多3張我方領袖或角色本回合+1000，之後KO對手1張力量3000以下角色。",
+    "trigger": "【觸發器】KO最多1張對手力量值4000以下的角色卡。",
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -227,6 +237,7 @@
       "音樂"
     ],
     "effect": "主要階段查看牌組頂4張，最多拿取1張費用4以上卡，其餘放回牌組底。",
+    "trigger": "【觸發器】發動這張卡片的【主要】效果。",
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -247,6 +258,7 @@
       "草帽一行人"
     ],
     "effect": "主要階段可休息此舞台，將1張附加在我方其他卡上的咚!!轉附到《草帽一行人》角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -268,6 +280,7 @@
       "革命軍"
     ],
     "effect": "咚!!×1、對手回合每回合一次，我方力量5000以上角色即將被KO時，可改為使其本回合-1000力量。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -289,6 +302,7 @@
       "革命軍"
     ],
     "effect": "每回合一次可棄1張《革命軍》手牌，使最多3張我方《革命軍》或有觸發器的角色本回合+3000。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -310,6 +324,7 @@
       "FILM"
     ],
     "effect": "攻擊時可棄1張《FILM》手牌，使對手1張角色本回合-2000，之後追加1張休息咚!!。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -330,6 +345,7 @@
       "革命軍"
     ],
     "effect": "每回合一次可將最多2張附加在我方其他卡上的咚!!轉附到1張角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -353,6 +369,7 @@
       "草帽一行人"
     ],
     "effect": "每回合一次可將最多各1張休息咚!!附加到最多3張我方《動物》或《磁鼓王國》角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -374,6 +391,7 @@
       "白鬍子海賊團"
     ],
     "effect": "咚!!×1、每回合一次抽1張並將1張手牌放到牌組頂或底，之後使對手1張角色本回合-2000。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   }
 ]

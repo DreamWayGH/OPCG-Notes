@@ -18,6 +18,7 @@
       "推進城"
     ],
     "effect": "我方回合結束時，可將我方1張費用2以上《推進城》角色返回手牌，追加1張活動咚!!。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -39,6 +40,7 @@
       "草帽一行人"
     ],
     "effect": "登場時若我方力量5000以上角色不多於2張，可從手牌登場1張力量6000以下且原本無效果的角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -60,6 +62,7 @@
       "草帽一行人"
     ],
     "effect": "登場時若我方力量5000以上角色不多於2張，可從手牌登場1張力量6000以下且原本無效果的角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -81,6 +84,7 @@
       "B・W"
     ],
     "effect": "我方回合每回合一次，對手角色被我方效果返回手牌時，可查看牌組頂3張並任意排列回牌組頂或底。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -101,6 +105,7 @@
       "狙擊島"
     ],
     "effect": "規則上名稱也視為騙人布；登場抽2張，將2張手牌放到牌組底，之後可將對手1張費用1以下角色返回手牌。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -122,6 +127,7 @@
       "唐吉訶德海賊團"
     ],
     "effect": "主要階段可休息1張我方咚!!及此領袖；若領袖是唐吉訶德・羅希南特，查看牌組頂5張並以休息狀態登場1張費用2以下角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -142,6 +148,7 @@
       "阿拉巴斯坦王國"
     ],
     "effect": "若我方領袖為多色且手牌不多於5張，登場抽2張。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -162,6 +169,7 @@
       "阿拉巴斯坦王國"
     ],
     "effect": "若我方領袖為多色且手牌不多於5張，登場抽2張。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -182,6 +190,7 @@
       "白鬍子海賊團"
     ],
     "effect": "登場將對手1張力量1000以下角色放到持有者牌組底。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -203,6 +212,7 @@
       "白鬍子海賊團"
     ],
     "effect": "若領袖有《白鬍子海賊團》特徵，登場查看牌組頂5張，最多拿取1張費用2角色，並可將手牌1張費用2角色以休息狀態登場。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -224,6 +234,7 @@
       "東方藍"
     ],
     "effect": "無特殊效果（基礎能力不另列）。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -245,6 +256,7 @@
       "草帽一行人"
     ],
     "effect": "反擊時，我方角色本回合若在戰鬥中即將被KO，可棄1張手牌代替。",
+    "trigger": "【觸發器】抽1張卡片。",
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -265,6 +277,7 @@
       "音樂"
     ],
     "effect": "主要階段查看牌組頂4張，最多拿取1張費用4以上卡，其餘放回牌組底。",
+    "trigger": "【觸發器】發動這張卡片的【主要】效果。",
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -287,6 +300,7 @@
       "唐吉訶德海賊團"
     ],
     "effect": "具有防禦能力；我方回合結束時若手牌不多於6張，可將此領袖轉為活動。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -309,6 +323,7 @@
       "杰爾馬66"
     ],
     "effect": "我方回合每回合一次，我方咚!!返回咚!!牌組時抽1張。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -330,6 +345,7 @@
       "九蛇海賊團"
     ],
     "effect": "我方回合每回合一次，我方角色因自身效果離場時，若手牌不多於5張可抽1張。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -351,6 +367,7 @@
       "白鬍子海賊團"
     ],
     "effect": "咚!!×1、每回合一次抽1張並將1張手牌放到牌組頂或底，之後使對手1張角色本回合-2000。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   }
 ]

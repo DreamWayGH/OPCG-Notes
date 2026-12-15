@@ -18,6 +18,7 @@
       "多雷斯羅薩"
     ],
     "effect": "每回合一次可將生命頂卡翻為正面，KO對手1張費用0角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -38,6 +39,7 @@
       "海軍"
     ],
     "effect": "無特殊效果（基礎能力不另列）。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -58,6 +60,7 @@
       "海軍"
     ],
     "effect": "無特殊效果（基礎能力不另列）。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -78,6 +81,7 @@
       "海軍"
     ],
     "effect": "具有防禦能力；登場可從廢棄區以休息狀態登場1張費用4以下黑色《海軍》角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -98,6 +102,7 @@
       "海軍"
     ],
     "effect": "具有防禦能力；登場可從廢棄區以休息狀態登場1張費用4以下黑色《海軍》角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -120,6 +125,7 @@
       "哈特海賊團"
     ],
     "effect": "具有防禦能力；登場可將廢棄區2張卡放回牌組底，選擇抽1張，或若對手手牌至少5張則令其棄1張。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -142,6 +148,7 @@
       "哈特海賊團"
     ],
     "effect": "具有防禦能力；登場可將廢棄區2張卡放回牌組底，選擇抽1張，或若對手手牌至少5張則令其棄1張。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -162,6 +169,7 @@
       "恐怖三桅帆船海賊團"
     ],
     "effect": "登場時將牌組頂2張送入廢棄區，使對手1張角色本回合費用-1。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -182,6 +190,7 @@
       "CP9"
     ],
     "effect": "主要階段可棄1張手牌並犧牲此卡，從廢棄區登場1張不同名、費用5以下含《CP》特徵角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -202,6 +211,7 @@
       "草帽一行人"
     ],
     "effect": "登場時將廢棄區1張拉布加入手牌；被KO時可從手牌登場1張費用4以下拉布。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -222,6 +232,7 @@
       "草帽一行人"
     ],
     "effect": "登場時將廢棄區1張拉布加入手牌；被KO時可從手牌登場1張費用4以下拉布。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -242,6 +253,7 @@
       "海軍"
     ],
     "effect": "登場可將最多2張休息咚!!附加到我方領袖；主要階段可休息此卡，若領袖是蒙其・D・卡普，KO對手1張費用1以下角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -262,6 +274,7 @@
       "音樂"
     ],
     "effect": "主要階段查看牌組頂4張，最多拿取1張費用4以上卡，其餘放回牌組底。",
+    "trigger": "【觸發器】發動這張卡片的【主要】效果。",
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -282,6 +295,7 @@
       "前倫巴海賊團"
     ],
     "effect": "主要階段選擇KO對手1張費用2以下角色，或使對手1張角色本回合費用-4。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -303,6 +317,7 @@
       "革命軍"
     ],
     "effect": "咚!!×1、對手回合每回合一次，我方力量5000以上角色即將被KO時，可改為使其本回合-1000力量。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -324,6 +339,7 @@
       "恐怖三桅帆船海賊團"
     ],
     "effect": "每回合一次選擇使對手1張費用4以下角色休息，或使1張對手角色本回合費用-1。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -345,6 +361,7 @@
       "恐怖三桅帆船海賊團"
     ],
     "effect": "咚!!×1攻擊時可支付2咚並棄1張手牌，將牌組頂2張送入廢棄區，再從廢棄區登場1張費用4以下《恐怖三桅帆船海賊團》角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -365,6 +382,7 @@
       "CP0"
     ],
     "effect": "攻擊時可將牌組頂2張送入廢棄區，使對手1張角色本回合費用-1。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -386,6 +404,7 @@
       "百獸海賊團"
     ],
     "effect": "每回合一次支付咚!!-2，若手牌不多於5張可抽1張，或使對手1張角色本回合費用-2。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   }
 ]

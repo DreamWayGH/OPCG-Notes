@@ -18,6 +18,7 @@
       "推進城"
     ],
     "effect": "我方回合結束時，可將我方1張費用2以上《推進城》角色返回手牌，追加1張活動咚!!。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -39,6 +40,7 @@
       "草帽一行人"
     ],
     "effect": "每回合一次支付咚!!-2；若我方所有角色都有《草帽一行人》特徵，可將最多2張咚!!轉為活動，並使此領袖至下一個對手回合結束前+1000。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -60,6 +62,7 @@
       "草帽一行人"
     ],
     "effect": "每回合一次支付咚!!-2；若我方所有角色都有《草帽一行人》特徵，可將最多2張咚!!轉為活動，並使此領袖至下一個對手回合結束前+1000。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -81,6 +84,7 @@
       "GC"
     ],
     "effect": "登場時若我方至少3張咚!!，查看牌組頂7張，最多拿取1張卡雷拉公司，並可從手牌登場1張卡雷拉公司。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -101,6 +105,7 @@
       "妖精"
     ],
     "effect": "若我方場上有前進梅利號，此卡獲得防禦能力。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -122,6 +127,7 @@
       "弗克西海賊團"
     ],
     "effect": "無特殊效果（基礎能力不另列）。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -143,6 +149,7 @@
       "草帽一行人"
     ],
     "effect": "我方回合每回合一次，若至少2張我方咚!!因自身效果返回咚!!牌組，追加1張活動咚!!；登場時若我方咚!!不多於對手，抽1張。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -164,6 +171,7 @@
       "草帽一行人"
     ],
     "effect": "我方回合每回合一次，若至少2張我方咚!!因自身效果返回咚!!牌組，追加1張活動咚!!；登場時若我方咚!!不多於對手，抽1張。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -184,6 +192,7 @@
       "草帽一行人"
     ],
     "effect": "具有防禦能力；被KO時支付咚!!-1，查看牌組頂3張，最多拿取1張《草帽一行人》卡，其餘放回牌組底。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -204,6 +213,7 @@
       "草帽一行人"
     ],
     "effect": "具有防禦能力；被KO時支付咚!!-1，查看牌組頂3張，最多拿取1張《草帽一行人》卡，其餘放回牌組底。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -225,6 +235,7 @@
       "草帽一行人"
     ],
     "effect": "登場時或攻擊時，若領袖有《草帽一行人》特徵且我方咚!!不多於對手，追加1張休息咚!!。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -245,6 +256,7 @@
       "推進城"
     ],
     "effect": "登場時可從手牌登場1張費用2以下《推進城》角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -266,6 +278,7 @@
       "杰爾馬66"
     ],
     "effect": "主要階段可棄1張力量4000以下《杰爾馬66》角色；若我方咚!!不多於對手，從廢棄區登場1張力量5000至7000且同名角色。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -286,6 +299,7 @@
       "音樂"
     ],
     "effect": "主要階段查看牌組頂4張，最多拿取1張費用4以上卡，其餘放回牌組底。",
+    "trigger": "【觸發器】發動這張卡片的【主要】效果。",
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -306,6 +320,7 @@
       "草帽一行人"
     ],
     "effect": "若領袖有《草帽一行人》特徵，登場抽1張；主要階段休息此舞台，若我方咚!!不多於對手，使我方1張《草帽一行人》角色至下個對手回合結束前費用+2。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -327,6 +342,7 @@
       "草帽一行人"
     ],
     "effect": "若領袖為多色且對手至少5張咚!!，此卡獲得速攻；每回合一次攻擊時可將2張活動咚!!放回咚!!牌組，使此卡轉為活動並將我方生命頂卡加入手牌。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -348,6 +364,7 @@
       "草帽一行人"
     ],
     "effect": "若領袖為多色且對手至少5張咚!!，此卡獲得速攻；每回合一次攻擊時可將2張活動咚!!放回咚!!牌組，使此卡轉為活動並將我方生命頂卡加入手牌。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -369,6 +386,7 @@
       "草帽一行人"
     ],
     "effect": "若領袖為多色且對手至少5張咚!!，此卡獲得速攻；每回合一次攻擊時可將2張活動咚!!放回咚!!牌組，使此卡轉為活動並將我方生命頂卡加入手牌。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -389,6 +407,7 @@
       "草帽一行人"
     ],
     "effect": "每回合一次可將生命頂卡加入手牌；若我方咚!!為0張或至少3張，追加1張活動咚!!。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -410,6 +429,7 @@
       "FILM"
     ],
     "effect": "攻擊時可棄1張《FILM》手牌，使對手1張角色本回合-2000，之後追加1張休息咚!!。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -432,6 +452,7 @@
       "杰爾馬66"
     ],
     "effect": "我方回合每回合一次，我方咚!!返回咚!!牌組時抽1張。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -452,6 +473,7 @@
       "弗克西海賊團"
     ],
     "effect": "攻擊時支付咚!!-3；若我方至少3張《弗克西海賊團》角色，使對手領袖及最多1張休息角色下個重整階段不能活動。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -473,6 +495,7 @@
       "百獸海賊團"
     ],
     "effect": "每回合一次支付咚!!-2，若手牌不多於5張可抽1張，或使對手1張角色本回合費用-2。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   },
   {
@@ -494,6 +517,7 @@
       "BIG MOM海賊團"
     ],
     "effect": "攻擊時可將我方生命頂2張翻為正面，追加1張休息咚!!。",
+    "trigger": null,
     "source": "Anime 25th collection【EB-02】"
   }
 ]

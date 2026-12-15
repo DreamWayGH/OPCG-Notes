@@ -17,6 +17,7 @@
       "和之國"
     ],
     "effect": "主要階段可將此卡轉為休息，使對手1張費用3以下《動物》或《SMILE》角色，或1張咚!!轉為休息。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -37,6 +38,7 @@
       "純毛族"
     ],
     "effect": "登場回合每回合一次，可KO對手1張休息且費用5以下角色；之後可從手牌登場1張「佐烏」。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -57,6 +59,7 @@
       "純毛族"
     ],
     "effect": "登場回合每回合一次，可KO對手1張休息且費用5以下角色；之後可從手牌登場1張「佐烏」。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -78,6 +81,7 @@
       "西摩志基村"
     ],
     "effect": "主要階段可將此卡轉為休息，將最多2張休息咚!!附加到我方斬屬性領袖。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -99,6 +103,7 @@
       "魚人島"
     ],
     "effect": "主要階段可將此卡轉為休息，將1張休息咚!!附加到我方《魚人族》或《人魚族》領袖／角色，之後使對手1張費用2以下角色休息。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -120,6 +125,7 @@
       "光月家"
     ],
     "effect": "若領袖是光月御田，登場抽1張；主要階段可將此卡送入廢棄區，將1張休息咚!!附加到我方《和之國》領袖。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -141,6 +147,7 @@
       "波妮海賊團"
     ],
     "effect": "若領袖有《超新星》特徵，登場時可將我方1張咚!!轉為活動；之後使對手1張費用8以下角色直到下一個對手回合結束前不能休息。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -161,6 +168,7 @@
       "海軍"
     ],
     "effect": "對手回合中不會被對手效果KO，並具有防禦能力；我方回合結束時可休息1張咚!!並棄1張手牌，將此卡轉為活動。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -181,6 +189,7 @@
       "海軍"
     ],
     "effect": "對手回合中不會被對手效果KO，並具有防禦能力；我方回合結束時可休息1張咚!!並棄1張手牌，將此卡轉為活動。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -201,6 +210,7 @@
       "純毛族"
     ],
     "effect": "具有防禦能力。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -221,6 +231,7 @@
       "FILM"
     ],
     "effect": "反擊時我方1張領袖或角色永久+2000；若場上有至少2張《FILM》角色，該卡再永久+2000。",
+    "trigger": "【觸發器】將最多1張自己的角色卡置為活動狀態。",
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -241,6 +252,7 @@
       "FILM"
     ],
     "effect": "每回合一次，我方咚!!可轉為活動，之後使對手1張費用4以下角色或咚!!休息；我方回合結束時可休息1張咚!!，將我方1張《FILM》角色轉為活動。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -261,6 +273,7 @@
       "FILM"
     ],
     "effect": "每回合一次，我方咚!!可轉為活動，之後使對手1張費用4以下角色或咚!!休息；我方回合結束時可休息1張咚!!，將我方1張《FILM》角色轉為活動。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -281,6 +294,7 @@
       "FILM"
     ],
     "effect": "每回合一次，我方咚!!可轉為活動，之後使對手1張費用4以下角色或咚!!休息；我方回合結束時可休息1張咚!!，將我方1張《FILM》角色轉為活動。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   },
   {
@@ -301,6 +315,7 @@
       "海軍"
     ],
     "effect": "對手回合中不會被對手效果KO，並具有防禦能力；我方回合結束時可休息1張咚!!並棄1張手牌，將此卡轉為活動。",
+    "trigger": null,
     "source": "ONE PIECE Heroines Edition【EB-03】"
   }
 ]
