@@ -1,0 +1,217 @@
+[
+  {
+    "card_id": "OP01-016",
+    "variant_id": "OP01-016_p3",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "1",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【登場時】查看牌組頂5張，將最多1張「娜美」以外的《草帽一行人》卡加入手牌，其餘放到牌組底。",
+    "trigger": null,
+    "source": "三船長集結【ST-10】"
+  },
+  {
+    "card_id": "OP01-025",
+    "variant_id": "OP01-025_p2",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "1",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【速攻】",
+    "trigger": null,
+    "source": "三船長集結【ST-10】"
+  },
+  {
+    "card_id": "ST10-001",
+    "variant_id": "ST10-001",
+    "name": "托拉法爾加・羅",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "哈特海賊團"
+    ],
+    "effect": "【啟動主要】【每回合1次】咚‼-3：將最多1張對手力量3000以下的角色卡放回牌組底，並從手牌登場最多1張費用4以下的角色卡。",
+    "trigger": null,
+    "source": "三船長集結【ST-10】"
+  },
+  {
+    "card_id": "ST10-002",
+    "variant_id": "ST10-002",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "3",
+    "cost": null,
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【啟動主要】【每回合1次】若自己場上沒有咚‼，或有8張以上咚‼，從咚‼牌組追加最多1張活動咚‼。",
+    "trigger": null,
+    "source": "三船長集結【ST-10】"
+  },
+  {
+    "card_id": "ST10-003",
+    "variant_id": "ST10-003",
+    "name": "尤斯塔斯・基德",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "基德海賊團"
+    ],
+    "effect": "【我方回合中】若自己生命有4張以上，這張領航卡力量-1000。【攻擊時】咚‼-1：這張領航卡本回合力量+2000。",
+    "trigger": null,
+    "source": "三船長集結【ST-10】"
+  },
+  {
+    "card_id": "ST10-004",
+    "variant_id": "ST10-004",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【登場時】若對手場上有力量5000以上的角色，這張角色卡本回合獲得【速攻】。",
+    "trigger": null,
+    "source": "三船長集結【ST-10】"
+  },
+  {
+    "card_id": "ST10-005",
+    "variant_id": "ST10-005",
+    "name": "吉貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "草帽一行人"
+    ],
+    "effect": "【咚‼×1】【攻擊時】最多1張對手角色本回合力量-2000。",
+    "trigger": null,
+    "source": "三船長集結【ST-10】"
+  },
+  {
+    "card_id": "ST10-006",
+    "variant_id": "ST10-006",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "11000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【速攻】【每回合1次】對手發動【防禦】時，可KO最多1張對手力量8000以下的角色。",
+    "trigger": null,
+    "source": "三船長集結【ST-10】"
+  },
+  {
+    "card_id": "ST10-015",
+    "variant_id": "ST10-015",
+    "name": "橡膠巨人突掌",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【反擊】最多1張自己的領航卡或角色本次戰鬥力量+2000，並KO最多1張對手力量2000以下的角色。",
+    "trigger": null,
+    "source": "三船長集結【ST-10】"
+  },
+  {
+    "card_id": "ST10-016",
+    "variant_id": "ST10-016",
+    "name": "橡膠猿王槍亂打",
+    "category": "EVENT",
+    "life": null,
+    "cost": "5",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【主要】KO最多1張對手力量7000以下的角色。",
+    "trigger": "【觸發器】自己的領航卡直到下一個我方回合開始前力量+1000。",
+    "source": "三船長集結【ST-10】"
+  }
+]

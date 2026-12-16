@@ -16,11 +16,13 @@
 ## 對戰組合攻略
 
 - [藍洛克斯 vs 薩波（OP13-004）](./對戰組合/藍洛克斯-OP13-004-紅黑薩波.md)
+- [藍洛克斯 vs 紅紫魯夫（ST10-002）](./對戰組合/藍洛克斯-ST10-002-紅紫魯夫.md)
 - [藍洛克斯 vs 紫海道（OP17-058）](./對戰組合/藍洛克斯-OP17-058-紫海道.md)
 - [藍洛克斯 vs 黃莉莉（OP17-099）](./對戰組合/藍洛克斯-OP17-099-黃莉莉.md)
 - [藍洛克斯 vs 藍洛克斯（OP17-039 鏡像）](./對戰組合/藍洛克斯-OP17-039-藍洛克斯.md)
 - [藍洛克斯 vs 黑紫軍子（OP18-060）](./對戰組合/藍洛克斯-OP18-060-黑紫軍子.md)
 - [藍洛克斯 vs 綠魯夫（OP18-022）](./對戰組合/藍洛克斯-OP18-022-綠魯夫.md)
+- [藍洛克斯 vs 綠紫佛朗基（OP18-021）](./對戰組合/藍洛克斯-OP18-021-綠紫佛朗基.md)
 - [藍洛克斯 vs 綠黃羅賓（EB05-010）](./對戰組合/藍洛克斯-EB05-010-綠黃羅賓.md)
 
 ## 卡牌資料
@@ -35,6 +37,7 @@
 - [OP-11 神速之拳](./Cards/OP/OP11/cards.json) · [顏色分類](./Cards/OP/OP11/)
 - [OP-10 王族血脈](./Cards/OP/OP10/cards.json) · [顏色分類](./Cards/OP/OP10/)
 - [OP-09 新世界的皇帝](./Cards/OP/OP09/cards.json) · [顏色分類](./Cards/OP/OP09/)
+- [OP-06 雙壁的霸者](./Cards/OP/OP06/cards.json) · [顏色分類](./Cards/OP/OP06/) · [官方繁體中文卡表](https://asia-tc.onepiece-cardgame.com/cardlist/?series=554106)
 
 全包資料保留卡片版本；顏色資料位於各系列資料夾，雙色卡會列入兩色。
 
@@ -50,6 +53,8 @@ EB 資料包含簡短效果摘要及官方卡表查詢連結；摘要不取代�
 
 ### ST 系列
 
+- [ST-31 紅 蒙其・D・魯夫](./Cards/ST/ST31/cards.json) · [顏色分類](./Cards/ST/ST31/) · [官方繁體中文卡表](https://asia-tc.onepiece-cardgame.com/cardlist/?series=554031)
+- [ST-10「三船長」集結](./Cards/ST/ST10/cards.json) · [顏色分類](./Cards/ST/ST10/) · [官方繁體中文卡表](https://asia-tc.onepiece-cardgame.com/cardlist/?series=554010)
 - [ST-25 藍 巴其](./Cards/ST/ST25/cards.json) · [顏色分類](./Cards/ST/ST25/)
 
 ST 卡表依官方起始牌組系列收錄；再錄卡保留原始卡號並以不同版本代號區分。

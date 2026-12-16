@@ -1,0 +1,674 @@
+[
+  {
+    "card_id": "OP06-020",
+    "variant_id": "OP06-020",
+    "name": "荷帝・瓊斯",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "新魚人海賊團"
+    ],
+    "effect": "主要階段可休息領袖，使對手1名費用3以下角色或咚休息；之後本回合不能以己方效果拿取生命卡。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-020",
+    "variant_id": "OP06-020_p1",
+    "name": "荷帝・瓊斯",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "新魚人海賊團"
+    ],
+    "effect": "主要階段可休息領袖，使對手1名費用3以下角色或咚休息；之後本回合不能以己方效果拿取生命卡。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-021",
+    "variant_id": "OP06-021",
+    "name": "培羅娜",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "主要階段每回合一次，選擇休息對手1名費用4以下角色，或使對手1名角色本回合費用-1。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-021",
+    "variant_id": "OP06-021_p1",
+    "name": "培羅娜",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "主要階段每回合一次，選擇休息對手1名費用4以下角色，或使對手1名角色本回合費用-1。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-022",
+    "variant_id": "OP06-022",
+    "name": "大和",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "和之國"
+    ],
+    "effect": "具雙重攻擊；對手生命3張以下時，主要階段每回合一次可將最多2張休息咚附加到己方1名角色。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-022",
+    "variant_id": "OP06-022_p1",
+    "name": "大和",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "和之國"
+    ],
+    "effect": "具雙重攻擊；對手生命3張以下時，主要階段每回合一次可將最多2張休息咚附加到己方1名角色。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-023",
+    "variant_id": "OP06-023",
+    "name": "惡龍",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "東方藍",
+      "惡龍海賊團"
+    ],
+    "effect": "登場時可棄1張手牌，使對手1名休息領袖在下個對手回合結束前不能攻擊。",
+    "trigger": "休息對手1名費用4以下角色。",
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-024",
+    "variant_id": "OP06-024",
+    "name": "伊卡洛斯・穆希",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "新魚人海賊團"
+    ],
+    "effect": "若領袖為新魚人海賊團，登場時可從手牌登場1名費用4以下魚人角色，並拿取己方生命頂卡。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-025",
+    "variant_id": "OP06-025",
+    "name": "海咪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "人魚族"
+    ],
+    "effect": "登場查看牌組頂4張，將1張非海咪的魚人族或人魚族卡加入手牌，其餘放牌組底。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-025",
+    "variant_id": "OP06-025_p1",
+    "name": "海咪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "人魚族"
+    ],
+    "effect": "登場查看牌組頂4張，將1張非海咪的魚人族或人魚族卡加入手牌，其餘放牌組底。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-026",
+    "variant_id": "OP06-026",
+    "name": "耕四郎",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "西摩志基村"
+    ],
+    "effect": "登場時重置1名費用4以下斬屬性角色；本回合己方不能攻擊領袖。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-027",
+    "variant_id": "OP06-027",
+    "name": "甲羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "甲羅海賊團"
+    ],
+    "effect": "被KO時休息對手1名費用3以下角色。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-028",
+    "variant_id": "OP06-028",
+    "name": "傑歐",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "新魚人海賊團"
+    ],
+    "effect": "咚‼×1攻擊時，若領袖為新魚人海賊團，可重置1張咚並本身+1000，之後拿取己方生命頂卡。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-029",
+    "variant_id": "OP06-029",
+    "name": "達摩",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "新魚人海賊團"
+    ],
+    "effect": "咚‼×1攻擊時每回合一次，若領袖為新魚人海賊團，重置本身並+1000，之後拿取己方生命頂卡。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-030",
+    "variant_id": "OP06-030",
+    "name": "托斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "新魚人海賊團"
+    ],
+    "effect": "攻擊時若領袖為新魚人海賊團，本身至下個我方回合開始不會在對戰中被KO並+2000，之後拿取己方生命頂卡。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-031",
+    "variant_id": "OP06-031",
+    "name": "小八",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "原惡龍海賊團"
+    ],
+    "effect": "無效果。",
+    "trigger": "從手牌登場1名費用3以下魚人族或人魚族角色。",
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-032",
+    "variant_id": "OP06-032",
+    "name": "哈莫特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "射",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "新魚人海賊團"
+    ],
+    "effect": "具防禦。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-033",
+    "variant_id": "OP06-033",
+    "name": "班塔・戴肯九世",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "射",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "飛行海賊團"
+    ],
+    "effect": "登場時可棄1張魚人族手牌，或將手牌／場上的方舟諾亞放入廢棄區，KO對手1名休息角色。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-034",
+    "variant_id": "OP06-034",
+    "name": "藍藏",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "魚人族"
+    ],
+    "effect": "主要階段每回合一次，休息對手1名費用4以下角色，本身本回合+1000，之後拿取己方生命頂卡。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-035",
+    "variant_id": "OP06-035",
+    "name": "荷帝・瓊斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "新魚人海賊團"
+    ],
+    "effect": "具速攻；登場時休息合計最多2張對手角色或咚，之後拿取己方生命頂卡。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-035",
+    "variant_id": "OP06-035_p1",
+    "name": "荷帝・瓊斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "新魚人海賊團"
+    ],
+    "effect": "具速攻；登場時休息合計最多2張對手角色或咚，之後拿取己方生命頂卡。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-036",
+    "variant_id": "OP06-036",
+    "name": "龍馬",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "和之國",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "登場時或被KO時，KO對手1名休息且費用4以下角色。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-037",
+    "variant_id": "OP06-037",
+    "name": "海神",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "飛行海賊團"
+    ],
+    "effect": "無效果。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-038",
+    "variant_id": "OP06-038",
+    "name": "一大・三千・大千世界",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "草帽一行人",
+      "多雷斯羅薩"
+    ],
+    "effect": "反擊時己方1名領袖或角色本場+2000；若己方休息卡達8張，再額外+2000。",
+    "trigger": "KO對手1名休息且費用3以下角色。",
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-039",
+    "variant_id": "OP06-039",
+    "name": "你連讓我消磨時間的資格都沒有！",
+    "category": "EVENT",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "主要時選擇休息對手1名費用6以下角色，或KO休息且費用6以下角色。",
+    "trigger": "發動這張卡的主要效果。",
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-040",
+    "variant_id": "OP06-040",
+    "name": "矢武鮫",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "新魚人海賊団"
+    ],
+    "effect": "主要時KO對手最多2名休息且費用3以下角色。",
+    "trigger": "發動這張卡的主要效果。",
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-041",
+    "variant_id": "OP06-041",
+    "name": "方舟諾亞",
+    "category": "STAGE",
+    "life": null,
+    "cost": "6",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "魚人島"
+    ],
+    "effect": "登場時使對手所有角色休息。",
+    "trigger": "使方舟諾亞登場。",
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-118",
+    "variant_id": "OP06-118",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "攻擊時每回合一次支付1咚重置本身；主要階段每回合一次支付2咚也可重置本身。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-118",
+    "variant_id": "OP06-118_p1",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "攻擊時每回合一次支付1咚重置本身；主要階段每回合一次支付2咚也可重置本身。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-118",
+    "variant_id": "OP06-118_p2",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "攻擊時每回合一次支付1咚重置本身；主要階段每回合一次支付2咚也可重置本身。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP04-024",
+    "variant_id": "OP04-024_p2",
+    "name": "砂糖",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "1",
+    "features": [
+      "唐吉訶德海賊團"
+    ],
+    "effect": "對手回合中，若領袖為唐吉訶德海賊團且對手角色登場，可休息對手1名角色並休息自身；登場時另可休息1名費用4以下角色。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  }
+]

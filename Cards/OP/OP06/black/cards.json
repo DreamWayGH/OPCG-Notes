@@ -1,0 +1,557 @@
+[
+  {
+    "card_id": "OP06-021",
+    "variant_id": "OP06-021",
+    "name": "培羅娜",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "主要階段每回合一次，選擇休息對手1名費用4以下角色，或使對手1名角色本回合費用-1。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-021",
+    "variant_id": "OP06-021_p1",
+    "name": "培羅娜",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠",
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "主要階段每回合一次，選擇休息對手1名費用4以下角色，或使對手1名角色本回合費用-1。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-080",
+    "variant_id": "OP06-080",
+    "name": "月光・摩利亞",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "攻擊時可支付2咚並棄1張手牌，將牌組頂2張放入廢棄區，再從廢棄區登場1名費用4以下恐怖三桅帆船海賊團角色。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-080",
+    "variant_id": "OP06-080_p1",
+    "name": "月光・摩利亞",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "攻擊時可支付2咚並棄1張手牌，將牌組頂2張放入廢棄區，再從廢棄區登場1名費用4以下恐怖三桅帆船海賊團角色。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-081",
+    "variant_id": "OP06-081",
+    "name": "阿布薩羅姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "射",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "登場時可將廢棄區2張卡放回牌組底，KO對手1名費用2以下角色。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-081",
+    "variant_id": "OP06-081_p1",
+    "name": "阿布薩羅姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "射",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "登場時可將廢棄區2張卡放回牌組底，KO對手1名費用2以下角色。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-082",
+    "variant_id": "OP06-082",
+    "name": "狗企鵝",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "登場或被KO時，若領袖為恐怖三桅帆船海賊團，抽2張再棄2張。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-083",
+    "variant_id": "OP06-083",
+    "name": "歐斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "巨人族",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "本角色不能攻擊；主要階段可KO己方1名恐怖三桅帆船海賊團角色，使本角色本回合效果無效。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-084",
+    "variant_id": "OP06-084",
+    "name": "風之治五郎",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "被KO時使己方1名領袖或角色本回合+1000。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-085",
+    "variant_id": "OP06-085",
+    "name": "庫馬希",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "咚‼×2且己方回合中，每有5張廢棄區卡，本身+1000。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-086",
+    "variant_id": "OP06-086",
+    "name": "月光・摩利亞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "登場時可從廢棄區選1名費用4以下及1名費用2以下角色；其中1名正常登場，其餘休息登場。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-086",
+    "variant_id": "OP06-086_p1",
+    "name": "月光・摩利亞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "登場時可從廢棄區選1名費用4以下及1名費用2以下角色；其中1名正常登場，其餘休息登場。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-087",
+    "variant_id": "OP06-087",
+    "name": "塞伯拉斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "具防禦。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-088",
+    "variant_id": "OP06-088",
+    "name": "雜菜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "多雷斯羅薩",
+      "八寶水軍"
+    ],
+    "effect": "若領袖為多雷斯羅薩且處於活動狀態，本身+2000。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-089",
+    "variant_id": "OP06-089",
+    "name": "塔拉拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "登場或被KO時，將牌組頂3張放入廢棄區。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-090",
+    "variant_id": "OP06-090",
+    "name": "赫古巴庫醫生",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "登場時可將廢棄區2張卡放回牌組底，回收1張非赫古巴庫醫生的恐怖三桅帆船海賊團卡。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-091",
+    "variant_id": "OP06-091",
+    "name": "維多莉亞・辛朵莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "登場時若領袖為恐怖三桅帆船海賊團，將牌組頂5張放入廢棄區。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-092",
+    "variant_id": "OP06-092",
+    "name": "布魯克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "原倫巴海賊團"
+    ],
+    "effect": "登場時選擇將對手1名費用4以下角色放入廢棄區，或將對手廢棄區3張卡放回牌組底。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-093",
+    "variant_id": "OP06-093",
+    "name": "培羅娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "登場時若對手手牌至少5張，選擇使對手棄1張手牌或令其1名角色本回合費用-3。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-093",
+    "variant_id": "OP06-093_p1",
+    "name": "培羅娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "登場時若對手手牌至少5張，選擇使對手棄1張手牌或令其1名角色本回合費用-3。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-094",
+    "variant_id": "OP06-094",
+    "name": "羅拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "無效果。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-095",
+    "variant_id": "OP06-095",
+    "name": "影子集合地",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "主要或反擊時使己方領袖本回合+1000；可KO任意數量己方費用2以下恐怖三桅帆船海賊團角色，每KO1張再+1000。",
+    "trigger": "抽2張，再棄1張手牌。",
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-096",
+    "variant_id": "OP06-096",
+    "name": "什麼事…都沒發生過！",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "反擊時可拿取己方生命頂卡，使己方所有費用7以下角色本回合不會在對戰中被KO。",
+    "trigger": "發動這張卡的反擊效果。",
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-097",
+    "variant_id": "OP06-097",
+    "name": "悲觀鬼魂",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "主要時使對手棄1張手牌。",
+    "trigger": "發動這張卡的主要效果。",
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-098",
+    "variant_id": "OP06-098",
+    "name": "恐怖三桅帆船",
+    "category": "STAGE",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "主要階段支付1咚並休息此舞台；若領袖為恐怖三桅帆船海賊團，休息登場廢棄區1名費用2以下同特徵角色。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP05-091",
+    "variant_id": "OP05-091_p2",
+    "name": "蕾貝卡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "多雷斯羅薩"
+    ],
+    "effect": "具防禦；登場時回收廢棄區1張費用3至7的黑色角色（非蕾貝卡），再從手牌休息登場1張費用3以下黑色角色。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  }
+]

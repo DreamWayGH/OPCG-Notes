@@ -1,0 +1,325 @@
+[
+  {
+    "card_id": "OP01-016",
+    "variant_id": "OP01-016_p8",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "X",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【登場時】查看牌組頂5張，將最多1張「娜美」以外的《草帽一行人》卡加入手牌，其餘放到牌組底。",
+    "trigger": null,
+    "source": "起始牌組 紅 蒙其・D・魯夫【ST-31】"
+  },
+  {
+    "card_id": "OP04-016",
+    "variant_id": "OP04-016_p3",
+    "name": "違反禮儀之踢",
+    "category": "EVENT",
+    "life": null,
+    "cost": "-",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "阿拉巴斯坦王國",
+      "草帽一行人"
+    ],
+    "effect": "【反擊】可以廢棄1張手牌：自己的領航卡或角色卡本次戰鬥力量+3000。",
+    "trigger": "【觸發器】對手最多1張領航卡或角色卡本回合力量-3000。",
+    "source": "起始牌組 紅 蒙其・D・魯夫【ST-31】"
+  },
+  {
+    "card_id": "OP11-003",
+    "variant_id": "OP11-003_r1",
+    "name": "騙人布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "起始牌組 紅 蒙其・D・魯夫【ST-31】"
+  },
+  {
+    "card_id": "OP11-009",
+    "variant_id": "OP11-009_r1",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【咚‼×2】【攻擊時】對手最多1張角色卡直到下一個對手回合結束前力量-2000。",
+    "trigger": null,
+    "source": "起始牌組 紅 蒙其・D・魯夫【ST-31】"
+  },
+  {
+    "card_id": "OP11-012",
+    "variant_id": "OP11-012_r1",
+    "name": "佛朗基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【我方回合中】【每回合1次】對手發動事件卡時，自己的角色卡全數本回合力量+2000。",
+    "trigger": null,
+    "source": "起始牌組 紅 蒙其・D・魯夫【ST-31】"
+  },
+  {
+    "card_id": "OP13-021",
+    "variant_id": "OP13-021_r1",
+    "name": "橡膠槍亂打",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "4",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【主要】將最多1張休息咚‼附加在自己的「蒙其・D・魯夫」上，之後對手最多1張角色卡本回合力量-2000。",
+    "trigger": "【觸發器】對手最多1張角色卡本回合力量-2000。",
+    "source": "起始牌組 紅 蒙其・D・魯夫【ST-31】"
+  },
+  {
+    "card_id": "OP14-015",
+    "variant_id": "OP14-015_r1",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "4",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【速攻】【攻擊時】對手最多1張角色卡本回合力量-1000。",
+    "trigger": null,
+    "source": "起始牌組 紅 蒙其・D・魯夫【ST-31】"
+  },
+  {
+    "card_id": "P-101",
+    "variant_id": "P-101_r1",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "4",
+    "features": [
+      "動物",
+      "草帽一行人"
+    ],
+    "effect": "【防禦】【登場時】將最多1張休息咚‼附加在自己的領航卡上。",
+    "trigger": null,
+    "source": "起始牌組 紅 蒙其・D・魯夫【ST-31】"
+  },
+  {
+    "card_id": "ST21-001",
+    "variant_id": "ST21-001_r1",
+    "name": "蒙其・D・魯夫",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "【咚‼×1】【啟動主要】【每回合1次】將最多2張休息咚‼附加在1張自己的角色卡上。",
+    "trigger": null,
+    "source": "起始牌組 紅 蒙其・D・魯夫【ST-31】"
+  },
+  {
+    "card_id": "ST23-004",
+    "variant_id": "ST23-004_r1",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "3",
+    "features": [
+      "FILM",
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "【啟動主要】可休息1張自己的咚‼及這張角色：對手最多1張角色卡本回合力量-1000。",
+    "trigger": null,
+    "source": "起始牌組 紅 蒙其・D・魯夫【ST-31】"
+  },
+  {
+    "card_id": "ST31-001",
+    "variant_id": "ST31-001",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【咚‼×2】獲得【速攻】。【登場時】抽1張卡，並從手牌登場最多1張除「香吉士」外費用5以下的《草帽一行人》角色。",
+    "trigger": null,
+    "source": "起始牌組 紅 蒙其・D・魯夫【ST-31】"
+  },
+  {
+    "card_id": "ST31-002",
+    "variant_id": "ST31-002",
+    "name": "吉貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "魚人族",
+      "草帽一行人"
+    ],
+    "effect": "【防禦】【登場時】抽1張卡，並從手牌登場最多1張費用1的《草帽一行人》卡。",
+    "trigger": null,
+    "source": "起始牌組 紅 蒙其・D・魯夫【ST-31】"
+  },
+  {
+    "card_id": "ST31-003",
+    "variant_id": "ST31-003",
+    "name": "布魯克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【對方回合中】若自己已附加3張以上咚‼，獲得【防禦】並且力量+3000。",
+    "trigger": null,
+    "source": "起始牌組 紅 蒙其・D・魯夫【ST-31】"
+  },
+  {
+    "card_id": "ST31-004",
+    "variant_id": "ST31-004",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "四皇",
+      "草帽一行人"
+    ],
+    "effect": "自己附加3張以上咚‼時獲得【速攻】。【登場時】自己每有1張《草帽一行人》卡，可使對手最多1張角色本回合力量-1000。",
+    "trigger": null,
+    "source": "起始牌組 紅 蒙其・D・魯夫【ST-31】"
+  },
+  {
+    "card_id": "ST31-005",
+    "variant_id": "ST31-005",
+    "name": "千陽號",
+    "category": "STAGE",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "【登場時】查看牌組頂5張，將最多1張《草帽一行人》卡加入手牌，其餘放到牌組底。【啟動主要】可休息這張舞台：將最多1張休息咚‼附加在自己的「蒙其・D・魯夫」上。",
+    "trigger": null,
+    "source": "起始牌組 紅 蒙其・D・魯夫【ST-31】"
+  }
+]

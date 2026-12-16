@@ -1,0 +1,618 @@
+[
+  {
+    "card_id": "OP06-001",
+    "variant_id": "OP06-001",
+    "name": "美音",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "FILM"
+    ],
+    "effect": "攻擊時可棄1張FILM手牌，使對手1名角色本回合-2000；之後追加1張休息咚。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-001",
+    "variant_id": "OP06-001_p1",
+    "name": "美音",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "FILM"
+    ],
+    "effect": "攻擊時可棄1張FILM手牌，使對手1名角色本回合-2000；之後追加1張休息咚。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-042",
+    "variant_id": "OP06-042",
+    "name": "賓什莫克・麗珠",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "己方回合每回合一次，己方咚被放回咚牌組時抽1張。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-042",
+    "variant_id": "OP06-042_p1",
+    "name": "賓什莫克・麗珠",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "己方回合每回合一次，己方咚被放回咚牌組時抽1張。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-060",
+    "variant_id": "OP06-060",
+    "name": "賓什莫克・伊吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "主要階段可支付咚‼-1並將本角色放入廢棄區；若領袖為杰爾馬66，從手牌或廢棄區登場1名費用7伊吉士。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-061",
+    "variant_id": "OP06-061",
+    "name": "賓什莫克・伊吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "登場時若己方咚不多於對手，使對手1名角色本回合-2000；本身獲得速攻。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-061",
+    "variant_id": "OP06-061_p1",
+    "name": "賓什莫克・伊吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "登場時若己方咚不多於對手，使對手1名角色本回合-2000；本身獲得速攻。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-062",
+    "variant_id": "OP06-062",
+    "name": "賓什莫克・賈吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "登場時支付咚‼-1並棄2張手牌，從廢棄區登場最多4張不同名、力量4000以下的杰爾馬66卡；主要階段每回合一次咚‼-1使對手1張咚休息。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-062",
+    "variant_id": "OP06-062_p1",
+    "name": "賓什莫克・賈吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "登場時支付咚‼-1並棄2張手牌，從廢棄區登場最多4張不同名、力量4000以下的杰爾馬66卡；主要階段每回合一次咚‼-1使對手1張咚休息。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-063",
+    "variant_id": "OP06-063",
+    "name": "賓什莫克・索菈",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬王國"
+    ],
+    "effect": "登場時可棄1張手牌；若己方咚不多於對手，回收廢棄區1名力量4000以下的賓什莫克家角色。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-064",
+    "variant_id": "OP06-064",
+    "name": "賓什莫克・尼吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "主要階段可支付咚‼-1並將本角色放入廢棄區；若領袖為杰爾馬66，從手牌或廢棄區登場1名費用5尼吉士。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-065",
+    "variant_id": "OP06-065",
+    "name": "賓什莫克・尼吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "登場時若己方咚不多於對手，選擇KO對手1名費用2以下角色，或將1名費用4以下角色放回手牌。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-066",
+    "variant_id": "OP06-066",
+    "name": "賓什莫克・約吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "主要階段可支付咚‼-1並將本角色放入廢棄區；若領袖為杰爾馬66，從手牌或廢棄區登場1名費用4約吉士。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-067",
+    "variant_id": "OP06-067",
+    "name": "賓什莫克・約吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "若己方咚不多於對手，本身+1000並獲得防禦。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-068",
+    "variant_id": "OP06-068",
+    "name": "賓什莫克・麗珠",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "主要階段可支付咚‼-1並將本角色放入廢棄區；若領袖為杰爾馬66，從手牌或廢棄區登場1名費用4麗珠。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-069",
+    "variant_id": "OP06-069",
+    "name": "賓什莫克・麗珠",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "登場時若己方咚不多於對手且手牌5張以下，抽2張。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-069",
+    "variant_id": "OP06-069_p1",
+    "name": "賓什莫克・麗珠",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "登場時若己方咚不多於對手且手牌5張以下，抽2張。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-070",
+    "variant_id": "OP06-070",
+    "name": "艾拉德哥",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "FILM",
+      "艾拉德哥海賊團"
+    ],
+    "effect": "無效果。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-071",
+    "variant_id": "OP06-071",
+    "name": "基爾德・泰佐羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "FILM",
+      "GRAN TESORO"
+    ],
+    "effect": "登場支付咚‼-1；若領袖有FILM特徵，從廢棄區回收最多2名費用4以下FILM角色。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-072",
+    "variant_id": "OP06-072",
+    "name": "珂婕特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "杰爾馬王國"
+    ],
+    "effect": "若領袖為杰爾馬66且己方咚比對手少至少2張，獲得防禦。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-073",
+    "variant_id": "OP06-073",
+    "name": "獅鬼",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "FILM",
+      "金獅子海賊團"
+    ],
+    "effect": "具防禦；登場時若己方咚達8張，抽1張再棄1張。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-074",
+    "variant_id": "OP06-074",
+    "name": "捷風",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "FILM",
+      "海軍"
+    ],
+    "effect": "登場支付咚‼-1，使對手1名角色本回合效果無效；若其力量5000以下則KO。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-075",
+    "variant_id": "OP06-075",
+    "name": "巴特拉伯爵",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "FILM",
+      "王冠島"
+    ],
+    "effect": "登場支付咚‼-1，使對手最多2名費用2以下角色休息。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-076",
+    "variant_id": "OP06-076",
+    "name": "砍人鐮藏",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "超新星",
+      "基德海賊團",
+      "SMILE"
+    ],
+    "effect": "己方回合每回合一次，己方咚被放回咚牌組時KO對手1名費用2以下角色。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-077",
+    "variant_id": "OP06-077",
+    "name": "混色潰擊",
+    "category": "EVENT",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "主要時若己方咚不多於對手，將對手1名費用5以下角色放回牌組底。",
+    "trigger": "將對手1名費用4以下角色放回牌組底。",
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-078",
+    "variant_id": "OP06-078",
+    "name": "杰爾馬66",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "主要時查看牌組頂5張，將1張含杰爾馬特徵的卡加入手牌，其餘放牌組底。",
+    "trigger": "抽1張卡。",
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-079",
+    "variant_id": "OP06-079",
+    "name": "杰爾馬王國",
+    "category": "STAGE",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "杰爾馬王國"
+    ],
+    "effect": "主要階段可棄1張手牌並休息此舞台，查看牌組頂3張，將1張含杰爾馬特徵的卡加入手牌，其餘放牌組底。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP04-064",
+    "variant_id": "OP04-064_p2",
+    "name": "Miss All星期天",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "1",
+    "features": [
+      "B・W"
+    ],
+    "effect": "登場時追加1張休息咚；若場上咚達6張，再抽1張。",
+    "trigger": "支付咚-2使這張角色登場。",
+    "source": "雙壁的霸者【OP-06】"
+  }
+]

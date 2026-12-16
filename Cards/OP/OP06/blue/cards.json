@@ -1,0 +1,512 @@
+[
+  {
+    "card_id": "OP06-042",
+    "variant_id": "OP06-042",
+    "name": "賓什莫克・麗珠",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "己方回合每回合一次，己方咚被放回咚牌組時抽1張。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-042",
+    "variant_id": "OP06-042_p1",
+    "name": "賓什莫克・麗珠",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "賓什莫克家",
+      "杰爾馬66"
+    ],
+    "effect": "己方回合每回合一次，己方咚被放回咚牌組時抽1張。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-043",
+    "variant_id": "OP06-043",
+    "name": "荒卷",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "海軍"
+    ],
+    "effect": "具防禦；主要階段每回合一次，可棄1張手牌並將1名費用2以下角色放回牌組底，使本身本回合+3000。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-043",
+    "variant_id": "OP06-043_p1",
+    "name": "荒卷",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "海軍"
+    ],
+    "effect": "具防禦；主要階段每回合一次，可棄1張手牌並將1名費用2以下角色放回牌組底，使本身本回合+3000。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-044",
+    "variant_id": "OP06-044",
+    "name": "邸園",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "海軍"
+    ],
+    "effect": "己方回合每回合一次，對手發動事件時，使對手將1張手牌放回牌組底。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-045",
+    "variant_id": "OP06-045",
+    "name": "庫山",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "海軍"
+    ],
+    "effect": "登場抽2張，再將2張手牌依任意順序放回牌組底。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-046",
+    "variant_id": "OP06-046",
+    "name": "盃",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "海軍"
+    ],
+    "effect": "登場時將對手1名費用2以下角色放回牌組底。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-047",
+    "variant_id": "OP06-047",
+    "name": "夏洛特・普琳",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "登場時將對手整手牌洗回牌組，再令對手抽5張。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-048",
+    "variant_id": "OP06-048",
+    "name": "哲普",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "東方藍"
+    ],
+    "effect": "己方回合中，對手發動防禦或事件時，若領袖有東方藍特徵，可將牌組頂4張放入廢棄區。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-049",
+    "variant_id": "OP06-049",
+    "name": "戰國",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "海軍"
+    ],
+    "effect": "無效果。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-050",
+    "variant_id": "OP06-050",
+    "name": "達絲琪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "海軍"
+    ],
+    "effect": "登場查看牌組頂5張，將1張非達絲琪的海軍卡加入手牌，其餘放牌組底。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-050",
+    "variant_id": "OP06-050_p1",
+    "name": "達絲琪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "海軍"
+    ],
+    "effect": "登場查看牌組頂5張，將1張非達絲琪的海軍卡加入手牌，其餘放牌組底。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-051",
+    "variant_id": "OP06-051",
+    "name": "阿鶴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "海軍"
+    ],
+    "effect": "登場時可棄2張手牌，使對手將1名角色放回手牌。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-052",
+    "variant_id": "OP06-052",
+    "name": "TOKIO KAKERU",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "海軍"
+    ],
+    "effect": "咚‼×1且手牌4張以下時，本角色在對戰中不會被KO。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-053",
+    "variant_id": "OP06-053",
+    "name": "哈古瓦爾・D・薩烏羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "巨人族",
+      "海軍"
+    ],
+    "effect": "被KO時將對手1名費用2以下角色放回牌組底。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-054",
+    "variant_id": "OP06-054",
+    "name": "波爾薩利諾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "4000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "海軍"
+    ],
+    "effect": "手牌5張以下時獲得防禦。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-055",
+    "variant_id": "OP06-055",
+    "name": "蒙其・D・卡普",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "海軍"
+    ],
+    "effect": "咚‼×2攻擊時，若手牌4張以下，對手本場不能發動防禦。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-056",
+    "variant_id": "OP06-056",
+    "name": "天叢雲劍",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "海軍"
+    ],
+    "effect": "主要時將對手最多1名費用2以下與最多1名費用1以下角色放回牌組底。",
+    "trigger": "發動這張卡的主要效果。",
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-057",
+    "variant_id": "OP06-057",
+    "name": "我絕對不會懷疑女人的眼淚！",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "多雷斯羅薩",
+      "草帽一行人"
+    ],
+    "effect": "主要時己方1名領袖或角色本回合+1000；再公開牌組頂卡，若是費用2角色可登場，並將其餘卡放牌組頂或底。",
+    "trigger": "從手牌登場1名費用2角色。",
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-058",
+    "variant_id": "OP06-058",
+    "name": "重力刀 猛虎",
+    "category": "EVENT",
+    "life": null,
+    "cost": "7",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "海軍"
+    ],
+    "effect": "主要時將對手最多2名費用6以下角色放回牌組底。",
+    "trigger": "將對手1名費用5以下角色放回牌組底。",
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-059",
+    "variant_id": "OP06-059",
+    "name": "乳白毒蛇",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "海軍"
+    ],
+    "effect": "反擊時己方1名領袖或角色本回合+1000並抽1張。",
+    "trigger": "查看牌組頂5張並任意排列放回牌組頂或底。",
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-119",
+    "variant_id": "OP06-119",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時公開牌組頂卡，登場1名非香吉士且費用9以下角色，其餘卡放牌組底。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP06-119",
+    "variant_id": "OP06-119_p1",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時公開牌組頂卡，登場1名非香吉士且費用9以下角色，其餘卡放牌組底。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  },
+  {
+    "card_id": "OP05-051",
+    "variant_id": "OP05-051_p2",
+    "name": "波爾薩利諾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "海軍"
+    ],
+    "effect": "登場時將1名費用4以下角色放回持有者牌組底。",
+    "trigger": null,
+    "source": "雙壁的霸者【OP-06】"
+  }
+]
