@@ -1,0 +1,617 @@
+[
+  {
+    "card_id": "OP08-058",
+    "variant_id": "OP08-058",
+    "name": "夏洛特・普琳",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫",
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "攻擊時：可將2張我方生命值區上面的卡片翻成正面朝上：從咚‼牌組追加至多1張休息狀態的咚",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-058",
+    "variant_id": "OP08-058_p1",
+    "name": "夏洛特・普琳",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫",
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "攻擊時：可將2張我方生命值區上面的卡片翻成正面朝上：從咚‼牌組追加至多1張休息狀態的咚",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-098",
+    "variant_id": "OP08-098",
+    "name": "卡爾葛拉",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "加亞島",
+      "空島",
+      "香朵拉的戰士"
+    ],
+    "effect": "咚‼×1攻擊時：使至多1張我方手牌中費用數值在我方場上的咚卡張數以下、有「香朵拉的戰士」的角色登場；若登場時，將我方生命值區最上面的1張卡片入手",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-098",
+    "variant_id": "OP08-098_p1",
+    "name": "卡爾葛拉",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "加亞島",
+      "空島",
+      "香朵拉的戰士"
+    ],
+    "effect": "咚‼×1攻擊時：使至多1張我方手牌中費用數值在我方場上的咚卡張數以下、有「香朵拉的戰士」的角色登場；若登場時，將我方生命值區最上面的1張卡片入手",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-099",
+    "variant_id": "OP08-099",
+    "name": "卡爾葛拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "加亞島",
+      "空島",
+      "香朵拉的戰士"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-100",
+    "variant_id": "OP08-100",
+    "name": "指南鳥",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "動物",
+      "加亞島",
+      "空島"
+    ],
+    "effect": "登場時：查看我方牌頂7張，使至多1張「神之島」登場；之後，將其餘任意順序置牌底",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-101",
+    "variant_id": "OP08-101",
+    "name": "夏洛特・安潔兒",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "主動：每回合1次可將1張我方生命值區上面的卡片送墓：若我方領航有「BIG MOM海賊團」，這回合結束時，將1張我方牌頂卡加至生命頂",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-102",
+    "variant_id": "OP08-102",
+    "name": "夏洛特・歐佩拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "登場時：可棄1手：KO至多1張對手費用數值在我方生命值卡張數以下的角色",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-103",
+    "variant_id": "OP08-103",
+    "name": "夏洛特・卡斯塔德",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "主動：每回合1次可將1張我方生命值區上面的卡片入手：至多1張我方角色，至對手下回合結束，力量+1000",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-104",
+    "variant_id": "OP08-104",
+    "name": "夏洛特・寶瓦兒",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "-",
+    "trigger": "可棄1手：使本卡登場；之後，抽1張",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-105",
+    "variant_id": "OP08-105",
+    "name": "珠寶・波妮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "蛋頭",
+      "波妮海賊團"
+    ],
+    "effect": "咚‼×1我方回合：每回合1次對手生命值卡離開時，抽2張，並棄1手",
+    "trigger": "抽2張，並棄1手",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-105",
+    "variant_id": "OP08-105_p1",
+    "name": "珠寶・波妮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "蛋頭",
+      "波妮海賊團"
+    ],
+    "effect": "咚‼×1我方回合：每回合1次對手生命值卡離開時，抽2張，並棄1手",
+    "trigger": "抽2張，並棄1手",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-106",
+    "variant_id": "OP08-106",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "登場時：可廢棄1張我方手牌中持有觸發器的卡片：KO至多1張對手費用5以下的角色；之後，若我方手牌在3張以下時，抽1張",
+    "trigger": "發動本卡的登場時：",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-106",
+    "variant_id": "OP08-106_p1",
+    "name": "娜美",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "登場時：可廢棄1張我方手牌中持有觸發器的卡片：KO至多1張對手費用5以下的角色；之後，若我方手牌在3張以下時，抽1張",
+    "trigger": "發動本卡的登場時：",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-107",
+    "variant_id": "OP08-107",
+    "name": "纖維",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團",
+      "歡樂友人"
+    ],
+    "effect": "主動：可將本角色轉休：至多1張我方「夏洛特・普琳」，本回合，力量+2000",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-108",
+    "variant_id": "OP08-108",
+    "name": "蒙布朗・庫力凱",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "加亞島",
+      "猿山聯合軍"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-109",
+    "variant_id": "OP08-109",
+    "name": "蒙布朗・諾蘭德",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "加亞島",
+      "植物學者"
+    ],
+    "effect": "登場時：若我方領航有「香朵拉的戰士」、場上有我方角色「卡爾葛拉」時，將至多1張我方牌頂卡加至生命頂",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-110",
+    "variant_id": "OP08-110",
+    "name": "瓦夷帕",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "2",
+    "features": [
+      "空島",
+      "香朵拉的戰士"
+    ],
+    "effect": "登場時：查看我方牌頂5張，公開至多1張「神之島」，並入手；之後，將其餘任意順序置牌底，並使至多1張我方手牌中的「神之島」登場",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-110",
+    "variant_id": "OP08-110_p1",
+    "name": "瓦夷帕",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "2",
+    "features": [
+      "空島",
+      "香朵拉的戰士"
+    ],
+    "effect": "登場時：查看我方牌頂5張，公開至多1張「神之島」，並入手；之後，將其餘任意順序置牌底，並使至多1張我方手牌中的「神之島」登場",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-111",
+    "variant_id": "OP08-111",
+    "name": "S-鯊魚",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "蛋頭",
+      "熾天使"
+    ],
+    "effect": "咚‼×1攻擊時：對手本戰，無法發動防禦",
+    "trigger": "可棄1手：我方生命值卡在2張以下時，使本卡登場",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-112",
+    "variant_id": "OP08-112",
+    "name": "S-蛇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "蛋頭",
+      "熾天使"
+    ],
+    "effect": "登場時：至多1張除了「蒙其・D・魯夫」以外對手費用6以下的角色，至對手下回合結束，無法進行攻擊",
+    "trigger": "發動本卡的登場時：",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-112",
+    "variant_id": "OP08-112_p1",
+    "name": "S-蛇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "蛋頭",
+      "熾天使"
+    ],
+    "effect": "登場時：至多1張除了「蒙其・D・魯夫」以外對手費用6以下的角色，至對手下回合結束，無法進行攻擊",
+    "trigger": "發動本卡的登場時：",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-113",
+    "variant_id": "OP08-113",
+    "name": "S-熊",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "蛋頭",
+      "熾天使"
+    ],
+    "effect": "-",
+    "trigger": "可棄1手：我方生命值卡在2張以下時，使本卡登場，並KO至多1張對手費用3以下的角色",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-114",
+    "variant_id": "OP08-114",
+    "name": "S-鷹",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "蛋頭",
+      "熾天使"
+    ],
+    "effect": "咚‼×1若我方生命值卡張數比對手少時，本角色在和有屬性的卡片對戰中，不會遭到KO，本角色的力量+2000",
+    "trigger": "可棄1手：我方生命值卡在2張以下時，使本卡登場",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-115",
+    "variant_id": "OP08-115",
+    "name": "大地絕不會輸!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "空島",
+      "香朵拉的戰士"
+    ],
+    "effect": "反擊：若我方領航有「香朵拉的戰士」時，至多1張我方領航或角色，本戰，力量+3000；之後，使至多1張我方手牌中的「神之島」登場",
+    "trigger": "抽2張，並棄1手",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-116",
+    "variant_id": "OP08-116",
+    "name": "燃燒砲",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "空島",
+      "香朵拉的戰士"
+    ],
+    "effect": "反擊：至多1張我方領航或角色，本戰，力量+4000；之後，可將1張我方生命值區上面或下面的卡片入手；若有執行此動作時，將至多1張我方手牌中有「香朵拉的戰士」的卡片，以正面朝上加至生命頂",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-117",
+    "variant_id": "OP08-117",
+    "name": "燃燒劍",
+    "category": "EVENT",
+    "life": null,
+    "cost": "5",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "空島",
+      "香朵拉的戰士"
+    ],
+    "effect": "主要：可將1張我方生命值區上面的卡片送墓：KO至多1張對手費用7以下的角色",
+    "trigger": "可將1張我方生命值區上面的卡片入手：將至多1張我方手牌加至生命頂",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP03-112",
+    "variant_id": "OP03-112_p4",
+    "name": "夏洛特・普琳",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "1",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "登場時：查看我方牌頂4張，公開至多1張除了「夏洛特・普琳」以外有「BIG MOM海賊團」的卡片或「香吉士」，並入手；之後，將其餘任意順序置牌底",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  }
+]

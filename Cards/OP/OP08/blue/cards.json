@@ -1,0 +1,470 @@
+[
+  {
+    "card_id": "OP08-002",
+    "variant_id": "OP08-002",
+    "name": "馬可",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "咚‼×1主動：每回合1次抽1張，並將1張我方手牌置牌頂或下面；之後，至多1張對手角色，本回合，力量-2000",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-002",
+    "variant_id": "OP08-002_p1",
+    "name": "馬可",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "咚‼×1主動：每回合1次抽1張，並將1張我方手牌置牌頂或下面；之後，至多1張對手角色，本回合，力量-2000",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-040",
+    "variant_id": "OP08-040",
+    "name": "亞托摩斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "登場時：可公開2張我方手牌中有「白鬍子海賊團」的卡片：若我方領航有「白鬍子海賊團」時，將至多1張對手費用4以下的角色回手",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-041",
+    "variant_id": "OP08-041",
+    "name": "雅菲蘭朵拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "亞馬遜百合"
+    ],
+    "effect": "主動：可將本角色回手：若我方領航有「九蛇海賊團」，將至多1張對手費用1以下的角色放置在持有者的牌底",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-042",
+    "variant_id": "OP08-042",
+    "name": "艾德華・衛伯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "王下七武海"
+    ],
+    "effect": "咚‼×1攻擊時：將至多1張費用3以下的角色回手",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-043",
+    "variant_id": "OP08-043",
+    "name": "艾德華・紐蓋特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "四皇",
+      "白鬍子海賊團"
+    ],
+    "effect": "登場時：若我方領航有「白鬍子海賊團」、我方生命值卡在2張以下時，至對手下回合結束，對手角色全數要進行攻擊時，必須廢棄2張自身的手牌才可進行攻擊",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-043",
+    "variant_id": "OP08-043_p1",
+    "name": "艾德華・紐蓋特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "四皇",
+      "白鬍子海賊團"
+    ],
+    "effect": "登場時：若我方領航有「白鬍子海賊團」、我方生命值卡在2張以下時，至對手下回合結束，對手角色全數要進行攻擊時，必須廢棄2張自身的手牌才可進行攻擊",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-044",
+    "variant_id": "OP08-044",
+    "name": "金格杜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "主動：每回合1次可公開2張我方手牌中有「白鬍子海賊團」的卡片：本角色，本回合，力量+2000",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-045",
+    "variant_id": "OP08-045",
+    "name": "薩吉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "若本角色即將遭到KO時，或因對手即將離開場上時，可替換成將本角色送墓，抽1張",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-046",
+    "variant_id": "OP08-046",
+    "name": "夏克雅克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "亞馬遜百合"
+    ],
+    "effect": "我方回合：每回合1次角色因為我方離開場上時，若對手手牌有5張以上時，對手將1張自身的手牌置牌底；之後，將本角色轉休",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-047",
+    "variant_id": "OP08-047",
+    "name": "裘斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "登場時：可將1張除了本角色以外我方角色回手：將至多1張費用6以下的角色回手",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-048",
+    "variant_id": "OP08-048",
+    "name": "香豌豆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "亞馬遜百合"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-049",
+    "variant_id": "OP08-049",
+    "name": "史比托・吉爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "登場時：公開1張我方牌頂卡，並將該張卡片置牌頂或下面；若公開的卡片有「白鬍子海賊團」時，本角色，本回合，獲得速攻",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-050",
+    "variant_id": "OP08-050",
+    "name": "納米爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "白鬍子海賊團"
+    ],
+    "effect": "防禦登場時：抽2張，並將2張我方手牌任意變換排列順序置牌頂或下面",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-051",
+    "variant_id": "OP08-051",
+    "name": "芭晴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "前洛克斯海賊團"
+    ],
+    "effect": "我方回合：登場時：至多1張我方「艾德華・衛伯」，本回合，力量+2000",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-052",
+    "variant_id": "OP08-052",
+    "name": "波特卡斯・D・艾斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "登場時：公開1張我方牌頂卡，並使至多1張費用4以下有「白鬍子海賊團」的角色登場；之後，將其餘卡片置牌頂或下面",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-052",
+    "variant_id": "OP08-052_p1",
+    "name": "波特卡斯・D・艾斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "登場時：公開1張我方牌頂卡，並使至多1張費用4以下有「白鬍子海賊團」的角色登場；之後，將其餘卡片置牌頂或下面",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-053",
+    "variant_id": "OP08-053",
+    "name": "謝謝你們………一直深愛著我!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "主要：若我方領航有「白鬍子海賊團」時，查看我方牌頂3張，公開至多1張有「白鬍子海賊團」的卡片、或「蒙其・D・魯夫」，並入手；之後，將其餘卡片任意變換排列順序置牌頂或下面",
+    "trigger": "抽1張",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-054",
+    "variant_id": "OP08-054",
+    "name": "怎麼可以突然就出手吃\"王\"呢",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "反擊：至多1張我方領航或角色，本戰，力量+3000；之後，公開1張我方牌頂卡，並使至多1張費用3以下有「白鬍子海賊團」的角色登場；之後，將其餘卡片置牌頂或下面",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-055",
+    "variant_id": "OP08-055",
+    "name": "鳳凰印",
+    "category": "EVENT",
+    "life": null,
+    "cost": "4",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "前白鬍子海賊團"
+    ],
+    "effect": "主要：可公開2張我方手牌中有「白鬍子海賊團」的卡片：將至多1張費用6以下的角色放到持有者的牌底",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-056",
+    "variant_id": "OP08-056",
+    "name": "白鯨號",
+    "category": "STAGE",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "我方回合：每回合1次我方有「白鬍子海賊團」的角色因為離開場上時，抽1張；之後，將1張我方手牌置牌頂或下面",
+    "trigger": "使本卡登場",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "ST03-004",
+    "variant_id": "ST03-004_p2",
+    "name": "月光・摩利亞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "1",
+    "features": [
+      "王下七武海",
+      "スリラーバーク海賊団"
+    ],
+    "effect": "登場時：將至多1張我方廢棄區中除了「月光‧摩利亞」以外費用4以下有「王下七武海」或「恐怖三桅帆船海賊團」的角色，入手",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  }
+]

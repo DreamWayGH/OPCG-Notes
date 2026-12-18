@@ -1,0 +1,608 @@
+[
+  {
+    "card_id": "OP08-001",
+    "variant_id": "OP08-001",
+    "name": "多尼多尼・喬巴",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "磁鼓王國",
+      "草帽一行人"
+    ],
+    "effect": "主動：每回合1次至多3名動物或磁鼓王國角色各附加1張休息咚",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-001",
+    "variant_id": "OP08-001_p1",
+    "name": "多尼多尼・喬巴",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "磁鼓王國",
+      "草帽一行人"
+    ],
+    "effect": "主動：每回合1次至多3名動物或磁鼓王國角色各附加1張休息咚",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-002",
+    "variant_id": "OP08-002",
+    "name": "馬可",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "咚‼×1主動：每回合1次抽1張，並將1張我方手牌置牌頂或下面；之後，至多1張對手角色，本回合，力量-2000",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-002",
+    "variant_id": "OP08-002_p1",
+    "name": "馬可",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "咚‼×1主動：每回合1次抽1張，並將1張我方手牌置牌頂或下面；之後，至多1張對手角色，本回合，力量-2000",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-003",
+    "variant_id": "OP08-003",
+    "name": "醫生20醫療團",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "磁鼓王國"
+    ],
+    "effect": "防禦",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-004",
+    "variant_id": "OP08-004",
+    "name": "克羅馬利蒙",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "磁鼓王國"
+    ],
+    "effect": "登場時：若場上有我方「傑斯」，KO至多1張對手力量3000以下的角色",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-005",
+    "variant_id": "OP08-005",
+    "name": "傑斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "2",
+    "features": [
+      "磁鼓王國"
+    ],
+    "effect": "登場時：至多1張對手角色，本回合，力量-2000；之後，若場上沒有我方「克羅馬利蒙」，使至多1張我方手牌中的「克羅馬利蒙」登場",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-006",
+    "variant_id": "OP08-006",
+    "name": "傑斯馬利蒙",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打/射",
+    "block": "2",
+    "features": [
+      "磁鼓王國"
+    ],
+    "effect": "我方回合：若我方廢棄區中有「克羅馬利蒙」和「傑斯」，本角色的力量+2000",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-007",
+    "variant_id": "OP08-007",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "磁鼓王國",
+      "草帽一行人"
+    ],
+    "effect": "我方回合：登場時：/攻擊時：查看我方牌頂5張，使至多1張力量4000以下有「動物」的角色，以休息狀態登場；之後，將其餘任意順序置牌底",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-007",
+    "variant_id": "OP08-007_p1",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "磁鼓王國",
+      "草帽一行人"
+    ],
+    "effect": "我方回合：登場時：/攻擊時：查看我方牌頂5張，使至多1張力量4000以下有「動物」的角色，以休息狀態登場；之後，將其餘任意順序置牌底",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-008",
+    "variant_id": "OP08-008",
+    "name": "多魯頓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "磁鼓王國"
+    ],
+    "effect": "登場時：至多1張對手角色，本回合，力量-1000；咚‼×1主動：每回合1次可將1張我方生命值區上面的卡片入手：本角色，本回合，獲得速攻",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-009",
+    "variant_id": "OP08-009",
+    "name": "蔥熊瑪麗亞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "磁鼓王國"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-010",
+    "variant_id": "OP08-010",
+    "name": "健行熊",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "動物",
+      "磁鼓王國"
+    ],
+    "effect": "咚‼×1主動：每回合1次至多1張除了本角色以外我方有「動物」的角色，本回合，力量+1000",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-011",
+    "variant_id": "OP08-011",
+    "name": "姆休魯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "FILM",
+      "磁鼓王國"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-012",
+    "variant_id": "OP08-012",
+    "name": "食肉兔",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "磁鼓王國"
+    ],
+    "effect": "咚‼×2攻擊時：若我方領航有「磁鼓王國」時，KO至多1張對手力量4000以下的角色",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-013",
+    "variant_id": "OP08-013",
+    "name": "羅布森",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "動物",
+      "磁鼓王國"
+    ],
+    "effect": "咚‼×2本角色獲得速攻",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-014",
+    "variant_id": "OP08-014",
+    "name": "瓦波爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "磁鼓王國"
+    ],
+    "effect": "咚‼×1攻擊時：至多1張對手角色，本回合，力量-2000；之後，本角色，至對手下回合結束，力量+2000",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-015",
+    "variant_id": "OP08-015",
+    "name": "Dr.古蕾娃",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "磁鼓王國"
+    ],
+    "effect": "登場時：查看我方牌頂4張，公開至多1張除了「Dr.古蕾娃」以外有「磁鼓王國」的卡片、或「多尼多尼・喬巴」，並入手；之後，將其餘任意順序置牌底",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-015",
+    "variant_id": "OP08-015_p1",
+    "name": "Dr.古蕾娃",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "磁鼓王國"
+    ],
+    "effect": "登場時：查看我方牌頂4張，公開至多1張除了「Dr.古蕾娃」以外有「磁鼓王國」的卡片、或「多尼多尼・喬巴」，並入手；之後，將其餘任意順序置牌底",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-016",
+    "variant_id": "OP08-016",
+    "name": "Dr.西爾爾克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "磁鼓王國"
+    ],
+    "effect": "主動：可將本角色轉休：若我方領航是「多尼多尼・喬巴」時，我方角色「多尼多尼・喬巴」全數，本回合，力量+2000",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-017",
+    "variant_id": "OP08-017",
+    "name": "我絕對不會對你開槍!!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "磁鼓王國"
+    ],
+    "effect": "反擊：至多1張我方領航或角色，本戰，力量+4000；之後，至多1張對手領航或角色，本回合，力量-1000",
+    "trigger": "至多1張我方領航或角色，本回合，力量+1000",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-018",
+    "variant_id": "OP08-018",
+    "name": "刻蹄『櫻花』",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "動物",
+      "磁鼓王國",
+      "草帽一行人"
+    ],
+    "effect": "主要：至多3張我方角色，本回合，力量+1000；之後，至多1張對手角色，本回合，力量-2000",
+    "trigger": "至多1張對手領航或角色，本回合，力量-3000",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-019",
+    "variant_id": "OP08-019",
+    "name": "吞吞食",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "磁鼓王國"
+    ],
+    "effect": "主要：/反擊：至多1張對手角色，本回合，力量-3000；之後，至多1張我方角色，本回合，力量+3000",
+    "trigger": "KO至多1張對手力量5000以下的角色",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-020",
+    "variant_id": "OP08-020",
+    "name": "磁鼓王國",
+    "category": "STAGE",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "磁鼓王國"
+    ],
+    "effect": "對手回合：我方有「磁鼓王國」的角色全數力量+1000",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-118",
+    "variant_id": "OP08-118",
+    "name": "席爾巴斯・雷利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "前羅傑海賊團"
+    ],
+    "effect": "登場時：選擇至多2張對手角色，至對手下回合結束，1張力量-3000、其餘力量-2000；之後，KO至多1張對手力量3000以下的角色",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-118",
+    "variant_id": "OP08-118_p1",
+    "name": "席爾巴斯・雷利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "前羅傑海賊團"
+    ],
+    "effect": "登場時：選擇至多2張對手角色，至對手下回合結束，1張力量-3000、其餘力量-2000；之後，KO至多1張對手力量3000以下的角色",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-118",
+    "variant_id": "OP08-118_p2",
+    "name": "席爾巴斯・雷利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "前羅傑海賊團"
+    ],
+    "effect": "登場時：選擇至多2張對手角色，至對手下回合結束，1張力量-3000、其餘力量-2000；之後，KO至多1張對手力量3000以下的角色",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP02-013",
+    "variant_id": "OP02-013_p3",
+    "name": "波特卡斯・D・艾斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "1",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "登場時：至多2張對手角色，本回合，力量-3000；之後，若我方領航有「白鬍子海賊團」時，本角色，本回合，獲得速攻",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  }
+]

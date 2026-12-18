@@ -1,0 +1,24 @@
+[
+  {
+    "card_id": "P-100",
+    "variant_id": "P-100",
+    "name": "馬歇爾・D・汀奇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "3",
+    "features": [
+      "四皇",
+      "黑鬍子海賊團"
+    ],
+    "effect": "【攻擊時】使對手的領航卡及全數角色卡，在這個回合，效果無效。",
+    "trigger": null,
+    "source": "推廣卡"
+  }
+]

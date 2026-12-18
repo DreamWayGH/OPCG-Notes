@@ -1,0 +1,617 @@
+[
+  {
+    "card_id": "OP07-097",
+    "variant_id": "OP07-097",
+    "name": "貝卡帕庫",
+    "category": "LEADER",
+    "life": "2",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "這張領航無法攻擊；主動：每回合1次①：將至多1張我方手牌中費用5以下有「蛋頭」的卡片，以正面朝上加至生命頂或使其登場",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-097",
+    "variant_id": "OP07-097_p1",
+    "name": "貝卡帕庫",
+    "category": "LEADER",
+    "life": "2",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "這張領航無法攻擊；主動：每回合1次①：將至多1張我方手牌中費用5以下有「蛋頭」的卡片，以正面朝上加至生命頂或使其登場",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-098",
+    "variant_id": "OP07-098",
+    "name": "阿特拉斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "若我方生命值卡張數比對手生命值卡張數少時，本角色在對戰中不會遭到KO",
+    "trigger": "若我方領航是「貝卡帕庫」時，使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-099",
+    "variant_id": "OP07-099",
+    "name": "騙人布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "2",
+    "features": [
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "trigger": "至多1張我方有「蛋頭」的領航或角色，到下一個我方回合結束前，力量+2000",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-100",
+    "variant_id": "OP07-100",
+    "name": "愛迪生",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "登場時：若我方生命值卡在2張以下時，抽2張，並棄2手",
+    "trigger": "若我方領航是「貝卡帕庫」時，使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-101",
+    "variant_id": "OP07-101",
+    "name": "釋迦",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "防禦",
+    "trigger": "若我方領航是「貝卡帕庫」時，使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-102",
+    "variant_id": "OP07-102",
+    "name": "吉貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "trigger": "將至多1張對手費用4以下的角色回手，並將本卡入手",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-103",
+    "variant_id": "OP07-103",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "動物",
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "trigger": "至多1張我方有「蛋頭」的角色，本回合，獲得防禦；之後，將本卡入手",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-104",
+    "variant_id": "OP07-104",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "trigger": "若我方領航有「蛋頭」時，抽2張",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-105",
+    "variant_id": "OP07-105",
+    "name": "畢達哥拉斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "KO時：若我方生命值卡在2張以下時，使至多1張我方廢棄區中費用4以下有「蛋頭」的角色，以休息狀態登場",
+    "trigger": "若我方領航是「貝卡帕庫」時，使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-106",
+    "variant_id": "OP07-106",
+    "name": "盤腿",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "動物",
+      "空島"
+    ],
+    "effect": "咚‼×1攻擊時：若我方生命值卡在1張以下時，KO至多1張對手費用3以下的角色",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-107",
+    "variant_id": "OP07-107",
+    "name": "佛朗基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "trigger": "抽1張；之後，若我方生命值卡在1張以下時，使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-107",
+    "variant_id": "OP07-107_p1",
+    "name": "佛朗基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "trigger": "抽1張；之後，若我方生命值卡在1張以下時，使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-108",
+    "variant_id": "OP07-108",
+    "name": "貝卡部隊-01",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "蛋頭"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-109",
+    "variant_id": "OP07-109",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "四皇",
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "主動：可將本角色送墓：若我方生命值卡在2張以下時，KO至多1張對手費用4以下的角色；之後，抽1張",
+    "trigger": "KO至多1張對手費用4以下的角色",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-109",
+    "variant_id": "OP07-109_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "四皇",
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "主動：可將本角色送墓：若我方生命值卡在2張以下時，KO至多1張對手費用4以下的角色；之後，抽1張",
+    "trigger": "KO至多1張對手費用4以下的角色",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-110",
+    "variant_id": "OP07-110",
+    "name": "尤克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "登場時：可將1張我方生命值區上面或下面的卡片入手：KO至多1張對手費用2以下的角色",
+    "trigger": "若我方領航是「貝卡帕庫」時，使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-111",
+    "variant_id": "OP07-111",
+    "name": "莉莉絲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "登場時：查看我方牌頂5張，將至多1張除了「莉莉絲」以外有「蛋頭」的卡片入手；之後，將其餘任意順序置牌底",
+    "trigger": "若我方領航是「貝卡帕庫」時，使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-111",
+    "variant_id": "OP07-111_p1",
+    "name": "莉莉絲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "登場時：查看我方牌頂5張，將至多1張除了「莉莉絲」以外有「蛋頭」的卡片入手；之後，將其餘任意順序置牌底",
+    "trigger": "若我方領航是「貝卡帕庫」時，使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-112",
+    "variant_id": "OP07-112",
+    "name": "魯西",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "攻擊時：每回合1次可將1張我方生命值區上面或下面的卡片入手：可將至多1張對手費用4以下的角色轉休；之後，若我方生命值卡在1張以下時，將至多1張牌頂卡加至生命頂",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-113",
+    "variant_id": "OP07-113",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "trigger": "若我方領航有「蛋頭」時，將至多1張對手領航或角色轉休",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-114",
+    "variant_id": "OP07-114",
+    "name": "全世界頭腦最聰明的男人",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "主要：查看我方牌頂5張，公開至多1張除了「全世界頭腦最聰明的男人」以外有「蛋頭」的卡片，並入手；之後，將其餘任意順序置牌底",
+    "trigger": "抽1張",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-115",
+    "variant_id": "OP07-115",
+    "name": "救命啊～!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "反擊：若我方生命值卡在2張以下時，至多1張我方領航或角色，本戰，力量+3000",
+    "trigger": "使至多1張我方廢棄區中費用5以下有「蛋頭」的角色登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-116",
+    "variant_id": "OP07-116",
+    "name": "焰裂斬",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "和之國",
+      "紅鞘九人眾"
+    ],
+    "effect": "主要：/反擊：至多1張我方領航或角色，本回合，力量+1000；之後，若對手生命值卡在2張以下時，將至多1張對手費用4以下的角色轉休",
+    "trigger": "將至多1張對手費用4以下的角色轉休",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-117",
+    "variant_id": "OP07-117",
+    "name": "蛋頭",
+    "category": "STAGE",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "蛋頭"
+    ],
+    "effect": "我方回合結束：若我方生命值卡在3張以下時，將至多1張費用5以下有「蛋頭」的角色重置",
+    "trigger": "使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-119",
+    "variant_id": "OP07-119",
+    "name": "波特卡斯・D・艾斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "登場時：將至多1張我方牌頂卡加至生命頂；之後，若我方生命值卡在2張以下時，本角色，本回合，獲得速攻",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-119",
+    "variant_id": "OP07-119_p1",
+    "name": "波特卡斯・D・艾斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "登場時：將至多1張我方牌頂卡加至生命頂；之後，若我方生命值卡在2張以下時，本角色，本回合，獲得速攻",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP06-101",
+    "variant_id": "OP06-101_p2",
+    "name": "阿娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時：至多1張我方領航或角色，本回合，獲得消失",
+    "trigger": "KO至多1張對手費用5以下的角色",
+    "source": "500年後的未來【OP-07】"
+  }
+]

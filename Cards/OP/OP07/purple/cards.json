@@ -1,0 +1,535 @@
+[
+  {
+    "card_id": "OP07-059",
+    "variant_id": "OP07-059",
+    "name": "弗克西",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "攻擊時：咚‼-3：若場上有3張以上我方有「弗克西海賊團」的角色時，選擇對手休息的領航和至多1張角色；選擇的卡片對手下回合重整時仍休息",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-059",
+    "variant_id": "OP07-059_p1",
+    "name": "弗克西",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "攻擊時：咚‼-3：若場上有3張以上我方有「弗克西海賊團」的角色時，選擇對手休息的領航和至多1張角色；選擇的卡片對手下回合重整時仍休息",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-060",
+    "variant_id": "OP07-060",
+    "name": "線蚯蚓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "主動：每回合1次若我方領航有「弗克西海賊團」、場上沒有我方其他的「線蚯蚓」時，從咚‼牌組追加至多1張休息狀態的咚",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-061",
+    "variant_id": "OP07-061",
+    "name": "賓什莫克・香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "杰爾馬王國",
+      "賓什莫克家"
+    ],
+    "effect": "登場時：咚‼-1：若我方領航有「賓什莫克家」時，抽1張",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-062",
+    "variant_id": "OP07-062",
+    "name": "賓什莫克・麗珠",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "杰爾馬王國",
+      "賓什莫克家"
+    ],
+    "effect": "登場時：若我方場上的咚少於等於對手場上的咚時，將至多1張我方費用1有「賓什莫克家」的角色回手",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-063",
+    "variant_id": "OP07-063",
+    "name": "卡博帝",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "弗克西海賊團"
+    ],
+    "effect": "登場時：咚‼-1：若我方領航有「弗克西海賊團」時，至多1張對手費用6以下的角色，至對手下回合結束，無法進行攻擊",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-064",
+    "variant_id": "OP07-064",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "若我方場上的咚比對手場上的咚少2張以上時，手牌中本卡的費用-3；防禦",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-064",
+    "variant_id": "OP07-064_p1",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "若我方場上的咚比對手場上的咚少2張以上時，手牌中本卡的費用-3；防禦",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-065",
+    "variant_id": "OP07-065",
+    "name": "吉娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "登場時：若我方領航有「弗克西海賊團」、我方場上的咚少於等於對手場上的咚時，從咚‼牌組追加至多1張活動狀態的咚",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-066",
+    "variant_id": "OP07-066",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "弗克西海賊團"
+    ],
+    "effect": "防禦登場時：若我方場上的咚少於等於對手場上的咚時，從咚‼牌組追加至多1張休息狀態的咚",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-067",
+    "variant_id": "OP07-067",
+    "name": "東吉特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "長環長島"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-068",
+    "variant_id": "OP07-068",
+    "name": "漢堡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "咚‼×1攻擊時：若我方場上的咚少於等於對手場上的咚時，從咚‼牌組追加至多1張休息狀態的咚",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-069",
+    "variant_id": "OP07-069",
+    "name": "皮克魯斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "若我方場上的咚少於等於對手場上的咚時，我方除了「皮克魯斯」以外有「弗克西海賊團」的角色，不會因對手而遭到KO",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-070",
+    "variant_id": "OP07-070",
+    "name": "比格潘",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "巨人族",
+      "魚人族",
+      "弗克西海賊團"
+    ],
+    "effect": "登場時：若我方場上的咚少於等於對手場上的咚時，使至多1張我方手牌中費用4以下有「弗克西海賊團」的卡片登場",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-071",
+    "variant_id": "OP07-071",
+    "name": "弗克西",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "對手回合：若我方領航有「弗克西海賊團」時，對手角色全數力量-1000；主動：每回合1次從咚‼牌組追加至多1張休息狀態的咚",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-071",
+    "variant_id": "OP07-071_p1",
+    "name": "弗克西",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "對手回合：若我方領航有「弗克西海賊團」時，對手角色全數力量-1000；主動：每回合1次從咚‼牌組追加至多1張休息狀態的咚",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-072",
+    "variant_id": "OP07-072",
+    "name": "波琪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "登場時：咚‼-1：查看我方牌頂5張，公開至多1張有「弗克西海賊團」的卡片，並入手；之後，將其餘任意順序置牌底，並使至多1張我方手牌中力量4000以下紫色的角色登場",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-072",
+    "variant_id": "OP07-072_p1",
+    "name": "波琪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "登場時：咚‼-1：查看我方牌頂5張，公開至多1張有「弗克西海賊團」的卡片，並入手；之後，將其餘任意順序置牌底，並使至多1張我方手牌中力量4000以下紫色的角色登場",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-073",
+    "variant_id": "OP07-073",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "主動：每回合1次咚‼-3：若場上有3張以上對手角色時，將本角色重置",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-074",
+    "variant_id": "OP07-074",
+    "name": "蒙達",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "弗克西海賊團"
+    ],
+    "effect": "主動：可將本角色送墓：若我方領航有「弗克西海賊團」時，從咚‼牌組追加至多1張休息狀態的咚",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-075",
+    "variant_id": "OP07-075",
+    "name": "遲鈍光線",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "反擊：咚‼-1：至多1張對手領航或角色，本回合，力量-2000",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-076",
+    "variant_id": "OP07-076",
+    "name": "遲鈍光劍",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "反擊：咚‼-1：至多1張我方領航或角色，本戰，力量+2000；之後，將至多1張對手角色轉休",
+    "trigger": "從咚‼牌組追加至多1張活動狀態的咚",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-077",
+    "variant_id": "OP07-077",
+    "name": "出發去拿「ONE PIECE」啦!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "四皇",
+      "和之國"
+    ],
+    "effect": "主要：若我方領航有「百獸海賊團」或「BIG MOM海賊團」時，查看我方牌頂5張，公開至多1張有「百獸海賊團」或「BIG MOM海賊團」的卡片，並入手；之後，將其餘任意順序置牌底",
+    "trigger": "發動本卡的主要：",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-078",
+    "variant_id": "OP07-078",
+    "name": "百萬九尾連擊",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "主要：若我方場上的咚少於等於對手場上的咚時，將至多1張我方「弗克西」重置",
+    "trigger": "從咚‼牌組追加至多1張活動狀態的咚",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP05-074",
+    "variant_id": "OP05-074_p3",
+    "name": "尤斯塔斯・基德",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "基德海賊團"
+    ],
+    "effect": "防禦我方回合：每回合1次我方場上的咚被放回咚‼牌組時，從咚‼牌組追加至多1張活動狀態的咚",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  }
+]

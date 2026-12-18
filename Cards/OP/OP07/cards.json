@@ -1,0 +1,3238 @@
+[
+  {
+    "card_id": "OP07-001",
+    "variant_id": "OP07-001",
+    "name": "蒙其・D・多拉格",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "主動：每回合1次將合計至多2張已附咚轉附給我方1名角色",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-001",
+    "variant_id": "OP07-001_p1",
+    "name": "蒙其・D・多拉格",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "主動：每回合1次將合計至多2張已附咚轉附給我方1名角色",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-002",
+    "variant_id": "OP07-002",
+    "name": "艾茵",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "FILM",
+      "新海軍"
+    ],
+    "effect": "登場時：至多1張對手角色，本回合，力量減至0",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-003",
+    "variant_id": "OP07-003",
+    "name": "奧德路克三世",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "哥雅王國"
+    ],
+    "effect": "主動：可將本角色送墓：至多2張對手角色，本回合，力量-2000",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-004",
+    "variant_id": "OP07-004",
+    "name": "卡莉・達坦",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "山賊"
+    ],
+    "effect": "登場時：可棄1手：查看我方牌頂5張，公開至多1張力量2000以下的角色，並入手；之後，將其餘任意順序置牌底",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-005",
+    "variant_id": "OP07-005",
+    "name": "卡莉娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "FILM",
+      "GRAN TESORO"
+    ],
+    "effect": "防禦登場時：至多1張對手角色，本回合，力量-2000",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-005",
+    "variant_id": "OP07-005_p1",
+    "name": "卡莉娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "FILM",
+      "GRAN TESORO"
+    ],
+    "effect": "防禦登場時：至多1張對手角色，本回合，力量-2000",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-006",
+    "variant_id": "OP07-006",
+    "name": "史泰利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "哥雅王國"
+    ],
+    "effect": "登場時：1張我方活動狀態的領航，本回合，可力量-5000：抽1張，並棄1手",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-007",
+    "variant_id": "OP07-007",
+    "name": "戴斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "FILM",
+      "GRAN TESORO"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-008",
+    "variant_id": "OP07-008",
+    "name": "田中先生",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "FILM",
+      "GRAN TESORO"
+    ],
+    "effect": "防禦",
+    "trigger": "使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-009",
+    "variant_id": "OP07-009",
+    "name": "多古拉＆馬古拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "山賊"
+    ],
+    "effect": "登場時：至多1張我方費用1紅色的角色，本回合，獲得雙重攻擊",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-010",
+    "variant_id": "OP07-010",
+    "name": "芭卡拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "FILM",
+      "GRAN TESORO"
+    ],
+    "effect": "防禦對方攻擊時每回合1次可棄1手：至多1張我方領航或角色，本戰，力量+2000",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-011",
+    "variant_id": "OP07-011",
+    "name": "布魯賈姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "2",
+    "features": [
+      "哥雅王國",
+      "布魯賈姆海賊團"
+    ],
+    "effect": "咚‼×1攻擊時：KO至多1張對手力量2000以下的角色",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-012",
+    "variant_id": "OP07-012",
+    "name": "波爾謝米",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "哥雅王國",
+      "布魯賈姆海賊團"
+    ],
+    "effect": "登場時：至多1張對手角色，本回合，力量-1000",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-013",
+    "variant_id": "OP07-013",
+    "name": "面具・迪斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "黑桃海賊團"
+    ],
+    "effect": "登場時：若我方領航是「波特卡斯・D・艾斯」時，查看我方牌頂5張，公開至多1張「波特卡斯・D・艾斯」或紅色的事件卡，並入手；之後，將其餘任意順序置牌底",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-014",
+    "variant_id": "OP07-014",
+    "name": "莫妲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "魯魯西亞王國"
+    ],
+    "effect": "我方回合：登場時：至多1張我方「波特卡斯・D・艾斯」，本回合，力量+2000",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-015",
+    "variant_id": "OP07-015",
+    "name": "蒙其・D・多拉格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "速攻登場時：附加至多2張休息狀態的咚在1張我方領航或角色",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-015",
+    "variant_id": "OP07-015_p1",
+    "name": "蒙其・D・多拉格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "速攻登場時：附加至多2張休息狀態的咚在1張我方領航或角色",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-016",
+    "variant_id": "OP07-016",
+    "name": "銀河・WINK",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "主要：至多1張我方有「革命軍」的角色，本回合，力量+2000；之後，至多1張對手角色，本回合，力量-1000",
+    "trigger": "發動本卡的主要：",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-017",
+    "variant_id": "OP07-017",
+    "name": "龍之吐息",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "主要：KO對手至多1張力量3000以下的角色和至多1張費用1以下的舞台卡",
+    "trigger": "發動本卡的主要：",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-018",
+    "variant_id": "OP07-018",
+    "name": "KEEP OUT",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "推進城",
+      "革命軍"
+    ],
+    "effect": "反擊：至多1張我方有「革命軍」的角色，到下一個我方回合結束前，力量+2000",
+    "trigger": "發動本卡的反擊：",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-019",
+    "variant_id": "OP07-019",
+    "name": "珠寶・波妮",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "超新星",
+      "波妮海賊團"
+    ],
+    "effect": "對方攻擊時每回合1次➀：將至多1張對手領航或角色轉休",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-019",
+    "variant_id": "OP07-019_p1",
+    "name": "珠寶・波妮",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "超新星",
+      "波妮海賊團"
+    ],
+    "effect": "對方攻擊時每回合1次➀：將至多1張對手領航或角色轉休",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-020",
+    "variant_id": "OP07-020",
+    "name": "阿拉丁",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "人魚族",
+      "太陽海賊團"
+    ],
+    "effect": "防禦KO時：若我方領航有「魚人族」時，使至多1張我方手牌中費用3以下有「魚人族」或「人魚族」的角色登場",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-021",
+    "variant_id": "OP07-021",
+    "name": "烏魯基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "超新星",
+      "破戒僧海賊團"
+    ],
+    "effect": "防禦我方回合結束：將至多1張我方咚重置",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-022",
+    "variant_id": "OP07-022",
+    "name": "玉兒",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "和之國"
+    ],
+    "effect": "登場時：查看我方牌頂5張，公開至多1張除了「玉兒」以外綠色有「和之國」的卡片，並入手；之後，將其餘任意順序置牌底",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-022",
+    "variant_id": "OP07-022_p1",
+    "name": "玉兒",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "和之國"
+    ],
+    "effect": "登場時：查看我方牌頂5張，公開至多1張除了「玉兒」以外綠色有「和之國」的卡片，並入手；之後，將其餘任意順序置牌底",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-023",
+    "variant_id": "OP07-023",
+    "name": "格列佛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "超新星",
+      "格列佛海賊團"
+    ],
+    "effect": "若我方有6張以上休息狀態的咚時，本角色的力量+1000；防禦",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-024",
+    "variant_id": "OP07-024",
+    "name": "可亞拉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "福爾夏特島"
+    ],
+    "effect": "對方攻擊時可將本角色轉休：至多1張我方費用5以下有「魚人族」的角色，本回合，獲得防禦",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-025",
+    "variant_id": "OP07-025",
+    "name": "柯列佛",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "超新星",
+      "格列佛海賊團"
+    ],
+    "effect": "登場時：使至多1張我方手牌中費用4以下的「格列佛」，以休息狀態登場",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-026",
+    "variant_id": "OP07-026",
+    "name": "珠寶・波妮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "超新星",
+      "波妮海賊團"
+    ],
+    "effect": "登場時：對手至多1張休息狀態的角色或咚，對手下回合重整時仍休息",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-026",
+    "variant_id": "OP07-026_p1",
+    "name": "珠寶・波妮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "超新星",
+      "波妮海賊團"
+    ],
+    "effect": "登場時：對手至多1張休息狀態的角色或咚，對手下回合重整時仍休息",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-027",
+    "variant_id": "OP07-027",
+    "name": "吉貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "太陽海賊團"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-028",
+    "variant_id": "OP07-028",
+    "name": "刮盤人・亞普",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "射",
+    "block": "2",
+    "features": [
+      "超新星",
+      "ONAIR海賊團"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-029",
+    "variant_id": "OP07-029",
+    "name": "巴吉魯・霍金斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "超新星",
+      "霍金斯海賊團"
+    ],
+    "effect": "若我方領航有「超新星」時，本角色獲得防禦；每回合1次若本角色因對手即將離開場上時，可替換成將1張對手角色轉休",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-029",
+    "variant_id": "OP07-029_p1",
+    "name": "巴吉魯・霍金斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "超新星",
+      "霍金斯海賊團"
+    ],
+    "effect": "若我方領航有「超新星」時，本角色獲得防禦；每回合1次若本角色因對手即將離開場上時，可替換成將1張對手角色轉休",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-030",
+    "variant_id": "OP07-030",
+    "name": "帕帕克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "動物"
+    ],
+    "effect": "若場上有我方角色「海咪」時，本角色獲得防禦",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-031",
+    "variant_id": "OP07-031",
+    "name": "巴特洛馬",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "超新星",
+      "巴特俱樂部"
+    ],
+    "effect": "防禦我方回合：每回合1次角色因我方轉休時，抽1張，並棄1手",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-032",
+    "variant_id": "OP07-032",
+    "name": "費雪・泰格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "太陽海賊團"
+    ],
+    "effect": "本角色在登場的回合即可攻擊角色；登場時：若我方領航有「魚人族」或「人魚族」時，將至多1張對手費用6以下的角色轉休",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-033",
+    "variant_id": "OP07-033",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "若場上有3張以上我方角色時，我方除了「蒙其・D・魯夫」以外費用3以下的角色，不會因對手而遭到KO",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-034",
+    "variant_id": "OP07-034",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "攻擊時：若場上有3張以上我方角色時，本角色，本回合，力量+2000",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-035",
+    "variant_id": "OP07-035",
+    "name": "因果展現",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "超新星",
+      "破戒僧海賊團"
+    ],
+    "effect": "反擊：至多1張我方領航或角色，本戰，力量+2000；之後，若我方角色在3張以上時，該張卡片，本戰，力量+1000",
+    "trigger": "KO至多1張對手休息狀態費用4以下的角色",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-036",
+    "variant_id": "OP07-036",
+    "name": "鬼氣 九刀流 阿修羅 魔九閃",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "超新星",
+      "草帽一行人"
+    ],
+    "effect": "主要：至多1張我方領航或角色，本回合，力量+3000；之後，可將1張我方費用3以上的角色轉休；若有執行此動作時，將至多1張對手費用5以下的角色轉休",
+    "trigger": "將至多1張對手費用4以下的角色轉休",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-037",
+    "variant_id": "OP07-037",
+    "name": "我～還～要～披薩!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "超新星",
+      "波妮海賊團"
+    ],
+    "effect": "主要：查看我方牌頂5張，公開至多1張除了「我～還～要～披薩!!!」以外有「超新星」的卡片，並入手；之後，將其餘任意順序置牌底",
+    "trigger": "抽1張",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-038",
+    "variant_id": "OP07-038",
+    "name": "波雅・漢考克",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "我方回合：每回合1次角色因為我方離開場上時，可發動；若我方手牌在5張以下時，抽1張",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-038",
+    "variant_id": "OP07-038_p1",
+    "name": "波雅・漢考克",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "我方回合：每回合1次角色因為我方離開場上時，可發動；若我方手牌在5張以下時，抽1張",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-039",
+    "variant_id": "OP07-039",
+    "name": "艾德華・衛伯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "王下七武海"
+    ],
+    "effect": "咚‼×1攻擊時：查看我方牌頂3張，並任意變換排列順序置牌頂或下面",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-040",
+    "variant_id": "OP07-040",
+    "name": "克洛克達爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "登場時：①：將至多1張費用2以下的角色回手",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-041",
+    "variant_id": "OP07-041",
+    "name": "嘉蘭(紐婆婆)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "亞馬遜百合"
+    ],
+    "effect": "登場時：查看我方牌頂5張，公開至多1張除了「嘉蘭」以外有「亞馬遜百合」或「九蛇海賊團」的卡片，並入手；之後，將其餘任意順序置牌底",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-042",
+    "variant_id": "OP07-042",
+    "name": "月光・摩利亞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "每回合1次若我方領航有「王下七武海」，本角色因對手即將離開場上時，可替換成將1張我方除了「月光・摩利亞」以外的角色放置在持有者的牌底",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-043",
+    "variant_id": "OP07-043",
+    "name": "薩洛梅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "九蛇海賊團"
+    ],
+    "effect": "我方回合：登場時：至多1張我方「波雅・漢考克」，本回合，力量+2000",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-044",
+    "variant_id": "OP07-044",
+    "name": "喬拉可爾・密佛格",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "王下七武海"
+    ],
+    "effect": "登場時：抽1張",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-045",
+    "variant_id": "OP07-045",
+    "name": "吉貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "王下七武海",
+      "太陽海賊團"
+    ],
+    "effect": "登場時：使至多1張我方手牌中除了「吉貝爾」以外費用4以下有「王下七武海」的角色登場",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-045",
+    "variant_id": "OP07-045_p1",
+    "name": "吉貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "王下七武海",
+      "太陽海賊團"
+    ],
+    "effect": "登場時：使至多1張我方手牌中除了「吉貝爾」以外費用4以下有「王下七武海」的角色登場",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-046",
+    "variant_id": "OP07-046",
+    "name": "戰國",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "海軍"
+    ],
+    "effect": "登場時：查看我方牌頂5張，公開至多1張有「王下七武海」的卡片，並入手；之後，將其餘任意順序置牌底",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-046",
+    "variant_id": "OP07-046_p1",
+    "name": "戰國",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "海軍"
+    ],
+    "effect": "登場時：查看我方牌頂5張，公開至多1張有「王下七武海」的卡片，並入手；之後，將其餘任意順序置牌底",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-047",
+    "variant_id": "OP07-047",
+    "name": "托拉法爾加・羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "哈特海賊團"
+    ],
+    "effect": "主動：可將本角色回手：若對手手牌有6張以上時，對手將1張自身的手牌置牌底",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-047",
+    "variant_id": "OP07-047_p1",
+    "name": "托拉法爾加・羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "4000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "哈特海賊團"
+    ],
+    "effect": "主動：可將本角色回手：若對手手牌有6張以上時，對手將1張自身的手牌置牌底",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-048",
+    "variant_id": "OP07-048",
+    "name": "唐吉訶德・多佛朗明哥",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "主動：每回合1次➁：公開我方牌組最上面的卡片，若該張卡片是費用4以下有「王下七武海」的角色時，也可休息狀態登場；之後，將其餘卡片置牌底",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-049",
+    "variant_id": "OP07-049",
+    "name": "芭晴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "衛伯之母"
+    ],
+    "effect": "登場時：使至多1張我方手牌中費用4以下的「艾德華・衛伯」，以休息狀態登場",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-050",
+    "variant_id": "OP07-050",
+    "name": "波雅・桑塔索妮雅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "九蛇海賊團"
+    ],
+    "effect": "登場時：若我方場上有2張以上有「亞馬遜百合」或「九蛇海賊團」的角色時，將至多1張對手費用3以下的角色回手",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-051",
+    "variant_id": "OP07-051",
+    "name": "波雅・漢考克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "登場時：至多1張對手除了「蒙其・D・魯夫」以外的角色，至對手下回合結束，無法進行攻擊；之後，將至多1張費用1以下的角色放置在持有者的牌底",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-051",
+    "variant_id": "OP07-051_p1",
+    "name": "波雅・漢考克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "登場時：至多1張對手除了「蒙其・D・魯夫」以外的角色，至對手下回合結束，無法進行攻擊；之後，將至多1張費用1以下的角色放置在持有者的牌底",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-051",
+    "variant_id": "OP07-051_p2",
+    "name": "波雅・漢考克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "登場時：至多1張對手除了「蒙其・D・魯夫」以外的角色，至對手下回合結束，無法進行攻擊；之後，將至多1張費用1以下的角色放置在持有者的牌底",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-052",
+    "variant_id": "OP07-052",
+    "name": "波雅・瑪莉哥德",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "九蛇海賊團"
+    ],
+    "effect": "登場時：若我方場上有2張以上有「亞馬遜百合」或「九蛇海賊團」的角色時，將至多1張費用2以下的角色放置在持有者的牌底",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-053",
+    "variant_id": "OP07-053",
+    "name": "波特卡斯・D・艾斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "防禦登場時：抽2張，並將2張我方手牌任意變換排列順序置牌頂或下面",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-054",
+    "variant_id": "OP07-054",
+    "name": "雛菊",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "2000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "亞馬遜百合"
+    ],
+    "effect": "防禦登場時：抽1張",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-055",
+    "variant_id": "OP07-055",
+    "name": "蛇舞",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "九蛇海賊團"
+    ],
+    "effect": "反擊：至多1張我方領航或角色，本戰，力量+4000；之後，將至多1張我方角色回手",
+    "trigger": "可將1張我方角色回手：將至多1張對手費用5以下的角色回手",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-056",
+    "variant_id": "OP07-056",
+    "name": "虜之箭",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "反擊：可將1張我方費用2以上的角色回手：至多1張我方領航或角色，本戰，力量+4000",
+    "trigger": "抽2張，並將2張我方手牌依任意順序置牌底",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-057",
+    "variant_id": "OP07-057",
+    "name": "芳香腳",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "九蛇海賊團"
+    ],
+    "effect": "主要：選擇至多1張我方有「王下七武海」的領航或角色，本回合，力量+2000；之後，本回合，若選擇的卡片攻擊時，對手無法發動防禦",
+    "trigger": "抽1張",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-058",
+    "variant_id": "OP07-058",
+    "name": "女人島",
+    "category": "STAGE",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "亞馬遜百合"
+    ],
+    "effect": "主動：可棄1手，將這張舞台卡轉休：若我方領航有「九蛇海賊團」時，將至多1張我方有「亞馬遜百合」或「九蛇海賊團」的角色回手",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-059",
+    "variant_id": "OP07-059",
+    "name": "弗克西",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "攻擊時：咚‼-3：若場上有3張以上我方有「弗克西海賊團」的角色時，選擇對手休息的領航和至多1張角色；選擇的卡片對手下回合重整時仍休息",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-059",
+    "variant_id": "OP07-059_p1",
+    "name": "弗克西",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "攻擊時：咚‼-3：若場上有3張以上我方有「弗克西海賊團」的角色時，選擇對手休息的領航和至多1張角色；選擇的卡片對手下回合重整時仍休息",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-060",
+    "variant_id": "OP07-060",
+    "name": "線蚯蚓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "主動：每回合1次若我方領航有「弗克西海賊團」、場上沒有我方其他的「線蚯蚓」時，從咚‼牌組追加至多1張休息狀態的咚",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-061",
+    "variant_id": "OP07-061",
+    "name": "賓什莫克・香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "杰爾馬王國",
+      "賓什莫克家"
+    ],
+    "effect": "登場時：咚‼-1：若我方領航有「賓什莫克家」時，抽1張",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-062",
+    "variant_id": "OP07-062",
+    "name": "賓什莫克・麗珠",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "杰爾馬王國",
+      "賓什莫克家"
+    ],
+    "effect": "登場時：若我方場上的咚少於等於對手場上的咚時，將至多1張我方費用1有「賓什莫克家」的角色回手",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-063",
+    "variant_id": "OP07-063",
+    "name": "卡博帝",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "弗克西海賊團"
+    ],
+    "effect": "登場時：咚‼-1：若我方領航有「弗克西海賊團」時，至多1張對手費用6以下的角色，至對手下回合結束，無法進行攻擊",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-064",
+    "variant_id": "OP07-064",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "若我方場上的咚比對手場上的咚少2張以上時，手牌中本卡的費用-3；防禦",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-064",
+    "variant_id": "OP07-064_p1",
+    "name": "香吉士",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "若我方場上的咚比對手場上的咚少2張以上時，手牌中本卡的費用-3；防禦",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-065",
+    "variant_id": "OP07-065",
+    "name": "吉娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "登場時：若我方領航有「弗克西海賊團」、我方場上的咚少於等於對手場上的咚時，從咚‼牌組追加至多1張活動狀態的咚",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-066",
+    "variant_id": "OP07-066",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "弗克西海賊團"
+    ],
+    "effect": "防禦登場時：若我方場上的咚少於等於對手場上的咚時，從咚‼牌組追加至多1張休息狀態的咚",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-067",
+    "variant_id": "OP07-067",
+    "name": "東吉特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "長環長島"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-068",
+    "variant_id": "OP07-068",
+    "name": "漢堡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "咚‼×1攻擊時：若我方場上的咚少於等於對手場上的咚時，從咚‼牌組追加至多1張休息狀態的咚",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-069",
+    "variant_id": "OP07-069",
+    "name": "皮克魯斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "若我方場上的咚少於等於對手場上的咚時，我方除了「皮克魯斯」以外有「弗克西海賊團」的角色，不會因對手而遭到KO",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-070",
+    "variant_id": "OP07-070",
+    "name": "比格潘",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "巨人族",
+      "魚人族",
+      "弗克西海賊團"
+    ],
+    "effect": "登場時：若我方場上的咚少於等於對手場上的咚時，使至多1張我方手牌中費用4以下有「弗克西海賊團」的卡片登場",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-071",
+    "variant_id": "OP07-071",
+    "name": "弗克西",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "對手回合：若我方領航有「弗克西海賊團」時，對手角色全數力量-1000；主動：每回合1次從咚‼牌組追加至多1張休息狀態的咚",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-071",
+    "variant_id": "OP07-071_p1",
+    "name": "弗克西",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "對手回合：若我方領航有「弗克西海賊團」時，對手角色全數力量-1000；主動：每回合1次從咚‼牌組追加至多1張休息狀態的咚",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-072",
+    "variant_id": "OP07-072",
+    "name": "波琪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "登場時：咚‼-1：查看我方牌頂5張，公開至多1張有「弗克西海賊團」的卡片，並入手；之後，將其餘任意順序置牌底，並使至多1張我方手牌中力量4000以下紫色的角色登場",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-072",
+    "variant_id": "OP07-072_p1",
+    "name": "波琪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "登場時：咚‼-1：查看我方牌頂5張，公開至多1張有「弗克西海賊團」的卡片，並入手；之後，將其餘任意順序置牌底，並使至多1張我方手牌中力量4000以下紫色的角色登場",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-073",
+    "variant_id": "OP07-073",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "主動：每回合1次咚‼-3：若場上有3張以上對手角色時，將本角色重置",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-074",
+    "variant_id": "OP07-074",
+    "name": "蒙達",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "弗克西海賊團"
+    ],
+    "effect": "主動：可將本角色送墓：若我方領航有「弗克西海賊團」時，從咚‼牌組追加至多1張休息狀態的咚",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-075",
+    "variant_id": "OP07-075",
+    "name": "遲鈍光線",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "反擊：咚‼-1：至多1張對手領航或角色，本回合，力量-2000",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-076",
+    "variant_id": "OP07-076",
+    "name": "遲鈍光劍",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "反擊：咚‼-1：至多1張我方領航或角色，本戰，力量+2000；之後，將至多1張對手角色轉休",
+    "trigger": "從咚‼牌組追加至多1張活動狀態的咚",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-077",
+    "variant_id": "OP07-077",
+    "name": "出發去拿「ONE PIECE」啦!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "四皇",
+      "和之國"
+    ],
+    "effect": "主要：若我方領航有「百獸海賊團」或「BIG MOM海賊團」時，查看我方牌頂5張，公開至多1張有「百獸海賊團」或「BIG MOM海賊團」的卡片，並入手；之後，將其餘任意順序置牌底",
+    "trigger": "發動本卡的主要：",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-078",
+    "variant_id": "OP07-078",
+    "name": "百萬九尾連擊",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "弗克西海賊團"
+    ],
+    "effect": "主要：若我方場上的咚少於等於對手場上的咚時，將至多1張我方「弗克西」重置",
+    "trigger": "從咚‼牌組追加至多1張活動狀態的咚",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-079",
+    "variant_id": "OP07-079",
+    "name": "羅布・路基",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "攻擊時：可將2張我方牌頂卡送墓：至多1張對手角色，本回合，費用-1",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-079",
+    "variant_id": "OP07-079_p1",
+    "name": "羅布・路基",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "攻擊時：可將2張我方牌頂卡送墓：至多1張對手角色，本回合，費用-1",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-080",
+    "variant_id": "OP07-080",
+    "name": "卡古",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "登場時：可將2張我方廢棄區中有「CP」的卡片依任意順序置牌底：至多1張對手角色，本回合，費用-3",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-081",
+    "variant_id": "OP07-081",
+    "name": "卡莉法",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "咚‼×1我方回合：對手角色全數費用-1",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-082",
+    "variant_id": "OP07-082",
+    "name": "約翰船長",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團",
+      "原洛克斯海賊團"
+    ],
+    "effect": "登場時：將2張我方牌頂卡送墓，至多1張對手角色，本回合，費用-1",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-083",
+    "variant_id": "OP07-083",
+    "name": "月光・摩利亞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "主動：可將4張我方廢棄區中有「恐怖三桅帆船海賊團」的卡片依任意順序置牌底：本角色，本回合，獲得消失，力量+1000",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-084",
+    "variant_id": "OP07-084",
+    "name": "吉司蒙達",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "防禦",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-085",
+    "variant_id": "OP07-085",
+    "name": "絲媞希",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "登場時：可將1張我方角色送墓：KO至多1張對手角色",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-085",
+    "variant_id": "OP07-085_p1",
+    "name": "絲媞希",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "登場時：可將1張我方角色送墓：KO至多1張對手角色",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-086",
+    "variant_id": "OP07-086",
+    "name": "斯帕達姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "登場時：將2張我方牌頂卡送墓，至多1張對手角色，本回合，費用-2",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-087",
+    "variant_id": "OP07-087",
+    "name": "巴斯卡比爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "世界政府"
+    ],
+    "effect": "我方回合：若場上有對手費用0的角色時，本角色的力量+3000",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-088",
+    "variant_id": "OP07-088",
+    "name": "哈德利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "CP0"
+    ],
+    "effect": "我方回合：登場時：至多1張我方「羅布・路基」，本回合，力量+2000",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-089",
+    "variant_id": "OP07-089",
+    "name": "馬赫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-090",
+    "variant_id": "OP07-090",
+    "name": "摩甘茲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "記者"
+    ],
+    "effect": "登場時：對手廢棄1張自身的手牌，並公開手牌；之後，對手抽1張",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-091",
+    "variant_id": "OP07-091",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "攻擊時：將至多1張對手費用2以下的角色送墓；之後，將我方廢棄區中費用4以上任意張數的角色依任意順序置牌底；每放置3張，本角色，本回合，力量+1000",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-092",
+    "variant_id": "OP07-092",
+    "name": "約賽夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "登場時：可將2張我方廢棄區中有「CP」的卡片依任意順序置牌底：KO至多1張對手費用1以下的角色",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-093",
+    "variant_id": "OP07-093",
+    "name": "羅布・路基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "登場時：可將3張我方廢棄區中的卡片依任意順序置牌底：對手廢棄1張自身的手牌；之後，將至多1張對手廢棄區中的卡片置牌底",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-094",
+    "variant_id": "OP07-094",
+    "name": "剃",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "CP9"
+    ],
+    "effect": "反擊：至多1張我方領航或角色，本戰，力量+2000；之後，若我方廢棄區有10張以上卡片時，將至多1張我方包含『CP」的角色回手",
+    "trigger": "將至多1張我方角色回手",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-095",
+    "variant_id": "OP07-095",
+    "name": "鐵塊",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "CP9"
+    ],
+    "effect": "反擊：至多1張我方領航或角色，本戰，力量+4000；之後，若我方廢棄區有10張以上卡片時，該張卡片，本戰，力量+2000",
+    "trigger": "至多1張我方領航或角色，本回合，力量+1000",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-096",
+    "variant_id": "OP07-096",
+    "name": "嵐腳",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "CP9"
+    ],
+    "effect": "主要：抽1張；之後，若我方廢棄區有10張以上卡片時，至多1張對手角色，本回合，費用-3",
+    "trigger": "KO至多1張對手費用3以下的角色",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-097",
+    "variant_id": "OP07-097",
+    "name": "貝卡帕庫",
+    "category": "LEADER",
+    "life": "2",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "這張領航無法攻擊；主動：每回合1次①：將至多1張我方手牌中費用5以下有「蛋頭」的卡片，以正面朝上加至生命頂或使其登場",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-097",
+    "variant_id": "OP07-097_p1",
+    "name": "貝卡帕庫",
+    "category": "LEADER",
+    "life": "2",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "這張領航無法攻擊；主動：每回合1次①：將至多1張我方手牌中費用5以下有「蛋頭」的卡片，以正面朝上加至生命頂或使其登場",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-098",
+    "variant_id": "OP07-098",
+    "name": "阿特拉斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "若我方生命值卡張數比對手生命值卡張數少時，本角色在對戰中不會遭到KO",
+    "trigger": "若我方領航是「貝卡帕庫」時，使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-099",
+    "variant_id": "OP07-099",
+    "name": "騙人布",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "射",
+    "block": "2",
+    "features": [
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "trigger": "至多1張我方有「蛋頭」的領航或角色，到下一個我方回合結束前，力量+2000",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-100",
+    "variant_id": "OP07-100",
+    "name": "愛迪生",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "登場時：若我方生命值卡在2張以下時，抽2張，並棄2手",
+    "trigger": "若我方領航是「貝卡帕庫」時，使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-101",
+    "variant_id": "OP07-101",
+    "name": "釋迦",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "防禦",
+    "trigger": "若我方領航是「貝卡帕庫」時，使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-102",
+    "variant_id": "OP07-102",
+    "name": "吉貝爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "魚人族",
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "trigger": "將至多1張對手費用4以下的角色回手，並將本卡入手",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-103",
+    "variant_id": "OP07-103",
+    "name": "多尼多尼・喬巴",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "動物",
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "trigger": "至多1張我方有「蛋頭」的角色，本回合，獲得防禦；之後，將本卡入手",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-104",
+    "variant_id": "OP07-104",
+    "name": "妮可・羅賓",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "trigger": "若我方領航有「蛋頭」時，抽2張",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-105",
+    "variant_id": "OP07-105",
+    "name": "畢達哥拉斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "KO時：若我方生命值卡在2張以下時，使至多1張我方廢棄區中費用4以下有「蛋頭」的角色，以休息狀態登場",
+    "trigger": "若我方領航是「貝卡帕庫」時，使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-106",
+    "variant_id": "OP07-106",
+    "name": "盤腿",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "動物",
+      "空島"
+    ],
+    "effect": "咚‼×1攻擊時：若我方生命值卡在1張以下時，KO至多1張對手費用3以下的角色",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-107",
+    "variant_id": "OP07-107",
+    "name": "佛朗基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "trigger": "抽1張；之後，若我方生命值卡在1張以下時，使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-107",
+    "variant_id": "OP07-107_p1",
+    "name": "佛朗基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "trigger": "抽1張；之後，若我方生命值卡在1張以下時，使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-108",
+    "variant_id": "OP07-108",
+    "name": "貝卡部隊-01",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "蛋頭"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-109",
+    "variant_id": "OP07-109",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "四皇",
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "主動：可將本角色送墓：若我方生命值卡在2張以下時，KO至多1張對手費用4以下的角色；之後，抽1張",
+    "trigger": "KO至多1張對手費用4以下的角色",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-109",
+    "variant_id": "OP07-109_p1",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "四皇",
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "主動：可將本角色送墓：若我方生命值卡在2張以下時，KO至多1張對手費用4以下的角色；之後，抽1張",
+    "trigger": "KO至多1張對手費用4以下的角色",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-110",
+    "variant_id": "OP07-110",
+    "name": "尤克",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "登場時：可將1張我方生命值區上面或下面的卡片入手：KO至多1張對手費用2以下的角色",
+    "trigger": "若我方領航是「貝卡帕庫」時，使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-111",
+    "variant_id": "OP07-111",
+    "name": "莉莉絲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "登場時：查看我方牌頂5張，將至多1張除了「莉莉絲」以外有「蛋頭」的卡片入手；之後，將其餘任意順序置牌底",
+    "trigger": "若我方領航是「貝卡帕庫」時，使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-111",
+    "variant_id": "OP07-111_p1",
+    "name": "莉莉絲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "登場時：查看我方牌頂5張，將至多1張除了「莉莉絲」以外有「蛋頭」的卡片入手；之後，將其餘任意順序置牌底",
+    "trigger": "若我方領航是「貝卡帕庫」時，使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-112",
+    "variant_id": "OP07-112",
+    "name": "魯西",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "多雷斯羅薩",
+      "革命軍"
+    ],
+    "effect": "攻擊時：每回合1次可將1張我方生命值區上面或下面的卡片入手：可將至多1張對手費用4以下的角色轉休；之後，若我方生命值卡在1張以下時，將至多1張牌頂卡加至生命頂",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-113",
+    "variant_id": "OP07-113",
+    "name": "羅羅亞・索隆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "蛋頭",
+      "草帽一行人"
+    ],
+    "effect": "-",
+    "trigger": "若我方領航有「蛋頭」時，將至多1張對手領航或角色轉休",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-114",
+    "variant_id": "OP07-114",
+    "name": "全世界頭腦最聰明的男人",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "主要：查看我方牌頂5張，公開至多1張除了「全世界頭腦最聰明的男人」以外有「蛋頭」的卡片，並入手；之後，將其餘任意順序置牌底",
+    "trigger": "抽1張",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-115",
+    "variant_id": "OP07-115",
+    "name": "救命啊～!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "科學家",
+      "蛋頭"
+    ],
+    "effect": "反擊：若我方生命值卡在2張以下時，至多1張我方領航或角色，本戰，力量+3000",
+    "trigger": "使至多1張我方廢棄區中費用5以下有「蛋頭」的角色登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-116",
+    "variant_id": "OP07-116",
+    "name": "焰裂斬",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "和之國",
+      "紅鞘九人眾"
+    ],
+    "effect": "主要：/反擊：至多1張我方領航或角色，本回合，力量+1000；之後，若對手生命值卡在2張以下時，將至多1張對手費用4以下的角色轉休",
+    "trigger": "將至多1張對手費用4以下的角色轉休",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-117",
+    "variant_id": "OP07-117",
+    "name": "蛋頭",
+    "category": "STAGE",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "蛋頭"
+    ],
+    "effect": "我方回合結束：若我方生命值卡在3張以下時，將至多1張費用5以下有「蛋頭」的角色重置",
+    "trigger": "使本卡登場",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-118",
+    "variant_id": "OP07-118",
+    "name": "薩波",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "登場時：可棄1手：KO對手至多1張費用5以下的角色和至多1張費用3以下的角色",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-118",
+    "variant_id": "OP07-118_p1",
+    "name": "薩波",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "登場時：可棄1手：KO對手至多1張費用5以下的角色和至多1張費用3以下的角色",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-119",
+    "variant_id": "OP07-119",
+    "name": "波特卡斯・D・艾斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "登場時：將至多1張我方牌頂卡加至生命頂；之後，若我方生命值卡在2張以下時，本角色，本回合，獲得速攻",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-119",
+    "variant_id": "OP07-119_p1",
+    "name": "波特卡斯・D・艾斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "10000",
+    "counter": "-",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "白鬍子海賊團"
+    ],
+    "effect": "登場時：將至多1張我方牌頂卡加至生命頂；之後，若我方生命值卡在2張以下時，本角色，本回合，獲得速攻",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP01-035",
+    "variant_id": "OP01-035_p2",
+    "name": "阿菊",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "1",
+    "features": [
+      "和之國",
+      "紅鞘九人眾"
+    ],
+    "effect": "咚‼×1攻擊時：每回合1次將至多1張對手費用5以下的角色轉休",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP01-073",
+    "variant_id": "OP01-073_p2",
+    "name": "唐吉訶德・多佛朗明哥",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "特",
+    "block": "1",
+    "features": [
+      "王下七武海",
+      "唐吉訶德海賊團"
+    ],
+    "effect": "防禦登場時：查看我方牌頂5張，並依任意順序變換排列置牌頂或下面",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP03-003",
+    "variant_id": "OP03-003_p1",
+    "name": "以藏",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "紅"
+    ],
+    "attribute": "射",
+    "block": "1",
+    "features": [
+      "和之國",
+      "白鬍子海賊團"
+    ],
+    "effect": "登場時：查看我方牌頂5張，公開至多1張除了「以藏」以外有「白鬍子海賊團」的卡片，並入手；之後，將其餘任意順序置牌底",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP03-078",
+    "variant_id": "OP03-078_p2",
+    "name": "一笑",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "1",
+    "features": [
+      "海軍"
+    ],
+    "effect": "咚‼×1我方回合：對手角色全數費用-3；登場時：若對手手牌有6張以上時，廢棄2張對手手牌",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP05-074",
+    "variant_id": "OP05-074_p3",
+    "name": "尤斯塔斯・基德",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "基德海賊團"
+    ],
+    "effect": "防禦我方回合：每回合1次我方場上的咚被放回咚‼牌組時，從咚‼牌組追加至多1張活動狀態的咚",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP06-101",
+    "variant_id": "OP06-101_p2",
+    "name": "阿娜",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "黃"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "登場時：至多1張我方領航或角色，本回合，獲得消失",
+    "trigger": "KO至多1張對手費用5以下的角色",
+    "source": "500年後的未來【OP-07】"
+  }
+]

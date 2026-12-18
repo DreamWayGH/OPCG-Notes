@@ -1,0 +1,538 @@
+[
+  {
+    "card_id": "OP08-001",
+    "variant_id": "OP08-001",
+    "name": "多尼多尼・喬巴",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "磁鼓王國",
+      "草帽一行人"
+    ],
+    "effect": "主動：每回合1次至多3名動物或磁鼓王國角色各附加1張休息咚",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-001",
+    "variant_id": "OP08-001_p1",
+    "name": "多尼多尼・喬巴",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紅",
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "磁鼓王國",
+      "草帽一行人"
+    ],
+    "effect": "主動：每回合1次至多3名動物或磁鼓王國角色各附加1張休息咚",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-021",
+    "variant_id": "OP08-021",
+    "name": "凱洛特",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "主動：每回合1次若場上有我方有「純毛族」的角色時，將至多1張對手費用5以下的角色轉休",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-021",
+    "variant_id": "OP08-021_p1",
+    "name": "凱洛特",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "主動：每回合1次若場上有我方有「純毛族」的角色時，將至多1張對手費用5以下的角色轉休",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-022",
+    "variant_id": "OP08-022",
+    "name": "犬嵐",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "純毛族",
+      "紅鞘九人眾"
+    ],
+    "effect": "登場時：若我方領航有「純毛族」時，至多2張對手休息狀態費用5以下的角色，對手下回合重整時仍休息",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-023",
+    "variant_id": "OP08-023",
+    "name": "凱洛特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "登場時：/攻擊時：至多1張對手休息狀態費用7以下的角色，對手下回合重整時仍休息",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-023",
+    "variant_id": "OP08-023_p1",
+    "name": "凱洛特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "登場時：/攻擊時：至多1張對手休息狀態費用7以下的角色，對手下回合重整時仍休息",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-024",
+    "variant_id": "OP08-024",
+    "name": "康斯洛特",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "攻擊時：至多1張對手休息狀態費用4以下的角色，對手下回合重整時仍休息",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-025",
+    "variant_id": "OP08-025",
+    "name": "西西利昂",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "登場時：至多1張對手休息狀態費用3以下的角色，對手下回合重整時仍休息",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-026",
+    "variant_id": "OP08-026",
+    "name": "喬凡尼",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "咚‼×1攻擊時：至多1張對手休息狀態費用1以下的角色，對手下回合重整時仍休息",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-027",
+    "variant_id": "OP08-027",
+    "name": "崔絲坦",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-028",
+    "variant_id": "OP08-028",
+    "name": "貓蝮蛇",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "純毛族",
+      "紅鞘九人眾"
+    ],
+    "effect": "登場時：若對手休息狀態的卡片有7張以上時，本角色，本回合，獲得速攻",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-029",
+    "variant_id": "OP08-029",
+    "name": "波哥姆斯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "純毛族",
+      "BIG MOM海賊團"
+    ],
+    "effect": "若本角色為活動狀態時，除了「波哥姆斯」以外我方費用3以下有「純毛族」的角色，不會因而遭到KO",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-030",
+    "variant_id": "OP08-030",
+    "name": "佩特羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "防禦KO時：選擇下列其中一項；・將至多1張對手咚轉休；・KO至多1張對手休息狀態費用6以下的角色",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-030",
+    "variant_id": "OP08-030_p1",
+    "name": "佩特羅",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "防禦KO時：選擇下列其中一項；・將至多1張對手咚轉休；・KO至多1張對手休息狀態費用6以下的角色",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-031",
+    "variant_id": "OP08-031",
+    "name": "米牙基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "登場時：至多1張我方費用2以下有「純毛族」的角色，重置",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-032",
+    "variant_id": "OP08-032",
+    "name": "米爾琪",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "主動：可將本角色轉休：若我方領航有「純毛族」時，將至多1張我方咚重置",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-033",
+    "variant_id": "OP08-033",
+    "name": "羅帝",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "登場時：若我方領航有「純毛族」、對手休息狀態的卡片有7張以上時，KO至多1張對手休息狀態費用2以下的角色",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-034",
+    "variant_id": "OP08-034",
+    "name": "萬妲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "登場時：查看我方牌頂5張，公開至多1張除了「萬妲」以外有「純毛族」的卡片，並入手；之後，將其餘任意順序置牌底",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-035",
+    "variant_id": "OP08-035",
+    "name": "BB",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-036",
+    "variant_id": "OP08-036",
+    "name": "電路月神",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "主要：對手休息狀態費用7以下的角色全數，對手下回合重整時仍休息",
+    "trigger": "將至多1張對手角色轉休",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-037",
+    "variant_id": "OP08-037",
+    "name": "佳魯丘",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "純毛族"
+    ],
+    "effect": "主要：可將1張我方有「純毛族」的角色轉休：將至多1張對手角色轉休",
+    "trigger": "抽1張",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-038",
+    "variant_id": "OP08-038",
+    "name": "我們不會出賣\"夥伴\"的!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "純毛族",
+      "紅鞘九人眾"
+    ],
+    "effect": "主要：可將2張我方角色轉休：我方角色全數，至對手下回合結束，不會因對手而遭到KO",
+    "trigger": "將至多1張對手費用3以下的角色轉休",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-039",
+    "variant_id": "OP08-039",
+    "name": "佐烏",
+    "category": "STAGE",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "動物"
+    ],
+    "effect": "主動：可將這張舞台卡轉休：若我方領航有「純毛族」時，將至多1張我方咚重置；我方回合結束：將至多1張我方有「純毛族」的角色重置",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "ST02-007",
+    "variant_id": "ST02-007_p3",
+    "name": "珠寶・波妮",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "綠"
+    ],
+    "attribute": "特",
+    "block": "1",
+    "features": [
+      "超新星",
+      "ボニー海賊団"
+    ],
+    "effect": "主動：①，可將本角色轉休：查看我方牌頂5張，公開至多1張有「超新星」的卡片，並入手；之後，將其餘任意順序置牌底",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  }
+]

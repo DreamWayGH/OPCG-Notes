@@ -1,0 +1,488 @@
+[
+  {
+    "card_id": "OP07-079",
+    "variant_id": "OP07-079",
+    "name": "羅布・路基",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "攻擊時：可將2張我方牌頂卡送墓：至多1張對手角色，本回合，費用-1",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-079",
+    "variant_id": "OP07-079_p1",
+    "name": "羅布・路基",
+    "category": "LEADER",
+    "life": "5",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "攻擊時：可將2張我方牌頂卡送墓：至多1張對手角色，本回合，費用-1",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-080",
+    "variant_id": "OP07-080",
+    "name": "卡古",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "登場時：可將2張我方廢棄區中有「CP」的卡片依任意順序置牌底：至多1張對手角色，本回合，費用-3",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-081",
+    "variant_id": "OP07-081",
+    "name": "卡莉法",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "咚‼×1我方回合：對手角色全數費用-1",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-082",
+    "variant_id": "OP07-082",
+    "name": "約翰船長",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "恐怖三桅帆船海賊團",
+      "原洛克斯海賊團"
+    ],
+    "effect": "登場時：將2張我方牌頂卡送墓，至多1張對手角色，本回合，費用-1",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-083",
+    "variant_id": "OP07-083",
+    "name": "月光・摩利亞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "王下七武海",
+      "恐怖三桅帆船海賊團"
+    ],
+    "effect": "主動：可將4張我方廢棄區中有「恐怖三桅帆船海賊團」的卡片依任意順序置牌底：本角色，本回合，獲得消失，力量+1000",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-084",
+    "variant_id": "OP07-084",
+    "name": "吉司蒙達",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "防禦",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-085",
+    "variant_id": "OP07-085",
+    "name": "絲媞希",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "登場時：可將1張我方角色送墓：KO至多1張對手角色",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-085",
+    "variant_id": "OP07-085_p1",
+    "name": "絲媞希",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "登場時：可將1張我方角色送墓：KO至多1張對手角色",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-086",
+    "variant_id": "OP07-086",
+    "name": "斯帕達姆",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "登場時：將2張我方牌頂卡送墓，至多1張對手角色，本回合，費用-2",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-087",
+    "variant_id": "OP07-087",
+    "name": "巴斯卡比爾",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "3000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "世界政府"
+    ],
+    "effect": "我方回合：若場上有對手費用0的角色時，本角色的力量+3000",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-088",
+    "variant_id": "OP07-088",
+    "name": "哈德利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "動物",
+      "CP0"
+    ],
+    "effect": "我方回合：登場時：至多1張我方「羅布・路基」，本回合，力量+2000",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-089",
+    "variant_id": "OP07-089",
+    "name": "馬赫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "8000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-090",
+    "variant_id": "OP07-090",
+    "name": "摩甘茲",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "記者"
+    ],
+    "effect": "登場時：對手廢棄1張自身的手牌，並公開手牌；之後，對手抽1張",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-091",
+    "variant_id": "OP07-091",
+    "name": "蒙其・D・魯夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "草帽一行人"
+    ],
+    "effect": "攻擊時：將至多1張對手費用2以下的角色送墓；之後，將我方廢棄區中費用4以上任意張數的角色依任意順序置牌底；每放置3張，本角色，本回合，力量+1000",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-092",
+    "variant_id": "OP07-092",
+    "name": "約賽夫",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "1",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "登場時：可將2張我方廢棄區中有「CP」的卡片依任意順序置牌底：KO至多1張對手費用1以下的角色",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-093",
+    "variant_id": "OP07-093",
+    "name": "羅布・路基",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "CP0"
+    ],
+    "effect": "登場時：可將3張我方廢棄區中的卡片依任意順序置牌底：對手廢棄1張自身的手牌；之後，將至多1張對手廢棄區中的卡片置牌底",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-094",
+    "variant_id": "OP07-094",
+    "name": "剃",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "CP9"
+    ],
+    "effect": "反擊：至多1張我方領航或角色，本戰，力量+2000；之後，若我方廢棄區有10張以上卡片時，將至多1張我方包含『CP」的角色回手",
+    "trigger": "將至多1張我方角色回手",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-095",
+    "variant_id": "OP07-095",
+    "name": "鐵塊",
+    "category": "EVENT",
+    "life": null,
+    "cost": "2",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "CP9"
+    ],
+    "effect": "反擊：至多1張我方領航或角色，本戰，力量+4000；之後，若我方廢棄區有10張以上卡片時，該張卡片，本戰，力量+2000",
+    "trigger": "至多1張我方領航或角色，本回合，力量+1000",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-096",
+    "variant_id": "OP07-096",
+    "name": "嵐腳",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "CP9"
+    ],
+    "effect": "主要：抽1張；之後，若我方廢棄區有10張以上卡片時，至多1張對手角色，本回合，費用-3",
+    "trigger": "KO至多1張對手費用3以下的角色",
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-118",
+    "variant_id": "OP07-118",
+    "name": "薩波",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "登場時：可棄1手：KO對手至多1張費用5以下的角色和至多1張費用3以下的角色",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP07-118",
+    "variant_id": "OP07-118_p1",
+    "name": "薩波",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "革命軍"
+    ],
+    "effect": "登場時：可棄1手：KO對手至多1張費用5以下的角色和至多1張費用3以下的角色",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  },
+  {
+    "card_id": "OP03-078",
+    "variant_id": "OP03-078_p2",
+    "name": "一笑",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "8",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "1",
+    "features": [
+      "海軍"
+    ],
+    "effect": "咚‼×1我方回合：對手角色全數費用-3；登場時：若對手手牌有6張以上時，廢棄2張對手手牌",
+    "trigger": null,
+    "source": "500年後的未來【OP-07】"
+  }
+]

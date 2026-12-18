@@ -1,0 +1,625 @@
+[
+  {
+    "card_id": "OP08-057",
+    "variant_id": "OP08-057",
+    "name": "KING",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫",
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "百獸海賊團"
+    ],
+    "effect": "主動：每回合1次咚‼-2：選擇下列其中一項；・若我方手牌在5張以下時，抽1張；・至多1張對手角色，本回合，費用-2",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-057",
+    "variant_id": "OP08-057_p1",
+    "name": "KING",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫",
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "百獸海賊團"
+    ],
+    "effect": "主動：每回合1次咚‼-2：選擇下列其中一項；・若我方手牌在5張以下時，抽1張；・至多1張對手角色，本回合，費用-2",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-058",
+    "variant_id": "OP08-058",
+    "name": "夏洛特・普琳",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫",
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "攻擊時：可將2張我方生命值區上面的卡片翻成正面朝上：從咚‼牌組追加至多1張休息狀態的咚",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-058",
+    "variant_id": "OP08-058_p1",
+    "name": "夏洛特・普琳",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫",
+      "黃"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "攻擊時：可將2張我方生命值區上面的卡片翻成正面朝上：從咚‼牌組追加至多1張休息狀態的咚",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-059",
+    "variant_id": "OP08-059",
+    "name": "亞爾貝魯",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "明月族",
+      "百獸海賊團"
+    ],
+    "effect": "主動：可將本角色送墓：若我方領航有「百獸海賊團」、我方場上有10張咚時，使至多1張我方手牌中費用7以下的「KING」登場",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-060",
+    "variant_id": "OP08-060",
+    "name": "KING",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "8000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "百獸海賊團"
+    ],
+    "effect": "登場時：咚‼-1：若對手場上有5張以上咚時，本角色，本回合，獲得速攻",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-061",
+    "variant_id": "OP08-061",
+    "name": "夏洛特・歐本",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "攻擊時：咚‼-1：KO至多1張對手費用3以下的角色",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-062",
+    "variant_id": "OP08-062",
+    "name": "夏洛特・卡塔克利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "2",
+    "power": "3000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "主動：可將本角色送墓：若我方領航有「BIG MOM海賊團」時，使至多1張我方手牌中費用3以上、但是數值在對手場上的咚張數以下的「夏洛特・卡塔克利」登場",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-063",
+    "variant_id": "OP08-063",
+    "name": "夏洛特・卡塔克利",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "登場時：可將1張我方生命值區上面的卡片翻成背面朝上：從我方咚‼牌組追加至多1張活動狀態的咚",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-064",
+    "variant_id": "OP08-064",
+    "name": "夏洛特・慨烈卡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "主動：每回合1次咚‼-1：使至多1張我方手牌中的「餅乾士兵」登場",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-065",
+    "variant_id": "OP08-065",
+    "name": "夏洛特・斯姆吉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "9000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-066",
+    "variant_id": "OP08-066",
+    "name": "夏洛特・布璃叡",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "1000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "防禦KO時：從咚‼牌組追加至多1張休息狀態的咚",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-067",
+    "variant_id": "OP08-067",
+    "name": "夏洛特・普琳",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "我方回合：每回合1次我方場上的咚被放回咚‼牌組時，從咚‼牌組追加至多1張休息狀態的咚",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-067",
+    "variant_id": "OP08-067_p1",
+    "name": "夏洛特・普琳",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "知",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "我方回合：每回合1次我方場上的咚被放回咚‼牌組時，從咚‼牌組追加至多1張休息狀態的咚",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-068",
+    "variant_id": "OP08-068",
+    "name": "夏洛特・裴洛斯培勒",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "KO時：從咚‼牌組追加至多1張休息狀態的咚",
+    "trigger": "咚‼-1：使本卡登場",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-069",
+    "variant_id": "OP08-069",
+    "name": "夏洛特・莉莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "前洛克斯海賊團",
+      "BIG MOM海賊團"
+    ],
+    "effect": "登場時：咚‼-1,可棄1手：將至多1張我方牌頂卡加至生命頂；之後，將至多1張對手費用6以下的角色，以正面朝上加入對手生命值區上面或下面",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-069",
+    "variant_id": "OP08-069_p1",
+    "name": "夏洛特・莉莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "9",
+    "power": "9000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "前洛克斯海賊團",
+      "BIG MOM海賊團"
+    ],
+    "effect": "登場時：咚‼-1,可棄1手：將至多1張我方牌頂卡加至生命頂；之後，將至多1張對手費用6以下的角色，以正面朝上加入對手生命值區上面或下面",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-070",
+    "variant_id": "OP08-070",
+    "name": "塔馬哥男爵",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "4000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "防禦KO時：咚‼-1：使至多1張我方手牌中費用5以下的「雛鳥子爵」登場",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-071",
+    "variant_id": "OP08-071",
+    "name": "公雞伯爵",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "對手回合：KO時：咚‼-1：使至多1張我方牌組中費用4以下的「塔馬哥男爵」登場；之後，將牌組洗牌",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-072",
+    "variant_id": "OP08-072",
+    "name": "餅乾士兵",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "斬",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "在規則上，本卡可不限張數放入牌組中；防禦",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-073",
+    "variant_id": "OP08-073",
+    "name": "雛鳥子爵",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "對手回合：KO時：咚‼-1：使至多1張我方牌組中費用6以下的「公雞伯爵」登場；之後，將牌組洗牌",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-074",
+    "variant_id": "OP08-074",
+    "name": "黑瑪麗亞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "百獸海賊團"
+    ],
+    "effect": "主動：每回合1次若場上沒有我方其他的角色「黑瑪麗亞」時，從咚‼牌組追加至多5張休息狀態的咚；之後，這回合結束時，將咚放回咚牌組，使我方場上的咚和對手場上的咚張數一樣",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-074",
+    "variant_id": "OP08-074_p1",
+    "name": "黑瑪麗亞",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "特",
+    "block": "2",
+    "features": [
+      "百獸海賊團"
+    ],
+    "effect": "主動：每回合1次若場上沒有我方其他的角色「黑瑪麗亞」時，從咚‼牌組追加至多5張休息狀態的咚；之後，這回合結束時，將咚放回咚牌組，使我方場上的咚和對手場上的咚張數一樣",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-075",
+    "variant_id": "OP08-075",
+    "name": "糖果處女",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "BIG MOM海賊團"
+    ],
+    "effect": "主要：咚‼-1：將至多1張對手費用2以下的角色轉休；之後，將我方生命值卡全數翻成背面朝上",
+    "trigger": "從咚‼牌組追加至多1張活動狀態的咚",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-076",
+    "variant_id": "OP08-076",
+    "name": "好吃到要死了♡",
+    "category": "EVENT",
+    "life": null,
+    "cost": "3",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "四皇",
+      "BIG MOM海賊團"
+    ],
+    "effect": "主要：從咚‼牌組追加至多1張活動狀態的咚；之後，若場上有對手力量6000以上的角色時，從咚‼牌組追加至多1張活動狀態的咚",
+    "trigger": "從咚‼牌組追加至多1張活動狀態的咚",
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-077",
+    "variant_id": "OP08-077",
+    "name": "霸海",
+    "category": "EVENT",
+    "life": null,
+    "cost": "6",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "",
+    "block": "2",
+    "features": [
+      "四皇",
+      "百獸海賊團",
+      "BIG MOM海賊團"
+    ],
+    "effect": "主要：咚‼-2：若我方領航有「百獸海賊團」或「BIG MOM海賊團」時，KO至多2張對手費用6以下的角色",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-119",
+    "variant_id": "OP08-119",
+    "name": "海道＆莉莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打/特",
+    "block": "2",
+    "features": [
+      "四皇",
+      "百獸海賊團",
+      "BIG MOM海賊團"
+    ],
+    "effect": "攻擊時：咚‼-10：除了本角色以外，KO全數的角色；之後，將至多1張我方牌頂卡加至生命頂，並將至多1張對手生命值區上面的卡片送墓",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "OP08-119",
+    "variant_id": "OP08-119_p1",
+    "name": "海道＆莉莉",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "10",
+    "power": "12000",
+    "counter": "-",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打/特",
+    "block": "2",
+    "features": [
+      "四皇",
+      "百獸海賊團",
+      "BIG MOM海賊團"
+    ],
+    "effect": "攻擊時：咚‼-10：除了本角色以外，KO全數的角色；之後，將至多1張我方牌頂卡加至生命頂，並將至多1張對手生命值區上面的卡片送墓",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  },
+  {
+    "card_id": "ST04-005",
+    "variant_id": "ST04-005_p3",
+    "name": "QUEEN",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "紫"
+    ],
+    "attribute": "打",
+    "block": "1",
+    "features": [
+      "百獸海賊團"
+    ],
+    "effect": "防禦登場時：咚‼-1：抽2張，並棄1手",
+    "trigger": null,
+    "source": "兩位傳奇【OP-08】"
+  }
+]
