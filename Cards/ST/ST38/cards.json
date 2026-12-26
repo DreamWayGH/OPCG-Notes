@@ -1,0 +1,728 @@
+[
+  {
+    "card_id": "ST38-001",
+    "variant_id": "ST38-001",
+    "name": "Mr.0(克洛克達爾)",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "【攻擊時】可以廢棄1張自己的手牌：抽1張卡片。\n【啟動主要】【每回合1次】可以KO1張自己原本費用3以上擁有包含『B・W』特徵的角色卡：抽1張卡片。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-001",
+    "variant_id": "ST38-001_p1",
+    "name": "Mr.0(克洛克達爾)",
+    "category": "LEADER",
+    "life": "4",
+    "cost": null,
+    "power": "5000",
+    "counter": "-",
+    "colors": [
+      "藍",
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "【攻擊時】可以廢棄1張自己的手牌：抽1張卡片。\n【啟動主要】【每回合1次】可以KO1張自己原本費用3以上擁有包含『B・W』特徵的角色卡：抽1張卡片。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-002",
+    "variant_id": "ST38-002",
+    "name": "Miss星期三",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-002",
+    "variant_id": "ST38-002_p1",
+    "name": "Miss星期三",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "2000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-003",
+    "variant_id": "ST38-003",
+    "name": "Miss All星期天",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【登場時】對手廢棄1張自身的手牌。\n【KO時】使最多1張自己手牌中除了「Miss All星期天」以外費用5以下擁有包含『B・W』特徵的角色卡登場。之後，最多1張對手的角色卡，在這個回合，力量值-2000。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-003",
+    "variant_id": "ST38-003_p1",
+    "name": "Miss All星期天",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【登場時】對手廢棄1張自身的手牌。\n【KO時】使最多1張自己手牌中除了「Miss All星期天」以外費用5以下擁有包含『B・W』特徵的角色卡登場。之後，最多1張對手的角色卡，在這個回合，力量值-2000。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-004",
+    "variant_id": "ST38-004",
+    "name": "Miss黃金週(瑪莉安奴)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【登場時】/【KO時】將最多1張費用2以下的角色卡放回持有者的手牌。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-004",
+    "variant_id": "ST38-004_p1",
+    "name": "Miss黃金週(瑪莉安奴)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "知",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【登場時】/【KO時】將最多1張費用2以下的角色卡放回持有者的手牌。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-005",
+    "variant_id": "ST38-005",
+    "name": "Miss雙手指(薩菈)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)\n【登場時】/【KO時】從自己的卡組上面查看3張卡片，並任意變換排列順序放到卡組上面或下面。之後，抽1張卡片，並廢棄1張自己的手牌。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-005",
+    "variant_id": "ST38-005_p1",
+    "name": "Miss雙手指(薩菈)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)\n【登場時】/【KO時】從自己的卡組上面查看3張卡片，並任意變換排列順序放到卡組上面或下面。之後，抽1張卡片，並廢棄1張自己的手牌。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-006",
+    "variant_id": "ST38-006",
+    "name": "Miss情人節(米琪塔)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【KO時】若自己的領航卡擁有包含『B・W』特徵時，抽2張卡片。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-006",
+    "variant_id": "ST38-006_p1",
+    "name": "Miss情人節(米琪塔)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "5000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【KO時】若自己的領航卡擁有包含『B・W』特徵時，抽2張卡片。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-007",
+    "variant_id": "ST38-007",
+    "name": "Miss聖誕節(多蘿菲)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)\n【KO時】若自己的手牌在4張以下時，抽1張卡片。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-007",
+    "variant_id": "ST38-007_p1",
+    "name": "Miss聖誕節(多蘿菲)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "2000",
+    "counter": "1000",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【防禦】(對手攻擊後，將這張卡片置為休息狀態即可使攻擊的對象換成這張卡片)\n【KO時】若自己的手牌在4張以下時，抽1張卡片。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-008",
+    "variant_id": "ST38-008",
+    "name": "Mr.0(克洛克達爾)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "【登場時】/【KO時】選擇下列其中一項。\n・使最多1張自己廢棄區中費用5以下擁有包含『B・W』特徵的角色卡登場。\n・KO最多1張對手費用5以下的角色卡。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-008",
+    "variant_id": "ST38-008_p1",
+    "name": "Mr.0(克洛克達爾)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "7",
+    "power": "7000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "【登場時】/【KO時】選擇下列其中一項。\n・使最多1張自己廢棄區中費用5以下擁有包含『B・W』特徵的角色卡登場。\n・KO最多1張對手費用5以下的角色卡。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-009",
+    "variant_id": "ST38-009",
+    "name": "Mr.1(達茲・波涅士)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "若自己廢棄區有10張以上卡片時，這張角色卡獲得【速攻】。\n(這張卡片在登場的回合即可攻擊)",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-009",
+    "variant_id": "ST38-009_p1",
+    "name": "Mr.1(達茲・波涅士)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "斬",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "若自己廢棄區有10張以上卡片時，這張角色卡獲得【速攻】。\n(這張卡片在登場的回合即可攻擊)",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-010",
+    "variant_id": "ST38-010",
+    "name": "Mr.2・馮・克雷(班薩姆)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【KO時】使最多1張自己手牌中費用5以下擁有包含『B・W』特徵的角色卡登場。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-010",
+    "variant_id": "ST38-010_p1",
+    "name": "Mr.2・馮・克雷(班薩姆)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【KO時】使最多1張自己手牌中費用5以下擁有包含『B・W』特徵的角色卡登場。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-011",
+    "variant_id": "ST38-011",
+    "name": "Mr.3(賈爾迪諾)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【登場時】抽1張卡片，並廢棄1張自己的手牌。\n【KO時】KO最多1張對手費用2以下的角色卡。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-011",
+    "variant_id": "ST38-011_p1",
+    "name": "Mr.3(賈爾迪諾)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "3",
+    "power": "2000",
+    "counter": "2000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【登場時】抽1張卡片，並廢棄1張自己的手牌。\n【KO時】KO最多1張對手費用2以下的角色卡。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-012",
+    "variant_id": "ST38-012",
+    "name": "Mr.4(貝布)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【啟動主要】【每回合1次】可將2張自己廢棄區中擁有包含『B・W』特徵的卡片依任意順序放置在卡組下面：這張角色卡，在下一個對手結束階段結束前，力量值+2000。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-012",
+    "variant_id": "ST38-012_p1",
+    "name": "Mr.4(貝布)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "5",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【啟動主要】【每回合1次】可將2張自己廢棄區中擁有包含『B・W』特徵的卡片依任意順序放置在卡組下面：這張角色卡，在下一個對手結束階段結束前，力量值+2000。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-013",
+    "variant_id": "ST38-013",
+    "name": "Mr.5(傑姆)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有包含『B・W』特徵、場上有2張以上對手原本費用4以上的角色卡時，KO最多1張對手費用5以下的角色卡。。\n【KO時】若對手的手牌有6張以上時，對手廢棄2張自身的手牌。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-013",
+    "variant_id": "ST38-013_p1",
+    "name": "Mr.5(傑姆)",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "6",
+    "power": "7000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "特",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "【登場時】若自己的領航卡擁有包含『B・W』特徵、場上有2張以上對手原本費用4以上的角色卡時，KO最多1張對手費用5以下的角色卡。。\n【KO時】若對手的手牌有6張以上時，對手廢棄2張自身的手牌。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-014",
+    "variant_id": "ST38-014",
+    "name": "Mr.9",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-014",
+    "variant_id": "ST38-014_p1",
+    "name": "Mr.9",
+    "category": "CHARACTER",
+    "life": null,
+    "cost": "4",
+    "power": "6000",
+    "counter": "1000",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "打",
+    "block": "5",
+    "features": [
+      "B・W"
+    ],
+    "effect": "-",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-015",
+    "variant_id": "ST38-015",
+    "name": "別太自以為是了小人物……",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "【主要】若自己的領航卡擁有包含『B・W』特徵時，將最多1張費用2以下的角色卡放回持有者的手牌或卡組下面。\n【反擊】自己的領航卡，在這場對戰中，力量值+3000。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-015",
+    "variant_id": "ST38-015_p1",
+    "name": "別太自以為是了小人物……",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "藍"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "【主要】若自己的領航卡擁有包含『B・W』特徵時，將最多1張費用2以下的角色卡放回持有者的手牌或卡組下面。\n【反擊】自己的領航卡，在這場對戰中，力量值+3000。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-016",
+    "variant_id": "ST38-016",
+    "name": "你以為本大爺是誰啊!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "【主要】可將1張自己的咚‼卡置為休息狀態：將最多1張自己廢棄區中擁有包含『B・W』特徵的卡片，加入手牌。\n【反擊】若自己廢棄區有10張以上卡片時，最多1張自己的領航卡或角色卡，在這場對戰中，力量值+4000。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-016",
+    "variant_id": "ST38-016_p1",
+    "name": "你以為本大爺是誰啊!!!",
+    "category": "EVENT",
+    "life": null,
+    "cost": "1",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "【主要】可將1張自己的咚‼卡置為休息狀態：將最多1張自己廢棄區中擁有包含『B・W』特徵的卡片，加入手牌。\n【反擊】若自己廢棄區有10張以上卡片時，最多1張自己的領航卡或角色卡，在這場對戰中，力量值+4000。",
+    "trigger": null,
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-017",
+    "variant_id": "ST38-017",
+    "name": "勝負分曉了 毒素很快就會蔓延全身",
+    "category": "EVENT",
+    "life": null,
+    "cost": "5",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "【主要】KO最多1張對手費用5以下的角色卡。之後，KO最多1張自己擁有包含『B・W』特徵的角色卡。",
+    "trigger": "【觸發器】發動這張卡片的【主要】效果。",
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  },
+  {
+    "card_id": "ST38-017",
+    "variant_id": "ST38-017_p1",
+    "name": "勝負分曉了 毒素很快就會蔓延全身",
+    "category": "EVENT",
+    "life": null,
+    "cost": "5",
+    "power": "-",
+    "counter": "-",
+    "colors": [
+      "黑"
+    ],
+    "attribute": "",
+    "block": "5",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "effect": "【主要】KO最多1張對手費用5以下的角色卡。之後，KO最多1張自己擁有包含『B・W』特徵的角色卡。",
+    "trigger": "【觸發器】發動這張卡片的【主要】效果。",
+    "source": "起始牌組 巴洛克華克【ST-38】"
+  }
+]
