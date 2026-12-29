@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OPCG-Notes 快速搜尋</title>
+    <style>
+      :root {
+        --bg: #f6f7f9;
+        --card: #fff;
+        --fg: #222;
+        --line: #dde1e6;
+        --muted: #667;
+        --accent: #2563eb;
+        --soft: #eef1f5;
+        --soft2: #f8f9fb;
+        --mark: #ffe58a;
+        --warn-bg: #fff7e6;
+        --warn-line: #f0d58c;
+        color-scheme: light;
+      }
+      :root[data-theme="dark"] {
+        --bg: #16181d;
+        --card: #1f2229;
+        --fg: #e4e6eb;
+        --line: #353a44;
+        --muted: #9aa3b2;
+        --accent: #6ea8ff;
+        --soft: #2a2e37;
+        --soft2: #252831;
+        --mark: #8a6d00;
+        --warn-bg: #3a3020;
+        --warn-line: #6b5a2a;
+        color-scheme: dark;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: system-ui, "Microsoft JhengHei", sans-serif;
+        background: var(--bg);
+        color: var(--fg);
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        background: var(--card);
+        border-bottom: 1px solid var(--line);
+        padding: 12px 16px;
+      }
+      #themeBtn {
+        float: right;
+        cursor: pointer;
+      }
+      h1 {
+        font-size: 18px;
+        margin: 0 0 8px;
+      }
+      .row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: center;
+      }
+      input[type="search"] {
+        flex: 1 1 320px;
+        padding: 8px 10px;
+        font-size: 16px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+      }
+      input[type="search"],
+      select,
+      button {
+        background: var(--card);
+        color: var(--fg);
+      }
+      select,
+      button {
+        padding: 6px 8px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        font-size: 14px;
+      }
+      button.tab {
+        cursor: pointer;
+      }
+      button.tab.active {
+        background: var(--accent);
+        color: #fff;
+        border-color: var(--accent);
+      }
+      #status {
+        color: var(--muted);
+        font-size: 13px;
+        margin-top: 6px;
+      }
+      #loader {
+        display: none;
+        margin-top: 8px;
+        padding: 8px;
+        background: var(--warn-bg);
+        border: 1px solid var(--warn-line);
+        border-radius: 6px;
+        font-size: 14px;
+      }
+      main {
+        padding: 12px 16px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+        gap: 10px;
+      }
+      .item {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 10px 12px;
+        font-size: 14px;
+        line-height: 1.5;
+      }
+      .item h3 {
+        margin: 0 0 4px;
+        font-size: 15px;
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .tag {
+        display: inline-block;
+        padding: 0 6px;
+        margin: 2px 4px 2px 0;
+        border-radius: 4px;
+        background: var(--soft);
+        font-size: 12px;
+      }
+      .c-紅 {
+        background: #fde2e2;
+      }
+      .c-綠 {
+        background: #dcf5e3;
+      }
+      .c-藍 {
+        background: #dce8fd;
+      }
+      .c-紫 {
+        background: #efe1fb;
+      }
+      .c-黑 {
+        background: #ddd;
+      }
+      .c-黃 {
+        background: #fdf3c7;
+      }
+      [data-theme="dark"] .c-紅 {
+        background: #5a2626;
+      }
+      [data-theme="dark"] .c-綠 {
+        background: #1f4a2c;
+      }
+      [data-theme="dark"] .c-藍 {
+        background: #22385e;
+      }
+      [data-theme="dark"] .c-紫 {
+        background: #43295a;
+      }
+      [data-theme="dark"] .c-黑 {
+        background: #000;
+      }
+      [data-theme="dark"] .c-黃 {
+        background: #5a4a12;
+      }
+      .label {
+        color: var(--muted);
+      }
+      mark {
+        background: var(--mark);
+        color: inherit;
+        padding: 0;
+      }
+      .snip {
+        margin: 4px 0 0;
+        padding: 4px 8px;
+        background: var(--soft2);
+        border-left: 3px solid var(--line);
+        white-space: pre-wrap;
+        font-size: 13px;
+      }
+      a {
+        color: var(--accent);
+      }
+      .hidden {
+        display: none !important;
+      }
+      #reader {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 12px 20px;
+      }
+      .md {
+        line-height: 1.7;
+        font-size: 15px;
+      }
+      .md h1,
+      .md h2,
+      .md h3 {
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 4px;
+      }
+      .md table {
+        border-collapse: collapse;
+        margin: 8px 0;
+        display: block;
+        overflow-x: auto;
+      }
+      .md th,
+      .md td {
+        border: 1px solid var(--line);
+        padding: 4px 8px;
+      }
+      .md th {
+        background: var(--soft);
+      }
+      .md code {
+        background: var(--soft);
+        padding: 1px 4px;
+        border-radius: 4px;
+      }
+      .md pre {
+        background: var(--soft);
+        padding: 8px;
+        overflow-x: auto;
+        white-space: pre-wrap;
+      }
+      .md blockquote {
+        margin: 8px 0;
+        padding: 4px 12px;
+        border-left: 4px solid var(--line);
+        color: var(--muted);
+      }
+    </style>
+    <script>
+      // Apply theme before render to avoid a flash of the wrong theme.
+      document.documentElement.dataset.theme =
+        localStorage.getItem("theme") ||
+        (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
+  </head>
+  <body>
+    <header>
+      <button id="themeBtn"></button>
+      <h1>OPCG-Notes 快速搜尋</h1>
+      <div class="row">
+        <button class="tab active" data-tab="cards">卡牌</button>
+        <button class="tab" data-tab="notes">筆記</button>
+        <input
+          id="q"
+          type="search"
+          placeholder="卡號、卡名、特徵、效果、筆記內容…（空白分隔多個關鍵字）"
+          autofocus
+        />
+      </div>
+      <div class="row" id="cardFilters" style="margin-top: 8px">
+        <select id="fColor">
+          <option value="">全部顏色</option>
+        </select>
+        <select id="fCat">
+          <option value="">全部類別</option>
+        </select>
+        <select id="fCost">
+          <option value="">全部費用</option>
+        </select>
+        <select id="fPack">
+          <option value="">全部卡包</option>
+        </select>
+        <label><input type="checkbox" id="fNoVariant" /> 隱藏異圖</label>
+        <label><input type="checkbox" id="fTrigger" /> 僅有 Trigger</label>
+      </div>
+      <div id="loader">
+        無法直接讀取資料（以 file://
+        開啟時瀏覽器會封鎖讀取）。請選擇本專案資料夾：
+        <input type="file" id="dirPicker" webkitdirectory multiple />
+        <div class="meta">
+          或在專案目錄執行 <code>python -m http.server</code> 後開啟
+          http://localhost:8000/search.html
+        </div>
+      </div>
+      <div id="status">載入中…</div>
+    </header>
+    <main>
+      <div id="cardsView" class="grid"></div>
+      <div id="notesView" class="hidden"></div>
+      <div id="reader" class="hidden">
+        <button id="backBtn">← 返回搜尋結果</button>
+        <div class="meta" id="readerPath" style="margin-top: 6px"></div>
+        <article id="readerBody" class="md"></article>
+      </div>
+    </main>
+    <script>
+      const COLOR_DIRS = new Set([
+        "red",
+        "blue",
+        "green",
+        "purple",
+        "black",
+        "yellow",
+      ]);
+      const INDEX_FILE = "OPCG對戰心得索引.md";
+      const MAX_CARDS = 300;
+
+      let cards = [];
+      let notes = [];
+      let tab = "cards";
+      let currentNote = "";
+
+      const $ = (id) => document.getElementById(id);
+      const esc = (s) =>
+        String(s ?? "").replace(
+          /[&<>"']/g,
+          (c) =>
+            ({
+              "&": "&amp;",
+              "<": "&lt;",
+              ">": "&gt;",
+              '"': "&quot;",
+              "'": "&#39;",
+            })[c],
+        );
+      const terms = () =>
+        $("q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+      function highlight(text, ts) {
+        const s = String(text ?? "");
+        if (!ts.length) return esc(s);
+        const re = new RegExp("(" + ts.map(escRe).join("|") + ")", "gi");
+        return s
+          .split(re)
+          .map((part, i) =>
+            i % 2 ? "<mark>" + esc(part) + "</mark>" : esc(part),
+          )
+          .join("");
+      }
+
+      // Pack-level cards.json only; color sub-folders duplicate the same cards.
+      function isPackFile(path) {
+        const parts = path.split("/");
+        return (
+          parts[0] === "Cards" &&
+          parts.at(-1) === "cards.json" &&
+          !COLOR_DIRS.has(parts.at(-2))
+        );
+      }
+
+      function packOf(path) {
+        return path.split("/").at(-2);
+      }
+
+      function addCards(path, list) {
+        const pack = packOf(path);
+        for (const c of list) {
+          c._pack = pack;
+          c._text = [
+            c.card_id,
+            c.variant_id,
+            c.name,
+            c.category,
+            (c.colors || []).join(" "),
+            c.attribute,
+            (c.features || []).join(" "),
+            c.effect,
+            c.trigger,
+            c.source,
+          ]
+            .join(" ")
+            .toLowerCase();
+          cards.push(c);
+        }
+      }
+
+      function addNote(path, text) {
+        notes.push({ path, text, lower: text.toLowerCase() });
+      }
+
+      async function loadViaFetch() {
+        const indexText = await (await fetch(encodeURI(INDEX_FILE))).text();
+        const links = new Set([
+          INDEX_FILE,
+          "紀錄方式.md",
+          "目前使用牌組.md",
+          "單場紀錄模板.md",
+          "對戰組合模板.md",
+        ]);
+        for (const m of indexText.matchAll(
+          /\]\(\.?\/?([^)#\s]+\.(?:md|json))\)/g,
+        ))
+          links.add(decodeURI(m[1]));
+        await Promise.all(
+          [...links].map(async (path) => {
+            const res = await fetch(encodeURI(path));
+            if (!res.ok) return;
+            if (path.endsWith(".md")) addNote(path, await res.text());
+            else if (isPackFile(path)) addCards(path, await res.json());
+          }),
+        );
+      }
+
+      async function loadViaPicker(files) {
+        cards = [];
+        notes = [];
+        await Promise.all(
+          [...files].map(async (f) => {
+            const path = f.webkitRelativePath.split("/").slice(1).join("/");
+            if (path.endsWith(".md")) addNote(path, await f.text());
+            else if (isPackFile(path)) {
+              try {
+                addCards(path, JSON.parse(await f.text()));
+              } catch {
+                console.warn("JSON 讀取失敗", path);
+              }
+            }
+          }),
+        );
+        ready();
+      }
+
+      function fillSelect(id, values) {
+        const sel = $(id);
+        sel.length = 1;
+        for (const v of values) sel.add(new Option(v, v));
+      }
+
+      function ready() {
+        const uniq = (f) => [
+          ...new Set(cards.flatMap(f).filter((v) => v != null && v !== "")),
+        ];
+        fillSelect(
+          "fColor",
+          uniq((c) => c.colors || []),
+        );
+        fillSelect("fCat", uniq((c) => [c.category]).sort());
+        fillSelect(
+          "fCost",
+          uniq((c) => [c.cost]).sort((a, b) => a - b),
+        );
+        fillSelect("fPack", uniq((c) => [c._pack]).sort());
+        notes.sort((a, b) => a.path.localeCompare(b.path));
+        $("loader").style.display =
+          cards.length || notes.length ? "none" : "block";
+        render();
+      }
+
+      function renderCards() {
+        const ts = terms();
+        const color = $("fColor").value,
+          cat = $("fCat").value,
+          cost = $("fCost").value,
+          pack = $("fPack").value;
+        const noVar = $("fNoVariant").checked,
+          onlyTrig = $("fTrigger").checked;
+        const hits = cards.filter(
+          (c) =>
+            (!color || (c.colors || []).includes(color)) &&
+            (!cat || c.category === cat) &&
+            (!cost || c.cost === cost) &&
+            (!pack || c._pack === pack) &&
+            (!noVar || c.variant_id === c.card_id) &&
+            (!onlyTrig || c.trigger) &&
+            ts.every((t) => c._text.includes(t)),
+        );
+        $("status").textContent =
+          `卡牌 ${hits.length} / ${cards.length} 筆` +
+          (hits.length > MAX_CARDS ? `（僅顯示前 ${MAX_CARDS} 筆）` : "");
+        $("cardsView").innerHTML = hits
+          .slice(0, MAX_CARDS)
+          .map(
+            (c) => `
+    <div class="item">
+      <h3>${highlight(c.name, ts)}</h3>
+      <div class="meta">${highlight(c.variant_id || c.card_id, ts)} · ${esc(c.category)} · ${esc(c._pack)}</div>
+      <div>${(c.colors || []).map((x) => `<span class="tag c-${esc(x)}">${esc(x)}</span>`).join("")}
+        ${c.life != null ? `<span class="tag">生命 ${esc(c.life)}</span>` : ""}
+        ${c.cost != null ? `<span class="tag">費用 ${esc(c.cost)}</span>` : ""}
+        ${c.power != null ? `<span class="tag">力量 ${esc(c.power)}</span>` : ""}
+        ${c.counter && c.counter !== "-" ? `<span class="tag">反擊 ${esc(c.counter)}</span>` : ""}
+        ${c.attribute ? `<span class="tag">${esc(c.attribute)}</span>` : ""}
+      </div>
+      ${(c.features || []).length ? `<div><span class="label">特徵：</span>${highlight(c.features.join("／"), ts)}</div>` : ""}
+      ${c.effect ? `<div><span class="label">效果：</span>${highlight(c.effect, ts)}</div>` : ""}
+      ${c.trigger ? `<div><span class="label">Trigger：</span>${highlight(c.trigger, ts)}</div>` : ""}
+      <div class="meta">${esc(c.source)}</div>
+    </div>`,
+          )
+          .join("");
+      }
+
+      function renderNotes() {
+        const ts = terms();
+        const hits = notes.filter((n) =>
+          ts.every(
+            (t) => n.lower.includes(t) || n.path.toLowerCase().includes(t),
+          ),
+        );
+        $("status").textContent = `筆記 ${hits.length} / ${notes.length} 份`;
+        $("notesView").innerHTML = hits
+          .map((n) => {
+            const lines = ts.length
+              ? n.text
+                  .split(/\r?\n/)
+                  .filter((l) => ts.some((t) => l.toLowerCase().includes(t)))
+                  .slice(0, 8)
+              : [];
+            return `<div class="item" style="margin-bottom:10px">
+      <h3><a href="#" data-path="${esc(n.path)}">${highlight(n.path, ts)}</a></h3>
+      ${lines.map((l) => `<div class="snip">${highlight(l.trim(), ts)}</div>`).join("")}
+    </div>`;
+          })
+          .join("");
+      }
+
+      function render() {
+        $("reader").classList.add("hidden");
+        $("cardsView").classList.toggle("hidden", tab !== "cards");
+        $("notesView").classList.toggle("hidden", tab !== "notes");
+        $("cardFilters").classList.toggle("hidden", tab !== "cards");
+        if (tab === "cards") renderCards();
+        else renderNotes();
+      }
+
+      function switchTab(name) {
+        tab = name;
+        document
+          .querySelectorAll(".tab")
+          .forEach((x) => x.classList.toggle("active", x.dataset.tab === name));
+        render();
+      }
+
+      function openNote(path) {
+        const n = notes.find((x) => x.path === path);
+        if (!n) return false;
+        currentNote = path;
+        $("readerPath").textContent = path;
+        // Fall back to plain text if the CDN libraries failed to load.
+        $("readerBody").innerHTML =
+          window.marked && window.DOMPurify
+            ? DOMPurify.sanitize(marked.parse(n.text))
+            : `<pre>${esc(n.text)}</pre>`;
+        $("notesView").classList.add("hidden");
+        $("cardsView").classList.add("hidden");
+        $("reader").classList.remove("hidden");
+        window.scrollTo(0, 0);
+        return true;
+      }
+
+      function handleReaderLink(e) {
+        const a = e.target.closest("a[href]");
+        if (!a) return;
+        const href = a.getAttribute("href");
+        if (href.startsWith("#")) return;
+        if (/^[a-z][a-z0-9+.-]*:/i.test(href)) {
+          a.target = "_blank";
+          a.rel = "noopener";
+          return;
+        }
+        e.preventDefault();
+        const path = decodeURI(
+          new URL(href, "http://x/" + encodeURI(currentNote)).pathname.slice(1),
+        );
+        if (openNote(path)) return;
+        if (path.startsWith("Cards/")) {
+          const pack = path
+            .replace(/\/(cards\.json)?$/, "")
+            .split("/")
+            .at(-1);
+          switchTab("cards");
+          $("fPack").value = [...$("fPack").options].some(
+            (o) => o.value === pack,
+          )
+            ? pack
+            : "";
+          renderCards();
+          return;
+        }
+        window.open(encodeURI(path), "_blank", "noopener");
+      }
+
+      document
+        .querySelectorAll(".tab")
+        .forEach((b) =>
+          b.addEventListener("click", () => switchTab(b.dataset.tab)),
+        );
+      $("notesView").addEventListener("click", (e) => {
+        const a = e.target.closest("a[data-path]");
+        if (a) {
+          e.preventDefault();
+          openNote(a.dataset.path);
+        }
+      });
+      $("readerBody").addEventListener("click", handleReaderLink);
+      $("backBtn").addEventListener("click", render);
+      [
+        "q",
+        "fColor",
+        "fCat",
+        "fCost",
+        "fPack",
+        "fNoVariant",
+        "fTrigger",
+      ].forEach((id) =>
+        $(id).addEventListener(id === "q" ? "input" : "change", render),
+      );
+      $("dirPicker").addEventListener("change", (e) =>
+        loadViaPicker(e.target.files),
+      );
+
+      function updateThemeBtn() {
+        $("themeBtn").textContent =
+          document.documentElement.dataset.theme === "dark"
+            ? "☀ 淺色"
+            : "☾ 深色";
+      }
+      $("themeBtn").addEventListener("click", () => {
+        const next =
+          document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+        document.documentElement.dataset.theme = next;
+        localStorage.setItem("theme", next);
+        updateThemeBtn();
+      });
+      updateThemeBtn();
+
+      loadViaFetch()
+        .then(ready)
+        .catch(() => {
+          $("loader").style.display = "block";
+          $("status").textContent = "請選擇資料夾以載入資料";
+        });
+    </script>
+  </body>
+</html>
